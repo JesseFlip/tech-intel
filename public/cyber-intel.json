@@ -1,7 +1,21 @@
 [
   {
+    "title": "Prediction Markets Emerge as a New Vertical for Traffer Teams",
+    "content": "Multiple Russian-language traffer teams have rapidly adapted affiliate-fraud models to exploit growing interest in prediction markets like PolyMarket and Kalshi since spring 2026. Three teams—AtlasCore, PolyFucked, and Magnetic Team—provide comprehensive fraud infrastructure including websites, administrative panels, cryptocurrency payment systems, and technical support. These services enable... This pulse includes 99 indicators of compromise (IOCs).",
+    "linkText": "View on AlienVault OTX →",
+    "url": "https://otx.alienvault.com/pulse/6ae388525fa9f64db6d1d947",
+    "verification": "verified"
+  },
+  {
+    "title": "Aurora ransomware targets ESXi abuses Cursor Agent for exploitation",
+    "content": "Aurora ransomware group has been active since approximately April 2026, targeting organizations across multiple countries and operating a data leak site. The investigation revealed the group deploys a Linux ransomware variant specifically designed for ESXi environments, using ChaCha20 encryption with RSA-4096 key wrapping. A distinctive characteristic includes the abuse of Cursor Agent with... This pulse includes 5 indicators of compromise (IOCs). Associated malware: Hydraq - S0203, Roarur, MdmBot.",
+    "linkText": "View on AlienVault OTX →",
+    "url": "https://otx.alienvault.com/pulse/6ae386434a2934ca4f48754d",
+    "verification": "verified"
+  },
+  {
     "title": "NIK C2: The new AI-enabled command-and-control framework",
-    "content": "A sophisticated AI-integrated command-and-control framework named NIK C2 has been discovered, featuring a Windows implant capable of credential dumping, keystroke streaming, and real-time AI-powered data analysis through the OpenAI Chat Completions API. The Go-based implant employs dual-channel C2 architecture with TLS-secured WebSockets and HTTP fallback, utilizing AES-256-GCM encryption. It... This pulse includes 19 indicators of compromise (IOCs). Associated malware: NIK C2.",
+    "content": "A sophisticated AI-integrated command-and-control framework named NIK C2 has been discovered, featuring a Windows implant capable of credential dumping, keystroke streaming, and real-time AI-powered data analysis through the OpenAI Chat Completions API. The Go-based implant employs dual-channel C2 architecture with TLS-secured WebSockets and HTTP fallback, utilizing AES-256-GCM encryption. It... This pulse includes 17 indicators of compromise (IOCs). Associated malware: NIK C2.",
     "linkText": "View on AlienVault OTX →",
     "url": "https://otx.alienvault.com/pulse/6ae346b144e7d60cfc369b7f",
     "verification": "verified"
@@ -11,20 +25,6 @@
     "content": "Wiz Research has been monitoring exploitation attempts targeting two critical PHP vulnerabilities since their public disclosure on October 21, 2026. While no successful attacks have been observed in their telemetry, some private exploits have been shared that work against various targets. Telemetry shows a 67% decrease in exposed vulnerable machines and a 47.9% reduction in significantly affected... This pulse includes 3 indicators of compromise (IOCs).",
     "linkText": "View on AlienVault OTX →",
     "url": "https://otx.alienvault.com/pulse/6ae0b1549b888d367073448e",
-    "verification": "verified"
-  },
-  {
-    "title": "Amazon Threat Intelligence identifies PHP2Shell exploitation prior to public disclosure in MadPot",
-    "content": "Amazon Threat Intelligence discovered PHP2Shell exploitation attempts in MadPot honeypot telemetry on October 17, 2026, four days before the public disclosure of CVE-2026-109618 and CVE-2026-109619. The initial exploit originated from a commercial anonymization network, suggesting threat actor involvement during the embargo period. Multiple proof-of-concept exploits emerged on the disclosure... This pulse includes 2 indicators of compromise (IOCs).",
-    "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6ad9eb3e5a8fa9121e8ab038",
-    "verification": "verified"
-  },
-  {
-    "title": "Adversary Unmasked APT Profile - Star Blizzard",
-    "content": "Star Blizzard, attributed to the Russian Federal Security Service Centre 18, is a persistent espionage group targeting government officials, defence personnel, think tanks, NGOs, and academia primarily in the UK, US, Ukraine, and NATO countries. The group conducts credential theft and hack-and-leak operations through sophisticated spear-phishing, impersonation, and relationship building. Since... This pulse includes 60 indicators of compromise (IOCs). Targeted industries: Government, Defense, NGO. Associated malware: SPICA, EvilGinx, COLDCOPY.",
-    "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6ae244fe073f118d830cf4be",
     "verification": "verified"
   }
 ]

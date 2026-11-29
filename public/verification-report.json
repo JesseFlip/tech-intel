@@ -5,26 +5,26 @@
     "items": [
       {
         "index": 0,
+        "title": "Prediction Markets Emerge as a New Vertical for Traffer Teams",
+        "numbers_checked": 2,
+        "status": "verified"
+      },
+      {
+        "index": 1,
+        "title": "Aurora ransomware targets ESXi abuses Cursor Agent for exploitation",
+        "numbers_checked": 5,
+        "status": "verified"
+      },
+      {
+        "index": 2,
         "title": "NIK C2: The new AI-enabled command-and-control framework",
         "numbers_checked": 4,
         "status": "verified"
       },
       {
-        "index": 1,
+        "index": 3,
         "title": "PHP2Shell: Exploitation Attempts and Remediation Trends",
         "numbers_checked": 6,
-        "status": "verified"
-      },
-      {
-        "index": 2,
-        "title": "Amazon Threat Intelligence identifies PHP2Shell exploitation prior to public disclosure in MadPot",
-        "numbers_checked": 5,
-        "status": "verified"
-      },
-      {
-        "index": 3,
-        "title": "Adversary Unmasked APT Profile - Star Blizzard",
-        "numbers_checked": 2,
         "status": "verified"
       }
     ],
@@ -186,10 +186,10 @@
     "status_counts": {
       "verified": 17
     },
-    "verified_at": "2026-11-28T14:59:57.998506Z",
+    "verified_at": "2026-11-29T15:00:47.241104Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-11-28T14:59:59.503186Z",
+  "last_updated": "2026-11-29T15:00:51.208934Z",
   "ai": {
     "feed": "ai",
     "checked": 6,
@@ -208,14 +208,14 @@
       },
       {
         "index": 2,
-        "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-        "numbers_checked": 1,
+        "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+        "numbers_checked": 2,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-        "numbers_checked": 2,
+        "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+        "numbers_checked": 1,
         "status": "verified"
       }
     ],
@@ -278,7 +278,7 @@
     "status_counts": {
       "verified": 6
     },
-    "verified_at": "2026-11-28T14:59:58.428757Z",
+    "verified_at": "2026-11-29T15:00:47.732048Z",
     "llm_adversary": false
   },
   "macro": {
@@ -380,7 +380,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-11-28T14:59:59.503186Z",
+    "verified_at": "2026-11-29T15:00:51.208934Z",
     "llm_adversary": false
   }
 }
