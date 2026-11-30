@@ -1,30 +1,30 @@
 [
   {
-    "title": "Prediction Markets Emerge as a New Vertical for Traffer Teams",
-    "content": "Multiple Russian-language traffer teams have rapidly adapted affiliate-fraud models to exploit growing interest in prediction markets like PolyMarket and Kalshi since spring 2026. Three teams—AtlasCore, PolyFucked, and Magnetic Team—provide comprehensive fraud infrastructure including websites, administrative panels, cryptocurrency payment systems, and technical support. These services enable... This pulse includes 99 indicators of compromise (IOCs).",
+    "title": "LostTrust Revival Tied to Eclipse Ransomware Targets US",
+    "content": "A Russian-speaking ransomware crew operates infrastructure testing malware against Microsoft Defender before deployment, targeting predominantly US organizations including federal agencies, energy cooperatives, and healthcare providers. The operators maintain a dedicated lab environment with Defender for Endpoint, iteratively refining builds until detection is bypassed. Infrastructure analysis... This pulse includes 47 indicators of compromise (IOCs). Targeted industries: Government, Energy, Healthcare. Associated malware: Streamer, HTSOCKS, CSHARP-STREAMER.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6ae388525fa9f64db6d1d947",
+    "url": "https://otx.alienvault.com/pulse/6b0d5834a331e5172923ef99",
     "verification": "verified"
   },
   {
-    "title": "Aurora ransomware targets ESXi abuses Cursor Agent for exploitation",
-    "content": "Aurora ransomware group has been active since approximately April 2026, targeting organizations across multiple countries and operating a data leak site. The investigation revealed the group deploys a Linux ransomware variant specifically designed for ESXi environments, using ChaCha20 encryption with RSA-4096 key wrapping. A distinctive characteristic includes the abuse of Cursor Agent with... This pulse includes 5 indicators of compromise (IOCs). Associated malware: Hydraq - S0203, Roarur, MdmBot.",
+    "title": "Critical WP Rocket RCE (CVE-2026-125812) Under Active Attack",
+    "content": "A critical unauthenticated remote code execution vulnerability affects the WP Rocket caching plugin for WordPress in versions prior to 3.24.2. The flaw allows attackers to write and execute arbitrary PHP code on vulnerable sites that have either LazyLoad for CSS background images or Host Fonts Locally features enabled. Exploitation began on November 25, 2026, with activity escalating rapidly... This pulse includes 5 indicators of compromise (IOCs).",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6ae386434a2934ca4f48754d",
+    "url": "https://otx.alienvault.com/pulse/6b0d5302cff8988bffb3e9a9",
     "verification": "verified"
   },
   {
-    "title": "NIK C2: The new AI-enabled command-and-control framework",
-    "content": "A sophisticated AI-integrated command-and-control framework named NIK C2 has been discovered, featuring a Windows implant capable of credential dumping, keystroke streaming, and real-time AI-powered data analysis through the OpenAI Chat Completions API. The Go-based implant employs dual-channel C2 architecture with TLS-secured WebSockets and HTTP fallback, utilizing AES-256-GCM encryption. It... This pulse includes 17 indicators of compromise (IOCs). Associated malware: NIK C2.",
+    "title": "PolinRider Moves to Python with an Ethereum Calldata Loader",
+    "content": "The PolinRider campaign has evolved to deploy a 58-line Python loader concealed within GitHub repositories, typically hidden in utils packages or conftest.py files. The loader reads Ethereum wallet transactions to retrieve obfuscated JavaScript payloads stored as blockchain calldata. When executed, it decodes the payload and launches it using Node.js, which then contacts command and control... This pulse includes 26 indicators of compromise (IOCs).",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6ae346b144e7d60cfc369b7f",
+    "url": "https://otx.alienvault.com/pulse/6b09348f30673cbc20a13095",
     "verification": "verified"
   },
   {
-    "title": "PHP2Shell: Exploitation Attempts and Remediation Trends",
-    "content": "Wiz Research has been monitoring exploitation attempts targeting two critical PHP vulnerabilities since their public disclosure on October 21, 2026. While no successful attacks have been observed in their telemetry, some private exploits have been shared that work against various targets. Telemetry shows a 67% decrease in exposed vulnerable machines and a 47.9% reduction in significantly affected... This pulse includes 3 indicators of compromise (IOCs).",
+    "title": "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence",
+    "content": "Between August and September 2026, the Vietnam-sponsored threat actor WeaveLotus conducted a cyber espionage campaign targeting military, government and legislative organizations across Southeast Asia to gather intelligence on South China Sea defense and military agreements. The actor successfully compromised five organizations in Thailand and the Philippines while conducting reconnaissance... This pulse includes 40 indicators of compromise (IOCs). Targeted industries: Government, Defense.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6ae0b1549b888d367073448e",
+    "url": "https://otx.alienvault.com/pulse/6b09348ef6fd40b8d8bfb640",
     "verification": "verified"
   }
 ]
