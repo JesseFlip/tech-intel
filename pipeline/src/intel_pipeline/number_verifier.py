@@ -22,12 +22,12 @@ whether to null, flag, or keep. Results are always written to a report.
 
 from __future__ import annotations
 
-import os
-import re
 import json
 import logging
-from dataclasses import dataclass, field, asdict
-from typing import Any, Callable, Dict, List, Optional
+import os
+import re
+from dataclasses import asdict, dataclass, field
+from typing import Any
 
 logger = logging.getLogger(__name__)
 
@@ -36,7 +36,7 @@ WEB_FETCH_TOOL = {"type": "web_fetch_20260209", "name": "web_fetch"}
 
 # Plausibility bounds for known metrics. A value outside its range is almost
 # certainly wrong (bad parse, unit slip, sign flip) and fails hard.
-RANGE_RULES: Dict[str, tuple] = {
+RANGE_RULES: dict[str, tuple] = {
     "unemployment_rate": (0.0, 30.0),
     "fed_funds_rate": (0.0, 25.0),
     "treasury_10y": (-2.0, 25.0),
@@ -48,6 +48,9 @@ RANGE_RULES: Dict[str, tuple] = {
     "core_pce_value": (0.0, 100000.0),
     "consumer_sentiment": (0.0, 200.0),
     "cvss": (0.0, 10.0),
+    "vix": (5.0, 150.0),
+    "sp500": (500.0, 50000.0),
+    "dollar_broad": (50.0, 250.0),
 }
 
 # Statuses, most→least trustworthy.
@@ -60,14 +63,14 @@ UNVERIFIABLE = "unverifiable"  # nothing could confirm or deny it
 @dataclass
 class NumericClaim:
     metric: str                     # e.g. "fed_funds_rate", or "text:funding"
-    value: Optional[float]          # numeric value where applicable
+    value: float | None          # numeric value where applicable
     kind: str = "structured"        # structured | derived | text
     unit: str = ""
     context: str = ""               # surrounding text / label
-    source_url: Optional[str] = None
-    source_text: Optional[str] = None
+    source_url: str | None = None
+    source_text: str | None = None
     # For derived values: an independently recomputed expected value + tolerance.
-    expected: Optional[float] = None
+    expected: float | None = None
     tolerance: float = 1e-6
     raw: str = ""                   # original token as it appears ("$4 billion")
 
@@ -75,12 +78,12 @@ class NumericClaim:
 @dataclass
 class Verdict:
     metric: str
-    value: Optional[float]
+    value: float | None
     status: str
-    checks: List[str] = field(default_factory=list)   # human-readable check log
+    checks: list[str] = field(default_factory=list)   # human-readable check log
     notes: str = ""
 
-    def to_dict(self) -> Dict[str, Any]:
+    def to_dict(self) -> dict[str, Any]:
         return asdict(self)
 
 
@@ -95,11 +98,11 @@ _NUM_TOKEN = re.compile(
 )
 
 
-def extract_numeric_tokens(text: str) -> List[str]:
+def extract_numeric_tokens(text: str) -> list[str]:
     """Pull candidate numeric claims out of free text (for text-number checks)."""
     if not text:
         return []
-    out: List[str] = []
+    out: list[str] = []
     for m in _NUM_TOKEN.finditer(text):
         tok = (m.group(1) or m.group(2) or "").strip()
         # Ignore bare tiny integers that are usually noise (years handled by CVE).
@@ -115,7 +118,7 @@ def _norm(tok: str) -> str:
 class NumberVerifier:
     def __init__(
         self,
-        api_key: Optional[str] = None,
+        api_key: str | None = None,
         enable_llm: bool = True,
         refuters: int = 3,
         model: str = MODEL,
@@ -135,7 +138,7 @@ class NumberVerifier:
                 self.llm_enabled = False
 
     # -- deterministic checks -------------------------------------------------
-    def _range_check(self, claim: NumericClaim) -> Optional[str]:
+    def _range_check(self, claim: NumericClaim) -> str | None:
         rule = RANGE_RULES.get(claim.metric)
         if rule is None or claim.value is None:
             return None
@@ -144,14 +147,14 @@ class NumberVerifier:
             return f"out of range: {claim.value} not in [{lo}, {hi}]"
         return None
 
-    def _recompute_check(self, claim: NumericClaim) -> Optional[str]:
+    def _recompute_check(self, claim: NumericClaim) -> str | None:
         if claim.expected is None or claim.value is None:
             return None
         if abs(claim.value - claim.expected) > claim.tolerance:
             return f"disagrees with independent recompute: published {claim.value} vs expected {claim.expected}"
         return None
 
-    def _presence_check(self, claim: NumericClaim) -> Optional[str]:
+    def _presence_check(self, claim: NumericClaim) -> str | None:
         """For a text number: is it actually present in the cited source text?"""
         if claim.kind != "text" or not claim.source_text or not claim.raw:
             return None
@@ -160,7 +163,7 @@ class NumberVerifier:
         return f"'{claim.raw}' not found verbatim in source text"
 
     # -- LLM adversary --------------------------------------------------------
-    def _refute_once(self, claim: NumericClaim, idx: int) -> Dict[str, Any]:
+    def _refute_once(self, claim: NumericClaim, idx: int) -> dict[str, Any]:
         angle = [
             "Scrutinise the exact figure and its units.",
             "Assume the number is wrong and look for anything in the source that contradicts it.",
@@ -219,7 +222,7 @@ class NumberVerifier:
         except json.JSONDecodeError:
             return {"refuted": None, "reason": "unparseable verdict"}
 
-    def _adversarial(self, claim: NumericClaim) -> Dict[str, Any]:
+    def _adversarial(self, claim: NumericClaim) -> dict[str, Any]:
         votes = [self._refute_once(claim, i) for i in range(self.refuters)]
         decisive = [v for v in votes if v["refuted"] is not None]
         refuted = sum(1 for v in decisive if v["refuted"])
@@ -228,7 +231,7 @@ class NumberVerifier:
 
     # -- public API -----------------------------------------------------------
     def verify_claim(self, claim: NumericClaim) -> Verdict:
-        checks: List[str] = []
+        checks: list[str] = []
 
         # Hard deterministic failures first.
         for problem in (self._range_check(claim), self._recompute_check(claim)):
@@ -267,17 +270,17 @@ class NumberVerifier:
                            "no source available to confirm")
         return Verdict(claim.metric, claim.value, VERIFIED, checks, "")
 
-    def verify_all(self, claims: List[NumericClaim]) -> List[Verdict]:
+    def verify_all(self, claims: list[NumericClaim]) -> list[Verdict]:
         return [self.verify_claim(c) for c in claims]
 
 
 # --- domain builders ---------------------------------------------------------
 
-def verify_macro(dashboard: Dict[str, Any], verifier: NumberVerifier) -> Dict[str, Any]:
+def verify_macro(dashboard: dict[str, Any], verifier: NumberVerifier) -> dict[str, Any]:
     """Verify a FRED macro dashboard: range-check every figure and independently
     recompute the derived yield-curve spread + inversion using the standard
     convention (spread = 10y − 2y; inverted when 10y < 2y)."""
-    claims: List[NumericClaim] = []
+    claims: list[NumericClaim] = []
 
     def num(path, metric, kind="structured", expected=None, tol=1e-6):
         cur = dashboard
@@ -295,11 +298,13 @@ def verify_macro(dashboard: Dict[str, Any], verifier: NumberVerifier) -> Dict[st
     num(["yield_curve", "ten_year"], "treasury_10y")
     num(["yield_curve", "two_year"], "treasury_2y")
     num(["sentiment", "consumer_sentiment"], "consumer_sentiment")
+    for key in ("vix", "sp500", "dollar_broad"):
+        num(["markets", key, "value"], key)
 
     # Derived: recompute the spread with the conventional sign (10y − 2y).
     yc = dashboard.get("yield_curve", {}) if isinstance(dashboard, dict) else {}
     ten, two = _as_float(yc.get("ten_year")), _as_float(yc.get("two_year"))
-    issues: List[str] = []
+    issues: list[str] = []
     if ten is not None and two is not None:
         expected_spread = round(ten - two, 4)
         published_spread = _as_float(yc.get("spread"))
@@ -326,15 +331,15 @@ def verify_macro(dashboard: Dict[str, Any], verifier: NumberVerifier) -> Dict[st
     return report
 
 
-def verify_text_feed(feed: str, items: List[Dict[str, Any]], verifier: NumberVerifier) -> Dict[str, Any]:
+def verify_text_feed(feed: str, items: list[dict[str, Any]], verifier: NumberVerifier) -> dict[str, Any]:
     """Verify numbers quoted in a news/threat feed. Each item's content is checked
     against its own source article (adversarially, when the LLM tier is on)."""
-    verdicts: List[Verdict] = []
-    per_item: List[Dict[str, Any]] = []
+    verdicts: list[Verdict] = []
+    per_item: list[dict[str, Any]] = []
     for i, item in enumerate(items):
         content = f"{item.get('title', '')} {item.get('content', '')}".strip()
         tokens = extract_numeric_tokens(content)
-        item_verdicts: List[Verdict] = []
+        item_verdicts: list[Verdict] = []
         for tok in tokens:
             claim = NumericClaim(
                 metric=f"text:{feed}", value=None, kind="text", raw=tok,
@@ -359,15 +364,15 @@ def verify_text_feed(feed: str, items: List[Dict[str, Any]], verifier: NumberVer
 
 # --- helpers -----------------------------------------------------------------
 
-def _as_float(v) -> Optional[float]:
+def _as_float(v) -> float | None:
     try:
         return float(v) if v is not None else None
     except (TypeError, ValueError):
         return None
 
 
-def _counts(verdicts: List[Verdict]) -> Dict[str, int]:
-    out: Dict[str, int] = {}
+def _counts(verdicts: list[Verdict]) -> dict[str, int]:
+    out: dict[str, int] = {}
     for v in verdicts:
         out[v.status] = out.get(v.status, 0) + 1
     return out
@@ -376,7 +381,7 @@ def _counts(verdicts: List[Verdict]) -> Dict[str, int]:
 _STATUS_ORDER = {REFUTED: 3, FLAGGED: 2, UNVERIFIABLE: 1, VERIFIED: 0}
 
 
-def _worst_status(verdicts: List[Verdict]) -> str:
+def _worst_status(verdicts: list[Verdict]) -> str:
     if not verdicts:
         return VERIFIED
     return max(verdicts, key=lambda v: _STATUS_ORDER.get(v.status, 0)).status

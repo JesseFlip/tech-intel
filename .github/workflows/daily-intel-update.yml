@@ -45,42 +45,36 @@ jobs:
           cd pipeline
           uv sync
 
+      - name: Run pipeline tests
+        run: |
+          cd pipeline
+          uv run pytest -q
+
       - name: Update Intelligence Feeds
+        id: update
         env:
+          # Keys are read from the environment by the pipeline — never passed on argv.
           OTX_API_KEY: ${{ secrets.OTX_API_KEY }}
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
           # Enables the LLM adversary tier of the number-verification gate.
           # If unset, verification runs deterministic-only (no failure).
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CYBER_ONLY: ${{ github.event.inputs.cyber_only }}
+          AI_ONLY: ${{ github.event.inputs.ai_only }}
         run: |
           cd pipeline
-
-          # Build command based on inputs
-          CMD="uv run python -m intel_pipeline.update_intel"
-
-          if [[ "${{ github.event.inputs.cyber_only }}" == "true" ]]; then
-            CMD="$CMD --cyber-only"
-          elif [[ "${{ github.event.inputs.ai_only }}" == "true" ]]; then
-            CMD="$CMD --ai-only"
+          args=(--output-dir ../public)
+          if [[ "$CYBER_ONLY" == "true" ]]; then
+            args+=(--cyber-only)
+          elif [[ "$AI_ONLY" == "true" ]]; then
+            args+=(--ai-only)
           fi
-
-          # Add output directory
-          CMD="$CMD --output-dir ../public"
-
-          # Add API keys if available
-          if [ -n "$OTX_API_KEY" ]; then
-            CMD="$CMD --otx-key $OTX_API_KEY"
-          fi
-
-          if [ -n "$FRED_API_KEY" ]; then
-            CMD="$CMD --fred-key $FRED_API_KEY"
-          fi
-
-          # Run the update
-          echo "Running: $CMD"
-          eval $CMD
+          uv run python -m intel_pipeline.update_intel "${args[@]}"
 
       - name: Commit and push changes
+        # Runs even if one feed failed, so the feeds that did update are published.
+        # The job still ends red because the update step failed.
+        if: always() && steps.update.conclusion != 'skipped'
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"

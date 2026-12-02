@@ -5,13 +5,13 @@ Fetches recent threat intelligence pulses from AlienVault OTX and transforms
 them into the format expected by the Tech-Intel dashboard.
 """
 
-import os
-import sys
 import json
 import logging
-from datetime import datetime, timedelta
+import os
+import sys
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
-from typing import List, Dict, Any, Optional
+from typing import Any
 
 try:
     from OTXv2 import OTXv2
@@ -49,14 +49,13 @@ def resolve_otx_api_key() -> str:
                 logger.info(f"Using API key from file: {p}")
                 return p.read_text().strip()
 
-    logger.error("No OTX API key found. Set OTX_API_KEY env var or create otx_api_key file.")
-    sys.exit(1)
+    raise RuntimeError("No OTX API key found. Set OTX_API_KEY env var or create otx_api_key file.")
 
 
 class OTXIntelFetcher:
     """Fetches and transforms threat intelligence from AlienVault OTX."""
 
-    def __init__(self, api_key: Optional[str] = None, max_pulses: int = 10):
+    def __init__(self, api_key: str | None = None, max_pulses: int = 10):
         """
         Initialize OTX fetcher.
 
@@ -68,7 +67,7 @@ class OTXIntelFetcher:
         self.otx = OTXv2(self.api_key)
         self.max_pulses = max_pulses
 
-    def fetch_recent_pulses(self, modified_since: Optional[str] = None) -> List[Dict[str, Any]]:
+    def fetch_recent_pulses(self, modified_since: str | None = None) -> list[dict[str, Any]]:
         """
         Fetch recent pulses from OTX public feed.
 
@@ -82,7 +81,7 @@ class OTXIntelFetcher:
 
         # Default to last 3 days (shorter window for more reliability)
         if not modified_since:
-            three_days_ago = datetime.now() - timedelta(days=3)
+            three_days_ago = datetime.now(UTC) - timedelta(days=3)
             modified_since = three_days_ago.isoformat()
 
         try:
@@ -105,7 +104,7 @@ class OTXIntelFetcher:
             logger.error(f"Error type: {type(e).__name__}")
             return []
 
-    def transform_pulse_to_intel_item(self, pulse: Dict[str, Any]) -> Dict[str, str]:
+    def transform_pulse_to_intel_item(self, pulse: dict[str, Any]) -> dict[str, str]:
         """
         Transform an OTX pulse into the Tech-Intel dashboard format.
 
@@ -173,7 +172,7 @@ class OTXIntelFetcher:
             "url": url
         }
 
-    def fetch_and_transform(self, limit: int = 4, modified_since: Optional[str] = None) -> List[Dict[str, str]]:
+    def fetch_and_transform(self, limit: int = 4, modified_since: str | None = None) -> list[dict[str, str]]:
         """
         Fetch recent pulses and transform them to dashboard format.
 
@@ -206,7 +205,7 @@ class OTXIntelFetcher:
         logger.info(f"Successfully transformed {len(intel_items)} pulses to intel items")
         return intel_items
 
-    def save_to_file(self, intel_items: List[Dict[str, str]], output_path: Path):
+    def save_to_file(self, intel_items: list[dict[str, str]], output_path: Path):
         """
         Save intel items to JSON file.
 
@@ -241,7 +240,7 @@ def main():
     args = parser.parse_args()
 
     # Calculate modified_since timestamp
-    days_ago = datetime.now() - timedelta(days=args.days)
+    days_ago = datetime.now(UTC) - timedelta(days=args.days)
     modified_since = days_ago.isoformat()
 
     # Initialize fetcher

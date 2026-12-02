@@ -1,17 +1,18 @@
 [project]
 name = "intel-pipeline"
 version = "0.1.0"
-description = "Unified AI, Cyber, and Finance Intelligence Pipeline"
+description = "Daily AI, cyber and macro/market intelligence pipeline for the Tech Intel dashboard"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "google-genai>=0.3.0",
-    "google-generativeai>=0.8.0",
-    "pydantic>=2.0.0",
     "httpx>=0.27.0",
-    "structlog>=24.0.0",
-    "pyyaml>=6.0.1",
     "OTXv2>=1.5.12",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.8",
 ]
 
 [build-system]
@@ -23,3 +24,13 @@ packages = ["src/intel_pipeline"]
 
 [tool.uv]
 managed = true
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "DTZ"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

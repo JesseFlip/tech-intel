@@ -1,254 +1,169 @@
 """
-AI News Fetcher using RSS Feeds
+AI News Fetcher using RSS/Atom feeds.
 
-Fetches recent AI and tech news from multiple RSS sources,
-transforms it into dashboard format, and maintains an archive.
+Fetches recent AI news from several RSS sources and transforms it into the
+dashboard item format. Only items published within ``max_age_days`` are kept,
+so an old article that a feed still lists can never show up as today's news.
+Archiving is handled by the orchestrator (update_intel.py).
 """
 
-import os
-import sys
-import json
 import logging
 import re
-from datetime import datetime
-from pathlib import Path
-from typing import List, Dict, Any, Optional
+from datetime import UTC, datetime, timedelta
+from email.utils import parsedate_to_datetime
+from typing import Any
 from xml.etree import ElementTree as ET
 
-try:
-    import httpx
-except ImportError:
-    print("Error: httpx package not installed. Run: pip install httpx")
-    sys.exit(1)
+import httpx
 
-logging.basicConfig(
-    level=logging.INFO,
-    format="%(asctime)s [%(levelname)s] %(message)s",
-    handlers=[logging.StreamHandler(sys.stdout)],
-)
 logger = logging.getLogger(__name__)
+
+ATOM = "{http://www.w3.org/2005/Atom}"
 
 # RSS Feed sources for AI news
 RSS_FEEDS = [
-    {
-        "name": "TechCrunch AI",
-        "url": "https://techcrunch.com/tag/artificial-intelligence/feed/",
-        "priority": 1
-    },
-    {
-        "name": "VentureBeat AI",
-        "url": "https://venturebeat.com/category/ai/feed/",
-        "priority": 2
-    },
-    {
-        "name": "The Verge AI",
-        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-        "priority": 3
-    },
+    {"name": "TechCrunch AI", "url": "https://techcrunch.com/tag/artificial-intelligence/feed/", "priority": 1},
+    {"name": "VentureBeat AI", "url": "https://venturebeat.com/category/ai/feed/", "priority": 2},
+    {"name": "The Verge AI", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "priority": 3},
     {
         "name": "MIT Technology Review AI",
         "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
-        "priority": 4
+        "priority": 4,
     },
 ]
+
+
+def parse_published(text: str | None) -> datetime | None:
+    """Parse an RSS (RFC 2822) or Atom (ISO 8601) timestamp into an aware UTC datetime.
+
+    Returns None when the value is missing or unparseable.
+    """
+    if not text:
+        return None
+    text = text.strip()
+    try:
+        dt = parsedate_to_datetime(text)
+    except (TypeError, ValueError):
+        try:
+            dt = datetime.fromisoformat(text.replace("Z", "+00:00"))
+        except ValueError:
+            return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=UTC)
+    return dt.astimezone(UTC)
+
+
+def _clean(text: str | None, limit: int = 300) -> str:
+    return re.sub(r"<[^>]+>", "", text or "").strip()[:limit]
+
+
+def parse_feed(content: bytes) -> list[dict[str, Any]]:
+    """Parse RSS 2.0 or Atom XML into raw items with a ``published`` datetime (or None)."""
+    root = ET.fromstring(content)
+    items: list[dict[str, Any]] = []
+
+    for item in root.findall(".//item"):
+        title, link = item.findtext("title"), item.findtext("link")
+        if title and link:
+            items.append({
+                "title": title.strip(),
+                "description": _clean(item.findtext("description")),
+                "link": link.strip(),
+                "published": parse_published(item.findtext("pubDate")),
+            })
+
+    for entry in root.findall(f".//{ATOM}entry"):
+        title = entry.findtext(f"{ATOM}title")
+        link_elem = entry.find(f"{ATOM}link")
+        if title and link_elem is not None:
+            items.append({
+                "title": title.strip(),
+                "description": _clean(entry.findtext(f"{ATOM}summary")),
+                "link": link_elem.get("href", ""),
+                "published": parse_published(
+                    entry.findtext(f"{ATOM}published") or entry.findtext(f"{ATOM}updated")
+                ),
+            })
+    return items
+
+
+def select_recent(
+    items: list[dict[str, Any]],
+    num_items: int,
+    max_age_days: int,
+    now: datetime | None = None,
+    per_source: int = 2,
+) -> list[dict[str, Any]]:
+    """Keep only dated items newer than ``max_age_days``, newest first.
+
+    ``items`` must carry a ``source`` key; at most ``per_source`` items are taken
+    from any one source so a single outlet can't fill the whole feed.
+    """
+    cutoff = (now or datetime.now(UTC)) - timedelta(days=max_age_days)
+    fresh = [i for i in items if i["published"] is not None and i["published"] >= cutoff]
+    fresh.sort(key=lambda i: i["published"], reverse=True)
+
+    picked: list[dict[str, Any]] = []
+    seen_links: set[str] = set()
+    per: dict[str, int] = {}
+    for item in fresh:
+        if item["link"] in seen_links or per.get(item["source"], 0) >= per_source:
+            continue
+        picked.append(item)
+        seen_links.add(item["link"])
+        per[item["source"]] = per.get(item["source"], 0) + 1
+        if len(picked) == num_items:
+            break
+    return picked
 
 
 class AINewsRSSFetcher:
     """Fetches AI news from RSS feeds."""
 
-    def __init__(self, timeout: int = 30):
-        self.timeout = timeout
+    def __init__(self, timeout: int = 30, max_age_days: int = 3):
+        self.max_age_days = max_age_days
         self.client = httpx.Client(timeout=timeout, follow_redirects=True)
 
-    def fetch_feed(self, feed_url: str) -> List[Dict[str, Any]]:
-        """Fetch and parse a single RSS feed."""
+    def fetch_feed(self, feed_url: str) -> list[dict[str, Any]]:
+        """Fetch and parse a single feed. Returns [] (and logs) if the feed is unavailable."""
         try:
             response = self.client.get(feed_url)
             response.raise_for_status()
-
-            # Parse XML
-            root = ET.fromstring(response.content)
-
-            items = []
-            # Handle both RSS 2.0 and Atom feeds
-            for item in root.findall('.//item'):
-                title_elem = item.find('title')
-                desc_elem = item.find('description')
-                link_elem = item.find('link')
-                pubdate_elem = item.find('pubDate')
-
-                if title_elem is not None and link_elem is not None:
-                    # Clean HTML from description
-                    description = desc_elem.text if desc_elem is not None else ""
-                    description = re.sub(r'<[^>]+>', '', description)  # Strip HTML tags
-                    description = description.strip()[:300]  # Limit length
-
-                    items.append({
-                        "title": title_elem.text.strip() if title_elem.text else "",
-                        "description": description,
-                        "link": link_elem.text.strip() if link_elem.text else "",
-                        "pubDate": pubdate_elem.text if pubdate_elem is not None else ""
-                    })
-
-            # Also try Atom format
-            for entry in root.findall('.//{http://www.w3.org/2005/Atom}entry'):
-                title_elem = entry.find('{http://www.w3.org/2005/Atom}title')
-                summary_elem = entry.find('{http://www.w3.org/2005/Atom}summary')
-                link_elem = entry.find('{http://www.w3.org/2005/Atom}link')
-
-                if title_elem is not None and link_elem is not None:
-                    description = summary_elem.text if summary_elem is not None else ""
-                    description = re.sub(r'<[^>]+>', '', description).strip()[:300]
-
-                    items.append({
-                        "title": title_elem.text.strip() if title_elem.text else "",
-                        "description": description,
-                        "link": link_elem.get('href', ''),
-                        "pubDate": ""
-                    })
-
-            return items
-
-        except Exception as e:
-            logger.error(f"Error fetching feed {feed_url}: {e}")
+            return parse_feed(response.content)
+        except (httpx.HTTPError, ET.ParseError) as e:
+            logger.error("Error fetching feed %s: %s", feed_url, e)
             return []
 
-    def fetch_ai_news(self, num_items: int = 4) -> List[Dict[str, str]]:
-        """
-        Fetch AI news from multiple RSS sources.
+    def fetch_ai_news(self, num_items: int = 4) -> list[dict[str, str]]:
+        """Fetch recent AI news from all sources in dashboard format.
 
         Args:
             num_items: Number of news items to return
 
         Returns:
-            List of AI news items in dashboard format
+            List of dashboard items (title, content, linkText, url, published)
         """
-        logger.info(f"Fetching AI news from {len(RSS_FEEDS)} RSS sources...")
+        logger.info("Fetching AI news from %d RSS sources...", len(RSS_FEEDS))
+        all_items: list[dict[str, Any]] = []
+        for feed in sorted(RSS_FEEDS, key=lambda x: x["priority"]):
+            items = self.fetch_feed(feed["url"])
+            logger.info("Got %d items from %s", len(items), feed["name"])
+            all_items.extend({**i, "source": feed["name"]} for i in items)
 
-        all_items = []
+        recent = select_recent(all_items, num_items, self.max_age_days)
+        if len(recent) < num_items:
+            logger.warning(
+                "Only %d AI items published in the last %d days (wanted %d)",
+                len(recent), self.max_age_days, num_items,
+            )
 
-        # Fetch from each source
-        for feed in sorted(RSS_FEEDS, key=lambda x: x['priority']):
-            logger.info(f"Fetching from {feed['name']}...")
-            items = self.fetch_feed(feed['url'])
-
-            if items:
-                logger.info(f"Got {len(items)} items from {feed['name']}")
-                all_items.extend(items[:2])  # Take top 2 from each source
-
-        # Transform to dashboard format
-        transformed_items = []
-        for item in all_items[:num_items]:
-            transformed_items.append({
-                "title": item['title'],
-                "content": item['description'] or "Latest AI news and developments.",
+        return [
+            {
+                "title": item["title"],
+                "content": item["description"] or "Latest AI news and developments.",
                 "linkText": "Read Full Article →",
-                "url": item['link']
-            })
-
-        logger.info(f"Successfully fetched {len(transformed_items)} AI news items")
-        return transformed_items
-
-    def save_to_file(self, news_items: List[Dict[str, str]], output_path: Path):
-        """Save news items to JSON file."""
-        try:
-            output_path.parent.mkdir(parents=True, exist_ok=True)
-            with open(output_path, 'w', encoding='utf-8') as f:
-                json.dump(news_items, f, indent=2, ensure_ascii=False)
-            logger.info(f"Saved {len(news_items)} news items to {output_path}")
-        except Exception as e:
-            logger.error(f"Error saving news items: {e}")
-            sys.exit(1)
-
-    def archive_news(self, news_items: List[Dict[str, str]], archive_dir: Path):
-        """Archive news items with timestamp."""
-        try:
-            archive_dir.mkdir(parents=True, exist_ok=True)
-
-            date_str = datetime.now().strftime("%Y-%m-%d")
-            archive_file = archive_dir / f"{date_str}.json"
-
-            archive_entry = {
-                "date": date_str,
-                "timestamp": datetime.now().isoformat(),
-                "items": news_items
+                "url": item["link"],
+                "published": item["published"].isoformat().replace("+00:00", "Z"),
             }
-
-            with open(archive_file, 'w', encoding='utf-8') as f:
-                json.dump(archive_entry, f, indent=2, ensure_ascii=False)
-
-            logger.info(f"Archived {len(news_items)} items to {archive_file}")
-            self._update_archive_index(archive_dir)
-
-        except Exception as e:
-            logger.error(f"Error archiving news items: {e}")
-
-    def _update_archive_index(self, archive_dir: Path):
-        """Update the archive index file."""
-        try:
-            archive_files = sorted(archive_dir.glob("????-??-??.json"), reverse=True)
-
-            index = {
-                "last_updated": datetime.now().isoformat(),
-                "total_archives": len(archive_files),
-                "archives": []
-            }
-
-            for archive_file in archive_files:
-                try:
-                    with open(archive_file, 'r', encoding='utf-8') as f:
-                        archive_data = json.load(f)
-
-                    index["archives"].append({
-                        "date": archive_data.get("date", archive_file.stem),
-                        "timestamp": archive_data.get("timestamp", ""),
-                        "item_count": len(archive_data.get("items", [])),
-                        "filename": archive_file.name
-                    })
-                except Exception as e:
-                    logger.warning(f"Error reading archive file {archive_file}: {e}")
-                    continue
-
-            index_file = archive_dir / "index.json"
-            with open(index_file, 'w', encoding='utf-8') as f:
-                json.dump(index, f, indent=2, ensure_ascii=False)
-
-            logger.info(f"Updated archive index with {len(archive_files)} archives")
-
-        except Exception as e:
-            logger.error(f"Error updating archive index: {e}")
-
-
-def main():
-    """Main entry point for AI news RSS fetcher."""
-    import argparse
-
-    parser = argparse.ArgumentParser(description='Fetch AI news from RSS feeds')
-    parser.add_argument('--count', type=int, default=4, help='Number of news items (default: 4)')
-    parser.add_argument('--output', type=str, default='public/ai-intel.json',
-                       help='Output file path')
-    parser.add_argument('--archive', action='store_true', help='Archive the news items')
-    parser.add_argument('--archive-dir', type=str, default='public/archives/ai-news',
-                       help='Archive directory')
-
-    args = parser.parse_args()
-
-    fetcher = AINewsRSSFetcher()
-    news_items = fetcher.fetch_ai_news(num_items=args.count)
-
-    if not news_items:
-        logger.error("No news items generated")
-        sys.exit(1)
-
-    output_path = Path(args.output)
-    fetcher.save_to_file(news_items, output_path)
-
-    if args.archive:
-        archive_dir = Path(args.archive_dir)
-        fetcher.archive_news(news_items, archive_dir)
-
-    logger.info("AI news fetch completed successfully!")
-
-
-if __name__ == "__main__":
-    main()
+            for item in recent
+        ]

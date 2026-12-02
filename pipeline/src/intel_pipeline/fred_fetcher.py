@@ -7,9 +7,10 @@ No API key required for basic usage (though rate-limited).
 API Documentation: https://fred.stlouisfed.org/docs/api/fred/
 """
 
+from datetime import UTC, datetime
+from typing import Any
+
 import httpx
-from typing import Dict, List, Any, Optional
-from datetime import datetime, timedelta
 
 
 class FREDFetcher:
@@ -37,7 +38,17 @@ class FREDFetcher:
         "CONSUMER_SENTIMENT": "UMCSENT",
     }
 
-    def __init__(self, api_key: Optional[str] = None):
+    # Daily market closes shown in the dashboard's market tiles. These replace the
+    # old browser-side Yahoo scrape. FRED publishes them with a ~1 business-day lag.
+    # Series docs: https://fred.stlouisfed.org/series/VIXCLS,
+    # https://fred.stlouisfed.org/series/SP500, https://fred.stlouisfed.org/series/DTWEXBGS
+    MARKET_SERIES_IDS = {
+        "vix": "VIXCLS",             # CBOE Volatility Index, daily close
+        "sp500": "SP500",            # S&P 500 index, daily close
+        "dollar_broad": "DTWEXBGS",  # Nominal Broad U.S. Dollar Index (not ICE DXY)
+    }
+
+    def __init__(self, api_key: str | None = None):
         """
         Initialize FRED fetcher
 
@@ -48,7 +59,7 @@ class FREDFetcher:
         self.api_key = api_key
         self.client = httpx.Client(timeout=30.0)
 
-    def fetch_series_latest(self, series_id: str) -> Optional[Dict[str, Any]]:
+    def fetch_series_latest(self, series_id: str) -> dict[str, Any] | None:
         """
         Fetch latest observation for a FRED series
 
@@ -98,7 +109,7 @@ class FREDFetcher:
             print(f"❌ Error fetching FRED series {series_id}: {e}")
             return None
 
-    def fetch_yoy_change(self, series_id: str) -> Dict[str, Any]:
+    def fetch_yoy_change(self, series_id: str) -> dict[str, Any]:
         """
         Calculate year-over-year percentage change
 
@@ -161,7 +172,53 @@ class FREDFetcher:
             print(f"❌ Error calculating YoY for {series_id}: {e}")
             return {"current": None, "yoy_change": None, "date": ""}
 
-    def fetch_macro_dashboard(self) -> Dict[str, Any]:
+    def fetch_series_with_change(self, series_id: str) -> dict[str, Any] | None:
+        """Fetch the latest observation and its change versus the prior observation.
+
+        Args:
+            series_id: FRED series ID (e.g., "VIXCLS")
+
+        Returns:
+            Dict with value, previous, change_pct, date and series_id, or None if
+            fewer than two valid observations are available.
+        """
+        params: dict[str, Any] = {
+            "series_id": series_id,
+            "sort_order": "desc",
+            "limit": 10,  # daily series skip holidays/weekends with "." values
+            "file_type": "json",
+        }
+        if self.api_key:
+            params["api_key"] = self.api_key
+
+        try:
+            response = self.client.get(f"{self.FRED_BASE_URL}/series/observations", params=params)
+            response.raise_for_status()
+            observations = response.json().get("observations", [])
+        except (httpx.HTTPError, ValueError) as e:
+            print(f"❌ Error fetching FRED series {series_id}: {e}")
+            return None
+
+        valid = [o for o in observations if o.get("value") not in (None, ".")]
+        if len(valid) < 2:
+            print(f"⚠️  Not enough observations for {series_id}")
+            return None
+
+        latest, previous = float(valid[0]["value"]), float(valid[1]["value"])
+        change_pct = ((latest - previous) / previous) * 100 if previous else None
+        return {
+            "value": latest,
+            "previous": previous,
+            "change_pct": change_pct,
+            "date": valid[0]["date"],
+            "series_id": series_id,
+        }
+
+    def fetch_markets(self) -> dict[str, dict[str, Any] | None]:
+        """Fetch the daily market closes defined in MARKET_SERIES_IDS."""
+        return {key: self.fetch_series_with_change(sid) for key, sid in self.MARKET_SERIES_IDS.items()}
+
+    def fetch_macro_dashboard(self) -> dict[str, Any]:
         """
         Fetch comprehensive macro dashboard data
 
@@ -191,6 +248,9 @@ class FREDFetcher:
         # Fetch sentiment
         print("  • Consumer sentiment...")
         consumer_sentiment = self.fetch_series_latest(self.SERIES_IDS["CONSUMER_SENTIMENT"])
+
+        print("  • Market closes...")
+        markets = self.fetch_markets()
 
         # Calculate yield curve spread using the standard 2s10s convention:
         # spread = 10y - 2y, which goes NEGATIVE when the curve inverts.
@@ -232,10 +292,11 @@ class FREDFetcher:
                 "consumer_sentiment": consumer_sentiment["value"] if consumer_sentiment else None,
                 "date": consumer_sentiment["date"] if consumer_sentiment else ""
             },
-            "last_updated": datetime.utcnow().isoformat() + "Z"
+            "markets": markets,
+            "last_updated": datetime.now(UTC).isoformat().replace("+00:00", "Z"),
         }
 
-        print(f"✅ FRED data fetched successfully")
+        print("✅ FRED data fetched successfully")
         return dashboard_data
 
     def close(self):

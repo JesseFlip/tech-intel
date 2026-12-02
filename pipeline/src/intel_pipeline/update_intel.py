@@ -9,19 +9,19 @@ Cyber feed uses AlienVault OTX for verified threat intelligence.
 AI feed uses RSS feeds from TechCrunch, VentureBeat, MIT Tech Review, etc.
 """
 
-import sys
 import json
 import logging
+import sys
+from datetime import UTC, datetime
 from pathlib import Path
-from typing import List, Dict, Optional
 
 from .ai_news_rss_fetcher import AINewsRSSFetcher
-from .otx_fetcher import OTXIntelFetcher
 from .fred_fetcher import FREDFetcher
 from .number_verifier import NumberVerifier, verify_macro, verify_text_feed
+from .otx_fetcher import OTXIntelFetcher
 
 # Topic configurations for output files and archiving
-TOPICS: Dict[str, Dict[str, str]] = {
+TOPICS: dict[str, dict[str, str]] = {
     "cyber": {
         "output": "cyber-intel.json",
         "archive": "archives/cyber-intel",
@@ -47,13 +47,27 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 
+def macro_headline_values(data: dict) -> dict[str, float | None]:
+    """Return the headline numbers of a macro dashboard, keyed by name (None if missing)."""
+    markets = data.get("markets") or {}
+    return {
+        "cpi_yoy": (data.get("inflation") or {}).get("cpi", {}).get("yoy"),
+        "unemployment_rate": (data.get("labor") or {}).get("unemployment_rate"),
+        "fed_funds_rate": (data.get("fed_policy") or {}).get("funds_rate"),
+        "treasury_10y": (data.get("yield_curve") or {}).get("ten_year"),
+        "treasury_2y": (data.get("yield_curve") or {}).get("two_year"),
+        "consumer_sentiment": (data.get("sentiment") or {}).get("consumer_sentiment"),
+        **{key: (markets.get(key) or {}).get("value") for key in ("vix", "sp500", "dollar_broad")},
+    }
+
+
 class IntelUpdateOrchestrator:
     """Orchestrates updates for all intelligence feeds."""
 
     def __init__(
         self,
-        otx_api_key: Optional[str] = None,
-        fred_api_key: Optional[str] = None,
+        otx_api_key: str | None = None,
+        fred_api_key: str | None = None,
         output_dir: Path = Path("public"),
         archive_enabled: bool = True,
         verify_enabled: bool = True,
@@ -86,9 +100,9 @@ class IntelUpdateOrchestrator:
         try:
             self.cyber_fetcher = OTXIntelFetcher(api_key=otx_api_key)
             logger.info("Cyber intel fetcher (OTX) initialized successfully")
-        except SystemExit:
-            raise
         except Exception as e:
+            # Missing key is reported here and the cyber update then fails loudly,
+            # but it no longer kills macro/AI updates that don't need OTX.
             logger.error("Failed to initialize cyber fetcher: %s", e)
             self.cyber_fetcher = None
 
@@ -133,16 +147,8 @@ class IntelUpdateOrchestrator:
             if not items:
                 return False
 
-            # Write feed
-            if not self._write_feed("ai", items):
-                return False
-
-            # Archive if enabled
-            if self.archive_enabled:
-                archive_dir = self.output_dir / TOPICS["ai"]["archive"]
-                self.ai_fetcher.archive_news(items, archive_dir)
-
-            return True
+            # _write_feed also archives when archiving is enabled.
+            return self._write_feed("ai", items)
         except Exception as e:
             logger.error("Error updating AI news: %s", e)
             return False
@@ -159,6 +165,12 @@ class IntelUpdateOrchestrator:
 
         try:
             data = self.fred_fetcher.fetch_macro_dashboard()
+            missing = [name for name, value in macro_headline_values(data).items() if value is None]
+            if len(missing) == len(macro_headline_values(data)):
+                logger.error("FRED returned no data at all; keeping the previous macro-data.json")
+                return False
+            if missing:
+                logger.warning("FRED series missing this run (shown as -- on the site): %s", ", ".join(missing))
             data = self._verify_macro_data(data)
 
             # Write to output file (no archive needed for macro data)
@@ -174,7 +186,7 @@ class IntelUpdateOrchestrator:
             return False
 
     # -- verification ---------------------------------------------------------
-    def _verify_text_feed(self, topic: str, items: List[Dict[str, str]]) -> List[Dict[str, str]]:
+    def _verify_text_feed(self, topic: str, items: list[dict[str, str]]) -> list[dict[str, str]]:
         """Run the adversarial number gate over a text feed, annotate each item
         with its verification status, and record a report. Items are never
         silently dropped — a refuted number is surfaced via item['verification']."""
@@ -195,9 +207,8 @@ class IntelUpdateOrchestrator:
         self._record_verification(topic, report)
         return items
 
-    def _record_verification(self, feed: str, report: Dict) -> None:
+    def _record_verification(self, feed: str, report: dict) -> None:
         """Merge one feed's verification report into public/verification-report.json."""
-        from datetime import datetime
 
         path = self.output_dir / "verification-report.json"
         try:
@@ -205,7 +216,7 @@ class IntelUpdateOrchestrator:
         except Exception:
             existing = {}
         report = dict(report)
-        report["verified_at"] = datetime.utcnow().isoformat() + "Z"
+        report["verified_at"] = datetime.now(UTC).isoformat().replace("+00:00", "Z")
         report["llm_adversary"] = bool(self.verifier and self.verifier.llm_enabled)
         existing[feed] = report
         existing["last_updated"] = report["verified_at"]
@@ -228,9 +239,12 @@ class IntelUpdateOrchestrator:
         "treasury_2y": ("yield_curve", "two_year"),
         "yield_spread": ("yield_curve", "spread"),
         "consumer_sentiment": ("sentiment", "consumer_sentiment"),
+        "vix": ("markets", "vix", "value"),
+        "sp500": ("markets", "sp500", "value"),
+        "dollar_broad": ("markets", "dollar_broad", "value"),
     }
 
-    def _verify_macro_data(self, data: Dict) -> Dict:
+    def _verify_macro_data(self, data: dict) -> dict:
         """Adversarially verify macro numbers: range-check every figure, recompute
         the yield-curve spread/inversion, null out any hard-refuted value, and
         attach a transparent verification summary."""
@@ -267,7 +281,7 @@ class IntelUpdateOrchestrator:
         return data
 
     # -- output / archiving ---------------------------------------------------
-    def _write_feed(self, topic: str, items: List[Dict[str, str]]) -> bool:
+    def _write_feed(self, topic: str, items: list[dict[str, str]]) -> bool:
         if not items:
             logger.warning("No %s items generated; leaving existing feed untouched", topic)
             return False
@@ -284,16 +298,15 @@ class IntelUpdateOrchestrator:
         return True
 
     def _archive_items(self, items, archive_dir: Path, category: str):
-        from datetime import datetime
         try:
             archive_dir.mkdir(parents=True, exist_ok=True)
-            date_str = datetime.now().strftime("%Y-%m-%d")
+            date_str = datetime.now(UTC).strftime("%Y-%m-%d")
             archive_file = archive_dir / f"{date_str}.json"
             archive_file.write_text(
                 json.dumps(
                     {
                         "date": date_str,
-                        "timestamp": datetime.now().isoformat(),
+                        "timestamp": datetime.now(UTC).isoformat(),
                         "category": category,
                         "items": items,
                     },
@@ -308,11 +321,10 @@ class IntelUpdateOrchestrator:
             logger.error("Error archiving %s items: %s", category, e)
 
     def _update_archive_index(self, archive_dir: Path):
-        from datetime import datetime
         try:
             archive_files = sorted(archive_dir.glob("????-??-??.json"), reverse=True)
             index = {
-                "last_updated": datetime.now().isoformat(),
+                "last_updated": datetime.now(UTC).isoformat(),
                 "total_archives": len(archive_files),
                 "archives": [],
             }
@@ -356,7 +368,10 @@ class IntelUpdateOrchestrator:
         logger.info("Macro Data:  %s", "✓ SUCCESS" if results["macro"] else "✗ FAILED")
         logger.info("=" * 60)
 
-        return any(results.values())
+        # Fail the run if ANY feed failed. Feeds that succeeded have already been
+        # written, so the workflow still commits them, but CI goes red so a stale
+        # feed never goes unnoticed.
+        return all(results.values())
 
 
 def main():
@@ -371,17 +386,15 @@ def main():
     parser.add_argument("--ai-count", type=int, default=4, help="Number of AI items (default: 4)")
     parser.add_argument("--output-dir", type=str, default="public", help="Output directory (default: public)")
     parser.add_argument("--no-archive", action="store_true", help="Disable archiving")
-    parser.add_argument("--otx-key", type=str, help="OTX API key (for cyber feed)")
-    parser.add_argument("--fred-key", type=str, help="FRED API key (for macro data)")
     parser.add_argument("--no-verify", action="store_true", help="Disable the number-verification gate")
     parser.add_argument("--no-verify-llm", action="store_true",
                         help="Deterministic checks only (skip the LLM adversary even if a key is set)")
 
     args = parser.parse_args()
 
-    # Use environment variables as fallback for API keys
-    otx_key = args.otx_key or os.getenv("OTX_API_KEY")
-    fred_key = args.fred_key or os.getenv("FRED_API_KEY")
+    # API keys come from the environment only, so they never appear in argv or CI logs.
+    otx_key = os.getenv("OTX_API_KEY")
+    fred_key = os.getenv("FRED_API_KEY")
 
     orchestrator = IntelUpdateOrchestrator(
         otx_api_key=otx_key,
