@@ -21,31 +21,22 @@ You are working on the **Tech & Finance Intelligence Digest** — a unified plat
 ```
 /
 ├── .github/workflows/
-│   ├── deploy.yml         # builds React app, deploys to Pages on push to main
-│   └── ingest.yml         # cron: runs pipeline daily, commits new digest JSON
-├── pipeline/              # Python pipeline — self-contained
-│   ├── pyproject.toml
-│   ├── uv.lock
-│   ├── src/intel_pipeline/
-│   │   ├── sources.py     # Unified source management
-│   │   ├── sentiment.py   # Ticker and Fear & Greed tracking
-│   │   ├── generate.py    # Orchestrator
-│   │   └── models/        # Pydantic schemas
-│   ├── tests/
-│   └── config/sources.yaml
-├── public/digests/        # pipeline output — served as static JSON by Vite
-│   ├── latest.json
-│   ├── index.json
-│   └── YYYY-MM-DD.json
-├── src/                   # React app (Vite default location)
-├── index.html
-├── vite.config.js
-├── package.json
-├── README.md
-└── AGENTS.md
+│   ├── deploy.yml              # npm ci + build, deploys to Pages on push to main
+│   ├── daily-intel-update.yml  # cron 06:00 UTC: tests, runs pipeline, commits JSON
+│   └── update-intel.yml        # repository_dispatch: external writer for cyber/ai JSON
+├── pipeline/                   # Python pipeline — self-contained (see pipeline/README.md)
+│   ├── pyproject.toml / uv.lock
+│   ├── src/intel_pipeline/     # update_intel.py (entry), otx_fetcher, ai_news_rss_fetcher,
+│   │                           # fred_fetcher, number_verifier
+│   └── tests/
+├── public/                     # pipeline output, served as static JSON
+│   ├── cyber-intel.json, ai-intel.json, macro-data.json, verification-report.json
+│   └── archives/{cyber-intel,ai-news}/YYYY-MM-DD.json + index.json
+├── src/                        # React app (Intelligence dashboard + Idea Lab)
+└── AGENTS.md, README.md, SETUP.md
 ```
 
-**Critical rule:** the pipeline lives entirely under `pipeline/`. Python tooling, dependencies, lint config, and tests stay scoped to that directory. The React app at the root never imports from `pipeline/` and never runs Python. The only thing the frontend reads from the pipeline is JSON files in `public/digests/`.
+**Critical rule:** the pipeline lives entirely under `pipeline/`. Python tooling, dependencies, lint config, and tests stay scoped to that directory. The React app at the root never imports from `pipeline/` and never runs Python. The only thing the frontend reads from the pipeline is JSON files in `public/`.
 
 ---
 
@@ -64,47 +55,45 @@ You are working on the **Tech & Finance Intelligence Digest** — a unified plat
 ## 4. Technical Architecture
 
 ### Pipeline (`pipeline/`)
-- **Engine:** Uses `google-genai` (Gemini 2.5 Flash) with **Google Search grounding**.
-- **Search Grounding is Mandatory:** Use `types.Tool(google_search=types.GoogleSearch())` for real-time accuracy.
-- **Source Selection:** Blended pool including technical sources (CISA, BleepingComputer) and mainstream financial outlets (Bloomberg, Yahoo Finance, CNBC).
+- **Cyber:** AlienVault OTX pulses from the last 3 days.
+- **AI:** RSS/Atom feeds; only items published in the last 3 days, newest first, max 2 per source.
+- **Macro & markets:** FRED. Market tiles use daily closes (VIXCLS, SP500, DTWEXBGS), i.e. ~1 business-day lag.
+- **Verification:** `number_verifier.py` range-checks every number and recomputes derived ones; a refuted macro value is nulled, never published.
+- **No fabricated data, ever.** No hard-coded fallback prices, no simulated ticks, no placeholder headlines. Missing data is `null` in JSON and `--` in the UI.
+- Do not scrape sites that block automated clients, and never spoof headers to get around bot protection.
 
 ### Frontend (`src/`)
-- **Framework:** React + Vite (JavaScript).
-- **Styling:** Tailwind CSS + Lucide React.
-- **Data Loading:** Fetches `public/digests/latest.json` at runtime.
-- **Market Pulse:** Dashboard header with real-time sentiment icons and Fear & Greed status.
+- **Framework:** React 19 + Vite (JavaScript). **Styling:** Tailwind CSS.
+- **Data loading:** fetches the JSON files above at runtime; no third-party CORS proxies, no browser-side calls to market data sites.
 
 ---
 
-## 5. The Data Contract (`public/digests/`)
+## 5. The Data Contract (`public/`)
 
-All data must conform to the `FinancialReport` schema.
+`cyber-intel.json` / `ai-intel.json` — array of:
+```json
+{ "title": "...", "content": "...", "linkText": "...", "url": "https://...", "verification": "verified", "published": "2026-12-01T09:00:00Z" }
+```
+(`published` is set on AI items only.)
 
+`macro-data.json`:
 ```json
 {
-  "schema_version": 1,
-  "date": "YYYY-MM-DD",
-  "generated_at": "2026-05-10T07:00:00Z",
-  "sentiment_pulse": {
-    "fear_greed": "string",
-    "retail_sentiment": "string",
-    "tickers": [
-      { "symbol": "NVDA", "sentiment": "BULLISH", "price_context": "..." }
-    ]
+  "inflation": { "cpi": { "value": 0, "yoy": 0, "date": "YYYY-MM-DD" }, "core_pce": { "...": "same" } },
+  "labor": { "unemployment_rate": 0, "date": "" },
+  "fed_policy": { "funds_rate": 0, "date": "" },
+  "yield_curve": { "ten_year": 0, "two_year": 0, "spread": 0, "inverted": false, "date": "" },
+  "sentiment": { "consumer_sentiment": 0, "date": "" },
+  "markets": {
+    "vix":          { "value": 0, "previous": 0, "change_pct": 0, "date": "", "series_id": "VIXCLS" },
+    "sp500":        { "...": "same, SP500" },
+    "dollar_broad": { "...": "same, DTWEXBGS" }
   },
-  "sections": {
-    "ai": { "prose": "...", "items": [...] },
-    "cybersecurity": { "vulnerabilities": [...], "breaches": [...], "policy": "..." },
-    "financial": {
-      "market_sentiment": "BULLISH | BEARISH | NEUTRAL",
-      "executive_summary": "...",
-      "key_drivers": [...],
-      "news_items": [...],
-      "insights": [...]
-    }
-  }
+  "last_updated": "ISO-8601 Z",
+  "_verification": { "status_counts": {}, "consistency_issues": [], "llm_adversary": false }
 }
 ```
+Any value, or a whole `markets` entry, may be `null`.
 
 ---
 
@@ -112,18 +101,17 @@ All data must conform to the `FinancialReport` schema.
 
 - **Language:** Python 3.12+. Type hints mandatory.
 - **Package manager:** `uv`.
-- **HTTP client:** `httpx` (async).
-- **LLM client:** Google GenAI SDK (`google-genai`).
-- **Data validation:** Pydantic v2.
-- **Tests:** `pytest`.
+- **HTTP client:** `httpx`.
+- **Lint:** `ruff` (config in `pipeline/pyproject.toml`).
+- **Tests:** `pytest`, no network (use `httpx.MockTransport`).
 
 ---
 
 ## 7. Workflows & Deployment
 
-- **`deploy.yml`**: Builds React app and deploys to GitHub Pages on push to `main`.
-- **`ingest.yml`**: Cron job that runs the pipeline and commits new JSON to `main`.
-- **Secrets:** `GEMINI_API_KEY` must be in repo Actions secrets.
+- **`deploy.yml`**: `npm ci`, build, deploy to GitHub Pages on push to `main`.
+- **`daily-intel-update.yml`**: runs pipeline tests, then the pipeline; commits whichever feeds succeeded. The run fails if any feed failed.
+- **Secrets:** `OTX_API_KEY`, `FRED_API_KEY` (required); `ANTHROPIC_API_KEY` (optional verifier tier). Keys are passed as env vars only.
 
 ---
 
@@ -137,4 +125,4 @@ All data must conform to the `FinancialReport` schema.
 
 ---
 
-*Last updated: 2026-05-11. (Blended Tech & Finance update)*
+*Last updated: 2026-12-02. (Synced with the code that actually runs; Gemini/digest design removed.)*

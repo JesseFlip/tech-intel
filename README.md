@@ -4,10 +4,10 @@
 
 [![Live Demo](https://img.shields.io/badge/demo-live-success?style=for-the-badge)](https://jesseflip.github.io/tech-intel/)
 [![GitHub Actions](https://img.shields.io/badge/CI%2FCD-passing-brightgreen?style=for-the-badge&logo=github-actions)](https://github.com/JesseFlip/tech-intel/actions)
-[![React](https://img.shields.io/badge/React-18.3-61DAFB?style=for-the-badge&logo=react)](https://react.dev/)
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react)](https://react.dev/)
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python)](https://python.org/)
 
-[**🚀 View Live Demo**](https://jesseflip.github.io/tech-intel/) | [**📖 Documentation**](./SETUP_COMPLETE.md)
+[**🚀 View Live Demo**](https://jesseflip.github.io/tech-intel/) | [**📖 Setup**](./SETUP.md)
 
 ---
 
@@ -30,7 +30,7 @@ A production-ready intelligence aggregation platform that automatically collects
 ## 💼 Technical Skills Demonstrated
 
 ### **Full-Stack Development**
-- **Frontend**: React 18, Vite, Tailwind CSS
+- **Frontend**: React 19, Vite, Tailwind CSS
 - **Backend**: Python 3.12, REST API integration
 - **State Management**: React Hooks, custom hooks
 - **Error Handling**: Error boundaries, graceful fallbacks
@@ -183,7 +183,7 @@ jobs:
 ## 🛠️ Technology Stack
 
 ### **Frontend**
-- **React 18.3** - Modern UI library with hooks
+- **React 19** - Modern UI library with hooks
 - **Vite 6.0** - Next-gen build tool (10x faster than Webpack)
 - **Tailwind CSS** - Utility-first CSS framework
 - **Recharts** - Data visualization library
