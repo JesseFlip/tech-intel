@@ -1,30 +1,30 @@
 [
   {
-    "title": "LostTrust Revival Tied to Eclipse Ransomware Targets US",
-    "content": "A Russian-speaking ransomware crew operates infrastructure testing malware against Microsoft Defender before deployment, targeting predominantly US organizations including federal agencies, energy cooperatives, and healthcare providers. The operators maintain a dedicated lab environment with Defender for Endpoint, iteratively refining builds until detection is bypassed. Infrastructure analysis... This pulse includes 47 indicators of compromise (IOCs). Targeted industries: Government, Energy, Healthcare. Associated malware: Streamer, HTSOCKS, CSHARP-STREAMER.",
+    "title": "Protopterus: Surfacing Malware Targeting Azerbaijani Civil Society",
+    "content": "A multi-year campaign utilizing custom Windows malware has been uncovered targeting members of Azerbaijani civil society, specifically the Khar Center think tank and spouses of political prisoners. The sophisticated malware family, dubbed Protopterus, features advanced capabilities including file theft, keystroke and clipboard logging, and application audio recording. Attacks were delivered... This pulse includes 13 indicators of compromise (IOCs). Targeted industries: NGO. Associated malware: Protopterus.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b0d5834a331e5172923ef99",
+    "url": "https://otx.alienvault.com/pulse/6b0ed3cd1661e972aea20fa6",
     "verification": "verified"
   },
   {
-    "title": "Critical WP Rocket RCE (CVE-2026-125812) Under Active Attack",
-    "content": "A critical unauthenticated remote code execution vulnerability affects the WP Rocket caching plugin for WordPress in versions prior to 3.24.2. The flaw allows attackers to write and execute arbitrary PHP code on vulnerable sites that have either LazyLoad for CSS background images or Host Fonts Locally features enabled. Exploitation began on November 25, 2026, with activity escalating rapidly... This pulse includes 5 indicators of compromise (IOCs).",
+    "title": "WP Rocket Vulnerability CVE-2026-125812 Lets Attackers Plant PHP Files",
+    "content": "A critical vulnerability in WP Rocket, a premium WordPress caching plugin used on over 5.5 million websites, allows unauthenticated attackers to write and execute PHP files on vulnerable servers. The flaw affects all versions before 3.24.2 and stems from insufficient validation in an AJAX endpoint used for performance optimization. Exploitation requires either LazyLoad for CSS background images... This pulse includes 5 indicators of compromise (IOCs).",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b0d5302cff8988bffb3e9a9",
+    "url": "https://otx.alienvault.com/pulse/6b0ed593c263e801b8aab46a",
     "verification": "verified"
   },
   {
-    "title": "PolinRider Moves to Python with an Ethereum Calldata Loader",
-    "content": "The PolinRider campaign has evolved to deploy a 58-line Python loader concealed within GitHub repositories, typically hidden in utils packages or conftest.py files. The loader reads Ethereum wallet transactions to retrieve obfuscated JavaScript payloads stored as blockchain calldata. When executed, it decodes the payload and launches it using Node.js, which then contacts command and control... This pulse includes 26 indicators of compromise (IOCs).",
+    "title": "Space Bears Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+    "content": "SpaceBears is a sophisticated ransomware group conducting high-profile cyberattacks globally across multiple industries. The group employs double extortion tactics by encrypting victim data and threatening public disclosure while also operating as a data broker. Their operations target diverse sectors including healthcare, energy, retail, manufacturing, and professional services. Initial access... This pulse includes 15 indicators of compromise (IOCs). Targeted industries: Retail, Healthcare, Technology.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b09348f30673cbc20a13095",
+    "url": "https://otx.alienvault.com/pulse/6b0ed5f8269bb4451400db7c",
     "verification": "verified"
   },
   {
-    "title": "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence",
-    "content": "Between August and September 2026, the Vietnam-sponsored threat actor WeaveLotus conducted a cyber espionage campaign targeting military, government and legislative organizations across Southeast Asia to gather intelligence on South China Sea defense and military agreements. The actor successfully compromised five organizations in Thailand and the Philippines while conducting reconnaissance... This pulse includes 40 indicators of compromise (IOCs). Targeted industries: Government, Defense.",
+    "title": "Silent takeover: New Android malware secretly streams screens",
+    "content": "In September 2026, researchers discovered TZRat, a sophisticated Android Remote Access Trojan targeting financial information in Romania and UAE. The malware exploits Android Debug Bridge to gain shell-level privileges and uses the legitimate scrcpy tool to secretly stream victims' screens without permission or notification icons. TZRat manipulates Accessibility Services across 12 Android UI... This pulse includes 10 indicators of compromise (IOCs). Targeted industries: Finance. Associated malware: TZRat, ToxicPanda, RatHat.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b09348ef6fd40b8d8bfb640",
+    "url": "https://otx.alienvault.com/pulse/6b0eda0c01390f21407bcbf1",
     "verification": "verified"
   }
 ]

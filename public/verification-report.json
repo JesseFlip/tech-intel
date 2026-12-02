@@ -1,30 +1,30 @@
 {
   "cyber": {
     "feed": "cyber",
-    "checked": 11,
+    "checked": 10,
     "items": [
       {
         "index": 0,
-        "title": "LostTrust Revival Tied to Eclipse Ransomware Targets US",
+        "title": "Protopterus: Surfacing Malware Targeting Azerbaijani Civil Society",
         "numbers_checked": 1,
         "status": "verified"
       },
       {
         "index": 1,
-        "title": "Critical WP Rocket RCE (CVE-2026-125812) Under Active Attack",
-        "numbers_checked": 6,
+        "title": "WP Rocket Vulnerability CVE-2026-125812 Lets Attackers Plant PHP Files",
+        "numbers_checked": 5,
         "status": "verified"
       },
       {
         "index": 2,
-        "title": "PolinRider Moves to Python with an Ethereum Calldata Loader",
-        "numbers_checked": 2,
+        "title": "Space Bears Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+        "numbers_checked": 1,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence",
-        "numbers_checked": 2,
+        "title": "Silent takeover: New Android malware secretly streams screens",
+        "numbers_checked": 3,
         "status": "verified"
       }
     ],
@@ -118,27 +118,18 @@
           "ok present in source text"
         ],
         "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 11
+      "verified": 10
     },
-    "verified_at": "2026-11-30T18:19:54.116888Z",
+    "verified_at": "2026-12-02T01:08:43.245894Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-11-30T18:19:56.495819Z",
+  "last_updated": "2026-12-02T01:08:45.529004Z",
   "ai": {
     "feed": "ai",
-    "checked": 3,
+    "checked": 4,
     "items": [
       {
         "index": 0,
@@ -154,14 +145,14 @@
       },
       {
         "index": 2,
-        "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+        "title": "Google will allow you to opt out of AI training without losing your search history",
         "numbers_checked": 0,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-        "numbers_checked": 0,
+        "title": "Anthropic seemed poised to end privacy — then its research dropped",
+        "numbers_checked": 1,
         "status": "verified"
       }
     ],
@@ -192,12 +183,21 @@
           "ok present in source text"
         ],
         "notes": ""
+      },
+      {
+        "metric": "text:ai",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 3
+      "verified": 4
     },
-    "verified_at": "2026-11-30T18:19:54.473960Z",
+    "verified_at": "2026-12-02T01:08:43.825666Z",
     "llm_adversary": false
   },
   "macro": {
@@ -260,7 +260,7 @@
       },
       {
         "metric": "treasury_10y",
-        "value": 4.85,
+        "value": 4.93,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -269,7 +269,7 @@
       },
       {
         "metric": "treasury_2y",
-        "value": 4.61,
+        "value": 4.74,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -287,7 +287,7 @@
       },
       {
         "metric": "yield_spread",
-        "value": 0.23999999999999932,
+        "value": 0.1899999999999995,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -299,7 +299,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-11-30T18:19:56.495819Z",
+    "verified_at": "2026-12-02T01:08:45.529004Z",
     "llm_adversary": false
   }
 }

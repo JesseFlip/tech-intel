@@ -14,17 +14,17 @@
     "verification": "verified"
   },
   {
-    "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-    "content": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can in",
+    "title": "Google will allow you to opt out of AI training without losing your search history",
+    "content": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" o",
     "linkText": "Read Full Article →",
-    "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+    "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
     "verification": "verified"
   },
   {
-    "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-    "content": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI t",
+    "title": "Anthropic seemed poised to end privacy — then its research dropped",
+    "content": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platfor",
     "linkText": "Read Full Article →",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
     "verification": "verified"
   }
 ]

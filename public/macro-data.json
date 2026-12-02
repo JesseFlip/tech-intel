@@ -17,20 +17,20 @@
   },
   "fed_policy": {
     "funds_rate": 3.88,
-    "date": "2026-10-01"
+    "date": "2026-11-01"
   },
   "yield_curve": {
-    "ten_year": 4.85,
-    "two_year": 4.61,
-    "spread": 0.23999999999999932,
+    "ten_year": 4.93,
+    "two_year": 4.74,
+    "spread": 0.1899999999999995,
     "inverted": false,
-    "date": "2026-11-25"
+    "date": "2026-11-30"
   },
   "sentiment": {
     "consumer_sentiment": 48.0,
     "date": "2026-10-01"
   },
-  "last_updated": "2026-11-30T18:19:56.495402Z",
+  "last_updated": "2026-12-02T01:08:45.528644Z",
   "_verification": {
     "status_counts": {
       "verified": 10
