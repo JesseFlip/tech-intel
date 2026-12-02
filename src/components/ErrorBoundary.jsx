@@ -11,19 +11,15 @@ class ErrorBoundary extends Component {
   }
 
   static getDerivedStateFromError(error) {
-    return { hasError: true };
+    return { hasError: true, error };
   }
 
   componentDidCatch(error, errorInfo) {
     // Log error to console in development
     console.error('Error Boundary caught an error:', error, errorInfo);
 
-    // Store error details for display
-    this.state = {
-      hasError: true,
-      error: error,
-      errorInfo: errorInfo
-    };
+    // Store error details for display (never assign this.state directly)
+    this.setState({ error, errorInfo });
 
     // TODO: Log to error tracking service (e.g., Sentry)
     // logErrorToService(error, errorInfo);
@@ -51,7 +47,7 @@ class ErrorBoundary extends Component {
               The intelligence dashboard encountered an unexpected error. This has been logged for investigation.
             </p>
 
-            {process.env.NODE_ENV === 'development' && this.state.error && (
+            {import.meta.env.DEV && this.state.error && (
               <div className="bg-slate-950 border border-slate-800 rounded-lg p-4 mb-6 overflow-auto">
                 <p className="text-red-400 font-mono text-sm mb-2">
                   {this.state.error.toString()}

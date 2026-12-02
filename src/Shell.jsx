@@ -55,11 +55,6 @@ export default function Shell({ active, onChange, children }) {
             })}
           </div>
 
-          {/* Live status dot */}
-          <div className="hidden md:flex items-center gap-1.5 shrink-0 pl-1">
-            <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
-            <span className="text-[10px] font-semibold uppercase tracking-widest text-slate-500">Live</span>
-          </div>
         </div>
       </nav>
 

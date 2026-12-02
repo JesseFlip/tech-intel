@@ -1,41 +1,13 @@
-const CACHE_NAME = 'tech-intel-v1';
-const ASSETS = [
-  '/',
-  '/index.html',
-  '/manifest.json',
-  '/favicon.ico'
-];
-
-self.addEventListener('install', (event) => {
+// Retired service worker. The previous one pre-cached paths that don't exist
+// under the /tech-intel/ base and served stale files cache-first. This version
+// clears its caches and unregisters itself for any browser that still has it.
+self.addEventListener('install', () => self.skipWaiting());
+self.addEventListener('activate', (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME)
-      .then((cache) => cache.addAll(ASSETS))
-  );
-});
-
-self.addEventListener('fetch', (event) => {
-  const { request } = event;
-  const url = new URL(request.url);
-
-  // Strategy for digests: Network first, fallback to cache
-  if (url.pathname.includes('/digests/')) {
-    event.respondWith(
-      fetch(request)
-        .then((response) => {
-          const clonedResponse = response.clone();
-          caches.open(CACHE_NAME).then((cache) => {
-            cache.put(request, clonedResponse);
-          });
-          return response;
-        })
-        .catch(() => caches.match(request))
-    );
-    return;
-  }
-
-  // Strategy for static assets: Cache first
-  event.respondWith(
-    caches.match(request)
-      .then((response) => response || fetch(request))
+    caches.keys()
+      .then((keys) => Promise.all(keys.map((k) => caches.delete(k))))
+      .then(() => self.registration.unregister())
+      .then(() => self.clients.matchAll())
+      .then((clients) => clients.forEach((c) => c.navigate(c.url))),
   );
 });

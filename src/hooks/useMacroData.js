@@ -1,64 +1,55 @@
 import { useState, useEffect, useCallback } from 'react';
 
 /**
- * Custom hook for fetching and managing macro-economic data
- * Fetches from static JSON file updated daily by GitHub Actions
+ * Fetch the pipeline-written macro/market snapshot (public/macro-data.json).
+ * The file is rebuilt daily by GitHub Actions; we re-poll hourly so an open tab
+ * picks up a new deploy.
  */
+async function loadMacroData() {
+  const response = await fetch(`${import.meta.env.BASE_URL}macro-data.json`, { cache: 'no-cache' });
+  if (!response.ok) throw new Error(`Failed to fetch macro data: ${response.status}`);
+  const data = await response.json();
+  if (!data) throw new Error('No macro data available');
+  return data;
+}
+
 export function useMacroData(refreshInterval = 3600000) { // Default: 1 hour
   const [macroData, setMacroData] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
-  const [lastUpdated, setLastUpdated] = useState(null);
 
-  const fetchMacroData = useCallback(async () => {
-    try {
-      setLoading(true);
-      setError(null);
-
-      // Fetch from static JSON file (updated daily by pipeline)
-      const base = import.meta.env.BASE_URL;
-      const response = await fetch(`${base}macro-data.json`);
-
-      if (!response.ok) {
-        throw new Error(`Failed to fetch macro data: ${response.status}`);
-      }
-
-      const data = await response.json();
-
-      if (data) {
+  // State is only set inside async callbacks, never synchronously in an effect.
+  const apply = useCallback((promise) => {
+    promise
+      .then((data) => {
         setMacroData(data);
-        // Use the last_updated timestamp from the data
-        setLastUpdated(data.last_updated ? new Date(data.last_updated) : new Date());
-      } else {
-        throw new Error('No macro data available');
-      }
-    } catch (err) {
-      console.error('Error fetching macro data:', err);
-      setError(err.message);
-    } finally {
-      setLoading(false);
-    }
+        setError(null);
+      })
+      .catch((err) => {
+        console.error('Error fetching macro data:', err);
+        setError(err.message);
+      })
+      .finally(() => setLoading(false));
   }, []);
 
-  // Initial fetch
   useEffect(() => {
-    fetchMacroData();
-  }, [fetchMacroData]);
+    apply(loadMacroData());
+    if (!refreshInterval || refreshInterval <= 0) return undefined;
+    const interval = setInterval(() => apply(loadMacroData()), refreshInterval);
+    return () => clearInterval(interval);
+  }, [apply, refreshInterval]);
 
-  // Periodic refresh
-  useEffect(() => {
-    if (refreshInterval && refreshInterval > 0) {
-      const interval = setInterval(fetchMacroData, refreshInterval);
-      return () => clearInterval(interval);
-    }
-  }, [refreshInterval, fetchMacroData]);
+  const refresh = useCallback(() => {
+    setLoading(true);
+    apply(loadMacroData());
+  }, [apply]);
 
   return {
     macroData,
     loading,
     error,
-    lastUpdated,
-    refresh: fetchMacroData
+    lastUpdated: macroData?.last_updated ? new Date(macroData.last_updated) : null,
+    refresh,
   };
 }
 

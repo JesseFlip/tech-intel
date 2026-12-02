@@ -24,8 +24,8 @@ export default function ArchiveViewer({ category = 'cyber', onClose }) {
     : 'AI News';
 
   // Load archive index on mount
+  // (loading starts true; the component remounts per category)
   useEffect(() => {
-    setLoading(true);
     fetch(`${archiveBasePath}/index.json`)
       .then(res => {
         if (!res.ok) throw new Error('No archives available');

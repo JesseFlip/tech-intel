@@ -2,8 +2,7 @@ import { useState, useEffect, lazy, Suspense } from 'react';
 import Tooltip from './components/Tooltip';
 import DataFreshnessIndicator from './components/DataFreshnessIndicator';
 import useMacroData from './hooks/useMacroData';
-import liveFinanceService from './api/liveFinanceService';
-import { buildTickerHeadlines } from './utils/numberGuard';
+import { buildTickerHeadlines, isNum } from './utils/numberGuard';
 
 const ArchiveViewer = lazy(() => import('./components/ArchiveViewer'));
 
@@ -45,6 +44,36 @@ function SourceLink({ url, text, className = 'text-indigo-400 hover:text-indigo-
 }
 
 
+// One market tile. Shows the value with its observation date, or "--" if the
+// pipeline has no real number. Never substitutes a placeholder figure.
+function MarketTile({ label, value, change, date, digits = 2, suffix = '', tone }) {
+  const has = isNum(value);
+  const color = has && tone ? tone(value) : 'text-white';
+  return (
+    <div className="bg-slate-900 border border-slate-800 rounded-xl p-4 w-full hover:border-indigo-500/50 transition">
+      <div className="text-xs text-slate-400 font-semibold mb-1">{label}</div>
+      <div className={`text-3xl font-mono ${color}`}>
+        {has ? `${value.toLocaleString('en-US', { minimumFractionDigits: digits, maximumFractionDigits: digits })}${suffix}` : '--'}
+      </div>
+      <div className="text-[10px] text-slate-500 mt-1 flex gap-2">
+        {isNum(change) && (
+          <span className={change >= 0 ? 'text-emerald-400' : 'text-rose-400'}>
+            {change >= 0 ? '+' : ''}{change.toFixed(2)}%
+          </span>
+        )}
+        <span>{date ? `Close · ${date}` : 'No data'}</span>
+      </div>
+    </div>
+  );
+}
+
+function FeedStatus({ status, count }) {
+  if (status === 'loading') return <p className="text-xs text-slate-500">Loading…</p>;
+  if (status === 'error') return <p className="text-xs text-rose-400">Couldn't load this feed. Try again later.</p>;
+  if (count === 0) return <p className="text-xs text-slate-500">No new items today.</p>;
+  return null;
+}
+
 export default function App({ onOpenIdeaLab }) {
   const [tooltipsEnabled, setTooltipsEnabled] = useState(true);
   const [showCyberArchive, setShowCyberArchive] = useState(false);
@@ -53,137 +82,40 @@ export default function App({ onOpenIdeaLab }) {
   // Real macro-economic data from FRED API
   const { macroData, loading: macroLoading, lastUpdated: macroLastUpdated } = useMacroData();
 
-  // Market Data State (real-time from Yahoo Finance)
-  const [marketData, setMarketData] = useState({
-    us10y: null,
-    vix: null,
-    es: null,
-    dxy: null,
-    lastFetched: null
-  });
-
-  // Fetch real market data on mount
-  useEffect(() => {
-    const fetchMarketData = async () => {
-      try {
-        const [tnx, vix, es] = await Promise.all([
-          liveFinanceService.getTickerPrice('^TNX', 4.425, 0.0),  // 10Y Treasury
-          liveFinanceService.getTickerPrice('^VIX', 14.25, 0.0),  // VIX
-          liveFinanceService.getTickerPrice('ES=F', 5310.50, 0.0) // S&P Futures
-        ]);
-
-        setMarketData({
-          us10y: tnx.price,
-          vix: vix.price,
-          es: es.price,
-          dxy: 104.80, // DXY not available via Yahoo Finance API
-          lastFetched: new Date()
-        });
-      } catch (error) {
-        console.error('Error fetching market data:', error);
-        // Don't present fabricated fallbacks as live data — show "--" instead.
-        setMarketData({
-          us10y: null,
-          vix: null,
-          es: null,
-          dxy: null,
-          lastFetched: null
-        });
-      }
-    };
-
-    fetchMarketData();
-
-    // Refresh every 5 minutes (not every 3.5 seconds - be honest about data freshness)
-    const interval = setInterval(fetchMarketData, 300000);
-    return () => clearInterval(interval);
-  }, []);
+  // Market closes come from the pipeline (FRED daily closes in macro-data.json).
+  // Each value carries its own observation date; a missing value renders as "--".
+  const markets = macroData?.markets ?? {};
 
   // Ticker headlines are built from REAL fetched market/macro numbers only —
   // never fabricated statistics. See utils/numberGuard.buildTickerHeadlines.
-  const headlines = buildTickerHeadlines({ marketData, macroData });
+  const headlines = buildTickerHeadlines({ macroData });
 
-  // Tech Intel Data State with initial fallbacks
-  const [cyberIntel, setCyberIntel] = useState([
-    {
-      title: "Mini Shai-Hulud Campaign Compromises npm Packages",
-      content: "A new software supply chain attack campaign, dubbed Mini Shai-Hulud, has compromised numerous npm packages within the @antv ecosystem. Attackers leveraged a compromised maintainer account to push trojanized versions of widely used packages, embedding credential-stealing code that targets various token types, cloud credentials, and SSH keys.",
-      linkText: "Read Professional Analysis →",
-      url: "#"
-    },
-    {
-      title: "CISA Contractor Leaks Highly Privileged AWS GovCloud Keys on GitHub",
-      content: "A contractor for the Cybersecurity & Infrastructure Security Agency (CISA) publicly exposed credentials to several highly privileged AWS GovCloud accounts and internal CISA systems via a public GitHub repository. This significant lapse in security hygiene included cloud keys, plaintext passwords, and internal software deployment details, raising concerns about potential unauthorized access.",
-      linkText: "Read Professional Analysis →",
-      url: "#"
-    },
-    {
-      title: "Critical Vulnerability (CVE-2026-8153) Exposes Industrial Robot Fleets to Hacking",
-      content: "Universal Robots has patched a critical OS command injection vulnerability, CVE-2026-8153, affecting its PolyScope 5 operating system used in collaborative industrial robots (cobots). An unauthenticated attacker with network access to the Dashboard Server port can exploit this flaw to execute arbitrary commands, leading to remote code execution and compromise of the robot controller.",
-      linkText: "Read Professional Analysis →",
-      url: "#"
-    },
-    {
-      title: "Leading U.S. Communications Firms Form C2 ISAC to Enhance Cybersecurity",
-      content: "Eight major U.S. communications companies, including AT&T, Comcast, and Verizon, have established the Communications Cybersecurity Information Sharing and Analysis Center (C2 ISAC). This non-profit aims to strengthen cybersecurity across the sector by facilitating faster and more actionable threat intelligence sharing, especially in response to increasingly sophisticated and AI-driven cyber threats.",
-      linkText: "Read Professional Analysis →",
-      url: "#"
-    }
-  ]);
+  // News feeds start empty: never render placeholder headlines as if they were news.
+  const [cyberIntel, setCyberIntel] = useState([]);
+  const [aiIntel, setAiIntel] = useState([]);
+  const [feedStatus, setFeedStatus] = useState({ cyber: 'loading', ai: 'loading' });
 
-  const [aiIntel, setAiIntel] = useState([
-    {
-      title: "Meta AI Unveils TRIBE v2: A Digital Twin of Human Neural Activity",
-      content: "Meta AI has launched TRIBE v2, a groundbreaking predictive foundation model designed as a digital twin of human neural activity, capable of forecasting brain responses to complex stimuli including sights, sounds, and language. This model achieves a 70-fold increase in resolution compared to prior efforts and excels at zero-shot generalization for new subjects and tasks, poised to accelerate neuroscience discovery and inform future AI design.",
-      linkText: "Read Professional Article →",
-      url: "#"
-    },
-    {
-      title: "Gartner Forecasts Worldwide AI Spending to Grow 47% in 2026",
-      content: "Gartner predicts global AI spending will reach $2.59 trillion in 2026, marking a substantial 47% year-over-year increase, primarily fueled by vendors and hyperscalers investing heavily in AI infrastructure. This growth is largely driven by the expanding adoption of generative AI models and new AI agents within enterprise workflows, making AI-optimized infrastructure the dominant market segment.",
-      linkText: "Read Professional Article →",
-      url: "#"
-    },
-    {
-      title: "OpenAI Launches $4 Billion Enterprise Deployment and Consulting Business",
-      content: "OpenAI has established the OpenAI Deployment Company, backed by over $4 billion, to accelerate enterprise AI adoption through dedicated engineering teams and consulting services. This strategic initiative aims to assist organizations in identifying and implementing high-impact AI use cases, intensifying competition in the enterprise AI market and broadening OpenAI's reach beyond consumer-focused tools.",
-      linkText: "Read Professional Article →",
-      url: "#"
-    },
-    {
-      title: "Penn Researchers Pioneer Light-Matter Particles for Ultra-Efficient AI Computing",
-      content: "Researchers at the University of Pennsylvania have developed a novel hybrid light-matter particle that promises to dramatically accelerate AI computing while significantly reducing energy consumption. This breakthrough offers the potential to replace certain electronic computing processes with ultra-efficient light-based technology, addressing the limitations of electron-based hardware for increasingly demanding AI applications.",
-      linkText: "Read Professional Article →",
-      url: "#"
-    }
-  ]);
-
-  // Fetch live operational data from automation bots
+  // Load the pipeline-written feeds.
   useEffect(() => {
     const base = import.meta.env.BASE_URL;
-    fetch(`${base}cyber-intel.json`)
-      .then(res => {
-        if (!res.ok) throw new Error('Network response was not ok');
-        return res.json();
-      })
-      .then(data => {
-        if (Array.isArray(data)) {
-          setCyberIntel(data);
-        }
-      })
-      .catch(err => console.error('Error loading dynamic cyber-intel:', err));
+    const load = (key, file, setItems) =>
+      fetch(`${base}${file}`)
+        .then((res) => {
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          return res.json();
+        })
+        .then((data) => {
+          if (!Array.isArray(data)) throw new Error('Unexpected feed format');
+          setItems(data);
+          setFeedStatus((s) => ({ ...s, [key]: 'ready' }));
+        })
+        .catch((err) => {
+          console.error(`Error loading ${file}:`, err);
+          setFeedStatus((s) => ({ ...s, [key]: 'error' }));
+        });
 
-    fetch(`${base}ai-intel.json`)
-      .then(res => {
-        if (!res.ok) throw new Error('Network response was not ok');
-        return res.json();
-      })
-      .then(data => {
-        if (Array.isArray(data)) {
-          setAiIntel(data);
-        }
-      })
-      .catch(err => console.error('Error loading dynamic ai-intel:', err));
+    load('cyber', 'cyber-intel.json', setCyberIntel);
+    load('ai', 'ai-intel.json', setAiIntel);
   }, []);
 
   return (
@@ -193,7 +125,7 @@ export default function App({ onOpenIdeaLab }) {
       {/* SCROLLING TICKER */}
       <div className="bg-indigo-950 border-b border-indigo-900 overflow-hidden flex items-center h-8">
         <div className="bg-indigo-600 text-white text-[10px] font-bold px-3 py-1 h-full flex items-center z-10 whitespace-nowrap uppercase tracking-widest shadow-[4px_0_10px_rgba(0,0,0,0.5)]">
-          LIVE MACRO FEED
+          MARKET &amp; MACRO
         </div>
         <div className="overflow-hidden w-full relative">
           <div className="whitespace-nowrap animate-ticker flex text-[11px] text-indigo-200 font-mono tracking-wide">
@@ -215,8 +147,8 @@ export default function App({ onOpenIdeaLab }) {
               <h1 className="text-xl font-bold tracking-tight text-white flex items-center gap-2">
                 MACRO INTEL RECAP
               </h1>
-              {marketData.lastFetched && (
-                <DataFreshnessIndicator lastUpdated={marketData.lastFetched} label="Market data" />
+              {macroLastUpdated && (
+                <DataFreshnessIndicator lastUpdated={macroLastUpdated} label="Market & macro data" />
               )}
             </div>
             <p className="text-xs text-slate-400">Tracking the variables that price the market.</p>
@@ -257,40 +189,42 @@ export default function App({ onOpenIdeaLab }) {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
             
             <Tooltip enabled={tooltipsEnabled} title="10-Year Yield (US10Y)" content="The single most important number in finance. It's the 'risk-free rate'. When it rises sharply, growth stocks and long-duration assets get hit.">
-              <div className="bg-slate-900 border border-slate-800 rounded-xl p-4 w-full hover:border-indigo-500/50 transition">
-                <div className="text-xs text-slate-400 font-semibold mb-1">US10Y Yield</div>
-                <div className={`text-3xl font-mono ${marketData.us10y && marketData.us10y > 4.5 ? 'text-rose-400' : 'text-emerald-400'}`}>
-                  {marketData.us10y ? `${marketData.us10y.toFixed(3)}%` : '--'}
-                </div>
-              </div>
+              <MarketTile
+                label="US 10Y Yield"
+                value={macroData?.yield_curve?.ten_year}
+                digits={2}
+                suffix="%"
+                date={macroData?.yield_curve?.date}
+                tone={(v) => (v > 4.5 ? 'text-rose-400' : 'text-emerald-400')}
+              />
             </Tooltip>
 
             <Tooltip enabled={tooltipsEnabled} title="VIX Fear Index" content="Below 15 = Complacency. 15-20 = Normal. Above 25 = Anxiety. Above 35 = Panic (historical buy signal).">
-              <div className="bg-slate-900 border border-slate-800 rounded-xl p-4 w-full hover:border-indigo-500/50 transition">
-                <div className="text-xs text-slate-400 font-semibold mb-1">VIX Index</div>
-                <div className={`text-3xl font-mono ${marketData.vix && marketData.vix > 20 ? 'text-rose-400' : 'text-emerald-400'}`}>
-                  {marketData.vix ? marketData.vix.toFixed(2) : '--'}
-                </div>
-              </div>
+              <MarketTile
+                label="VIX Index"
+                value={markets.vix?.value}
+                change={markets.vix?.change_pct}
+                date={markets.vix?.date}
+                tone={(v) => (v > 20 ? 'text-rose-400' : 'text-emerald-400')}
+              />
             </Tooltip>
 
-            <Tooltip enabled={tooltipsEnabled} title="S&P Futures (ES=F)" content="Frontline baseline equity sentiment tracker. Tells you the broad market direction before the opening bell.">
-              <div className="bg-slate-900 border border-slate-800 rounded-xl p-4 w-full hover:border-indigo-500/50 transition">
-                <div className="text-xs text-slate-400 font-semibold mb-1">ES=F (S&P 500)</div>
-                <div className="text-3xl font-mono text-white">
-                  {marketData.es ? marketData.es.toFixed(2) : '--'}
-                </div>
-              </div>
+            <Tooltip enabled={tooltipsEnabled} title="S&P 500 Index" content="Broad US large-cap equity benchmark. Daily close.">
+              <MarketTile
+                label="S&P 500"
+                value={markets.sp500?.value}
+                change={markets.sp500?.change_pct}
+                date={markets.sp500?.date}
+              />
             </Tooltip>
 
-            <Tooltip enabled={tooltipsEnabled} title="US Dollar Index (DXY)" content="A spiking dollar tightens global liquidity and usually precedes equity weakness.">
-              <div className="bg-slate-900 border border-slate-800 rounded-xl p-4 w-full hover:border-indigo-500/50 transition">
-                <div className="text-xs text-slate-400 font-semibold mb-1">DXY Index</div>
-                <div className="text-3xl font-mono text-white">
-                  {marketData.dxy ? marketData.dxy.toFixed(2) : '--'}
-                </div>
-                <div className="text-[10px] text-slate-500 mt-1">Note: Simulated</div>
-              </div>
+            <Tooltip enabled={tooltipsEnabled} title="Broad Dollar Index" content="Fed's trade-weighted nominal broad US dollar index (not ICE DXY). A spiking dollar tightens global liquidity and usually precedes equity weakness.">
+              <MarketTile
+                label="Broad Dollar Index"
+                value={markets.dollar_broad?.value}
+                change={markets.dollar_broad?.change_pct}
+                date={markets.dollar_broad?.date}
+              />
             </Tooltip>
 
           </div>
@@ -319,7 +253,7 @@ export default function App({ onOpenIdeaLab }) {
                       {macroData.fed_policy.funds_rate.toFixed(2)}%
                     </span>
                   ) : (
-                    <span className="text-xs text-slate-500">Loading...</span>
+                    <span className="text-xs text-slate-500">{macroLoading ? 'Loading…' : '--'}</span>
                   )}
                 </div>
               </div>
@@ -344,7 +278,7 @@ export default function App({ onOpenIdeaLab }) {
                       {macroData.inflation.core_pce.yoy.toFixed(2)}%
                     </span>
                   ) : (
-                    <span className="text-xs text-slate-500">Loading...</span>
+                    <span className="text-xs text-slate-500">{macroLoading ? 'Loading…' : '--'}</span>
                   )}
                 </div>
               </div>
@@ -369,7 +303,7 @@ export default function App({ onOpenIdeaLab }) {
                       {macroData.labor.unemployment_rate.toFixed(1)}%
                     </span>
                   ) : (
-                    <span className="text-xs text-slate-500">Loading...</span>
+                    <span className="text-xs text-slate-500">{macroLoading ? 'Loading…' : '--'}</span>
                   )}
                 </div>
               </div>
@@ -398,35 +332,17 @@ export default function App({ onOpenIdeaLab }) {
                   {!macroLoading && macroData?.yield_curve ? (
                     <span className={`font-mono ${macroData.yield_curve.inverted ? 'text-rose-400' : 'text-emerald-400'}`}>
                       {macroData.yield_curve.inverted ? 'INVERTED' : 'NORMAL'}
-                      {macroData.yield_curve.spread && ` (${macroData.yield_curve.spread.toFixed(2)}%)`}
+                      {isNum(macroData.yield_curve.spread) && ` (${macroData.yield_curve.spread.toFixed(2)}%)`}
                     </span>
                   ) : (
-                    <span className="font-mono text-slate-500">Loading...</span>
+                    <span className="font-mono text-slate-500">{macroLoading ? 'Loading…' : '--'}</span>
                   )}
                 </li>
                 <li className="flex items-center justify-between">
-                  <span>High Yield Spreads</span>
-                  <span className="font-mono text-slate-400">STABLE</span>
-                </li>
-                <li className="flex items-center justify-between">
-                  <span>Corporate Guidance</span>
-                  <span className="font-mono text-slate-400">MIXED</span>
-                </li>
-              </ul>
-            </div>
-
-            <div className="bg-emerald-950/20 border border-emerald-900/30 rounded-xl p-4">
-              <Tooltip enabled={tooltipsEnabled} title="Green Lights (Opportunities)" content="Market conditions indicating structural tailwinds. Examples: Fed pivoting dovish, tightening credit spreads, earnings beats with *raised* guidance.">
-                <h3 className="text-sm font-bold text-emerald-400 mb-3 border-b border-dashed border-emerald-900/50 inline-block cursor-help">🟢 Opportunity Radar</h3>
-              </Tooltip>
-              <ul className="space-y-2 text-xs text-slate-300">
-                <li className="flex items-center justify-between">
-                  <span>Market Breadth</span>
-                  <span className="font-mono text-emerald-400">IMPROVING</span>
-                </li>
-                <li className="flex items-center justify-between">
-                  <span>Insider Buying</span>
-                  <span className="font-mono text-slate-400">NEUTRAL</span>
+                  <span>Volatility regime (VIX)</span>
+                  <span className={`font-mono ${isNum(markets.vix?.value) && markets.vix.value > 25 ? 'text-rose-400' : 'text-slate-400'}`}>
+                    {!isNum(markets.vix?.value) ? '--' : markets.vix.value > 25 ? 'ELEVATED' : 'CALM'}
+                  </span>
                 </li>
               </ul>
             </div>
@@ -457,6 +373,7 @@ export default function App({ onOpenIdeaLab }) {
                 </button>
               </div>
               <div className="space-y-6">
+                <FeedStatus status={feedStatus.cyber} count={cyberIntel.length} />
                 {cyberIntel.map((item, index) => (
                   <div key={index} className="border-l-2 border-slate-700 pl-4 space-y-2">
                     <h4 className="font-bold text-white text-sm leading-snug">{item.title}</h4>
@@ -485,6 +402,7 @@ export default function App({ onOpenIdeaLab }) {
                 </button>
               </div>
               <div className="space-y-6">
+                <FeedStatus status={feedStatus.ai} count={aiIntel.length} />
                 {aiIntel.map((item, index) => (
                   <div key={index} className="border-l-2 border-slate-700 pl-4 space-y-2">
                     <h4 className="font-bold text-white text-sm leading-snug">{item.title}</h4>

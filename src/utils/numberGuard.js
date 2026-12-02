@@ -19,21 +19,19 @@ export function clamp(x, lo, hi) {
   return Math.min(hi, Math.max(lo, x));
 }
 
-// Build the macro ticker from REAL data only. A market figure is included only
-// when marketData was actually fetched (lastFetched set) — fallback constants
-// are never presented as live. When nothing real is available, we show honest,
+// Build the macro ticker from REAL pipeline data only. Each figure is included
+// only when it is a real number; when nothing is available we show honest,
 // number-free lines instead of invented statistics.
-export function buildTickerHeadlines({ marketData = {}, macroData = null } = {}) {
+export function buildTickerHeadlines({ macroData = null } = {}) {
   const live = [];
-  const marketReal = marketData && marketData.lastFetched;
-
-  if (marketReal) {
-    if (isNum(marketData.us10y)) live.push(`US 10Y TREASURY YIELD: ${marketData.us10y.toFixed(3)}%`);
-    if (isNum(marketData.vix)) live.push(`VIX INDEX: ${marketData.vix.toFixed(2)}`);
-    if (isNum(marketData.es)) live.push(`S&P 500 FUTURES (ES): ${marketData.es.toFixed(2)}`);
-  }
 
   if (macroData) {
+    const m = macroData.markets ?? {};
+    const ten = macroData?.yield_curve?.ten_year;
+    if (isNum(ten)) live.push(`US 10Y TREASURY YIELD: ${ten.toFixed(2)}%`);
+    if (isNum(m.vix?.value)) live.push(`VIX CLOSE: ${m.vix.value.toFixed(2)}`);
+    if (isNum(m.sp500?.value)) live.push(`S&P 500 CLOSE: ${m.sp500.value.toFixed(2)}`);
+
     const funds = macroData?.fed_policy?.funds_rate;
     if (isNum(funds)) live.push(`FED FUNDS RATE: ${funds.toFixed(2)}%`);
 
@@ -49,12 +47,5 @@ export function buildTickerHeadlines({ marketData = {}, macroData = null } = {})
     }
   }
 
-  // Honest fallbacks — no fabricated numbers.
-  const fillers = [
-    'GROUNDED INTELLIGENCE — FIGURES SHOWN ARE LIVE, NOT SIMULATED',
-    'MACRO & MARKET DATA REFRESHED FROM PRIMARY SOURCES',
-    'AWAITING LIVE MARKET DATA…',
-  ];
-
-  return live.length ? live : fillers;
+  return live.length ? live : ['AWAITING MARKET & MACRO DATA…'];
 }
