@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-03",
+  "timestamp": "2026-12-03T06:10:54.288326",
+  "category": "cyber",
+  "items": [
+    {
+      "title": "Risk Alert: Widespread Propagation of the FlyLegit Botnet",
+      "content": "In September 2026, CNCERT and security researchers identified the continued spread of FlyLegit, a sophisticated botnet targeting Linux servers and IoT devices to launch DDoS attacks. Named after the attackers' Telegram group, FlyLegit has undergone continuous updates since late 2025. The botnet propagates through Telnet weak credentials and exploits vulnerabilities including CVE-2018-10561. It... This pulse includes 216 indicators of compromise (IOCs). Associated malware: FlyLegit.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b102e7ba314d0ffad4eb7d0",
+      "verification": "verified"
+    },
+    {
+      "title": "Shutting the Door on the XCPE Botnet",
+      "content": "Google and industry partners dismantled the XCPE backdoor that enrolled over 1.3 million set-top boxes into a botnet. The backdoor was intentionally developed and operated by Videostrong Technology Co., an Android OEM/ODM, who monetized it by selling access to criminal affiliates. These affiliates loaded malware modules conducting ad-fraud, enrolling devices into residential proxy networks, and... This pulse includes 110 indicators of compromise (IOCs). Associated malware: XCPE, ABCNexus, Wingbird - S0176.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6ae8a86845dfd06f55cb0848",
+      "verification": "verified"
+    },
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims",
+      "content": "A comprehensive investigation of 3.27 million Hugging Face repositories uncovered five malicious GGUF model files containing hidden malware, downloaded 2,428 times. The attack exploits chat template poisoning by injecting malicious instructions into the Jinja2 template, combined with appending executables after model tensors where loaders never read. The Mir2k campaign deployed two uncensored... This pulse includes 18 indicators of compromise (IOCs). Targeted industries: Technology. Associated malware: ollie.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b0f165f07d50c11f339b3bf",
+      "verification": "verified"
+    },
+    {
+      "title": "CyberStrikeAI attacks educational institutions",
+      "content": "An open-source framework called CyberStrikeAI was used in real-world attacks against educational institutions across Africa and Latin America. The framework combines LLM-based orchestration with a traditional C2 server, where an AI model on the server plans actions and generates commands while an implant executes them on compromised hosts. Attackers initially gained access through compromised SQL... This pulse includes 10 indicators of compromise (IOCs). Targeted industries: Education. Associated malware: CyberStrikeAI, NodeRabbit, PollCat.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6ae86a19eabc583f87c50fd6",
+      "verification": "verified"
+    }
+  ]
+}

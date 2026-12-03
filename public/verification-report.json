@@ -1,30 +1,30 @@
 {
   "cyber": {
     "feed": "cyber",
-    "checked": 10,
+    "checked": 15,
     "items": [
       {
         "index": 0,
-        "title": "Protopterus: Surfacing Malware Targeting Azerbaijani Civil Society",
-        "numbers_checked": 1,
+        "title": "Risk Alert: Widespread Propagation of the FlyLegit Botnet",
+        "numbers_checked": 4,
         "status": "verified"
       },
       {
         "index": 1,
-        "title": "WP Rocket Vulnerability CVE-2026-125812 Lets Attackers Plant PHP Files",
-        "numbers_checked": 5,
+        "title": "Shutting the Door on the XCPE Botnet",
+        "numbers_checked": 3,
         "status": "verified"
       },
       {
         "index": 2,
-        "title": "Space Bears Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "numbers_checked": 1,
+        "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims",
+        "numbers_checked": 6,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "Silent takeover: New Android malware secretly streams screens",
-        "numbers_checked": 3,
+        "title": "CyberStrikeAI attacks educational institutions",
+        "numbers_checked": 2,
         "status": "verified"
       }
     ],
@@ -118,15 +118,60 @@
           "ok present in source text"
         ],
         "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 10
+      "verified": 15
     },
-    "verified_at": "2026-12-02T01:08:43.245894Z",
+    "verified_at": "2026-12-03T06:10:54.287575Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-12-02T01:08:45.529004Z",
+  "last_updated": "2026-12-03T06:10:55.770542Z",
   "ai": {
     "feed": "ai",
     "checked": 4,
@@ -145,14 +190,14 @@
       },
       {
         "index": 2,
-        "title": "Google will allow you to opt out of AI training without losing your search history",
-        "numbers_checked": 0,
+        "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+        "numbers_checked": 1,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "Anthropic seemed poised to end privacy — then its research dropped",
-        "numbers_checked": 1,
+        "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+        "numbers_checked": 0,
         "status": "verified"
       }
     ],
@@ -197,7 +242,7 @@
     "status_counts": {
       "verified": 4
     },
-    "verified_at": "2026-12-02T01:08:43.825666Z",
+    "verified_at": "2026-12-03T06:10:54.486658Z",
     "llm_adversary": false
   },
   "macro": {
@@ -260,7 +305,7 @@
       },
       {
         "metric": "treasury_10y",
-        "value": 4.93,
+        "value": 5.06,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -269,7 +314,7 @@
       },
       {
         "metric": "treasury_2y",
-        "value": 4.74,
+        "value": 4.84,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -287,7 +332,7 @@
       },
       {
         "metric": "yield_spread",
-        "value": 0.1899999999999995,
+        "value": 0.21999999999999975,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -299,7 +344,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-12-02T01:08:45.529004Z",
+    "verified_at": "2026-12-03T06:10:55.770542Z",
     "llm_adversary": false
   }
 }
