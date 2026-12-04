@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-04",
+  "timestamp": "2026-12-04T14:17:26.732916",
+  "category": "cyber",
+  "items": [
+    {
+      "title": "KeyHunter Operation: Harvard Alumni Data, Stanford Applications and LLM Key Theft",
+      "content": "A Chinese-speaking threat actor identified as leepsmarts conducted a multi-vector operation combining LLM API credential theft with academic fraud targeting 20 universities. The campaign harvested 2,233 API keys from misconfigured cloud infrastructure across platforms like Vercel, Netlify, and Railway, with 12 marked valid. The actor created fraudulent student accounts at institutions including... This pulse includes 2 indicators of compromise (IOCs). Targeted industries: Education, Finance.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6aeb40b4e681d29bd1496aac",
+      "verification": "verified"
+    },
+    {
+      "title": "Poisoned Source: APT29 Watering Holes Targets Mobile Devices",
+      "content": "Sekoia TDR identified a large-scale watering hole campaign employing three infection vectors: compromised legitimate websites, Adversary-in-the-Middle-like impersonating high-profile domains, and supply-chain compromise of Ukrainian Plerdy analytics service. The injected JavaScript code profiles browser and device attributes before delivering platform-specific n-day exploit chains targeting iOS... This pulse includes 37 indicators of compromise (IOCs). Targeted industries: Government, Energy, Defense. Associated malware: DarkSword, AndroSnitch.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6aeb242026030af6a32b4b10",
+      "verification": "verified"
+    },
+    {
+      "title": "Inside IRAHook: Unpacking an Electron-Wrapped Java RAT",
+      "content": "A sophisticated remote access trojan named IRAHook has been discovered disguised as an UNO game client called UnoPlay. The malware leverages an Electron application framework to deploy a heavily obfuscated Java archive containing RAT and stealer capabilities. IRAHook employs advanced obfuscation techniques including control-flow manipulation, encrypted strings, and hidden method calls using... This pulse includes 6 indicators of compromise (IOCs). Associated malware: IRAHook.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b128ae36856ae9d5f229b1f",
+      "verification": "verified"
+    },
+    {
+      "title": "Lunex Stealer adds a new delivery route: a multi-stage JavaScript and PowerShell chain",
+      "content": "A novel infection chain delivers Lunex Stealer through heavily obfuscated JScript instead of traditional MSI installers, primarily targeting European hospitality organizations. The attack unfolds across five stages: a 22MB JScript file unpacks a PowerShell stager via named pipe, which deploys a loader and custom-encrypted DLL, culminating in the stealer executable. Each layer employs distinct... This pulse includes 9 indicators of compromise (IOCs). Targeted industries: Hospitality. Associated malware: Lunex Stealer.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b128a79e30d4bcc2591f85e",
+      "verification": "verified"
+    }
+  ]
+}

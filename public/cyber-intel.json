@@ -1,30 +1,30 @@
 [
   {
-    "title": "Risk Alert: Widespread Propagation of the FlyLegit Botnet",
-    "content": "In September 2026, CNCERT and security researchers identified the continued spread of FlyLegit, a sophisticated botnet targeting Linux servers and IoT devices to launch DDoS attacks. Named after the attackers' Telegram group, FlyLegit has undergone continuous updates since late 2025. The botnet propagates through Telnet weak credentials and exploits vulnerabilities including CVE-2018-10561. It... This pulse includes 216 indicators of compromise (IOCs). Associated malware: FlyLegit.",
+    "title": "KeyHunter Operation: Harvard Alumni Data, Stanford Applications and LLM Key Theft",
+    "content": "A Chinese-speaking threat actor identified as leepsmarts conducted a multi-vector operation combining LLM API credential theft with academic fraud targeting 20 universities. The campaign harvested 2,233 API keys from misconfigured cloud infrastructure across platforms like Vercel, Netlify, and Railway, with 12 marked valid. The actor created fraudulent student accounts at institutions including... This pulse includes 2 indicators of compromise (IOCs). Targeted industries: Education, Finance.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b102e7ba314d0ffad4eb7d0",
+    "url": "https://otx.alienvault.com/pulse/6aeb40b4e681d29bd1496aac",
     "verification": "verified"
   },
   {
-    "title": "Shutting the Door on the XCPE Botnet",
-    "content": "Google and industry partners dismantled the XCPE backdoor that enrolled over 1.3 million set-top boxes into a botnet. The backdoor was intentionally developed and operated by Videostrong Technology Co., an Android OEM/ODM, who monetized it by selling access to criminal affiliates. These affiliates loaded malware modules conducting ad-fraud, enrolling devices into residential proxy networks, and... This pulse includes 110 indicators of compromise (IOCs). Associated malware: XCPE, ABCNexus, Wingbird - S0176.",
+    "title": "Poisoned Source: APT29 Watering Holes Targets Mobile Devices",
+    "content": "Sekoia TDR identified a large-scale watering hole campaign employing three infection vectors: compromised legitimate websites, Adversary-in-the-Middle-like impersonating high-profile domains, and supply-chain compromise of Ukrainian Plerdy analytics service. The injected JavaScript code profiles browser and device attributes before delivering platform-specific n-day exploit chains targeting iOS... This pulse includes 37 indicators of compromise (IOCs). Targeted industries: Government, Energy, Defense. Associated malware: DarkSword, AndroSnitch.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6ae8a86845dfd06f55cb0848",
+    "url": "https://otx.alienvault.com/pulse/6aeb242026030af6a32b4b10",
     "verification": "verified"
   },
   {
-    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims",
-    "content": "A comprehensive investigation of 3.27 million Hugging Face repositories uncovered five malicious GGUF model files containing hidden malware, downloaded 2,428 times. The attack exploits chat template poisoning by injecting malicious instructions into the Jinja2 template, combined with appending executables after model tensors where loaders never read. The Mir2k campaign deployed two uncensored... This pulse includes 18 indicators of compromise (IOCs). Targeted industries: Technology. Associated malware: ollie.",
+    "title": "Inside IRAHook: Unpacking an Electron-Wrapped Java RAT",
+    "content": "A sophisticated remote access trojan named IRAHook has been discovered disguised as an UNO game client called UnoPlay. The malware leverages an Electron application framework to deploy a heavily obfuscated Java archive containing RAT and stealer capabilities. IRAHook employs advanced obfuscation techniques including control-flow manipulation, encrypted strings, and hidden method calls using... This pulse includes 6 indicators of compromise (IOCs). Associated malware: IRAHook.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b0f165f07d50c11f339b3bf",
+    "url": "https://otx.alienvault.com/pulse/6b128ae36856ae9d5f229b1f",
     "verification": "verified"
   },
   {
-    "title": "CyberStrikeAI attacks educational institutions",
-    "content": "An open-source framework called CyberStrikeAI was used in real-world attacks against educational institutions across Africa and Latin America. The framework combines LLM-based orchestration with a traditional C2 server, where an AI model on the server plans actions and generates commands while an implant executes them on compromised hosts. Attackers initially gained access through compromised SQL... This pulse includes 10 indicators of compromise (IOCs). Targeted industries: Education. Associated malware: CyberStrikeAI, NodeRabbit, PollCat.",
+    "title": "Lunex Stealer adds a new delivery route: a multi-stage JavaScript and PowerShell chain",
+    "content": "A novel infection chain delivers Lunex Stealer through heavily obfuscated JScript instead of traditional MSI installers, primarily targeting European hospitality organizations. The attack unfolds across five stages: a 22MB JScript file unpacks a PowerShell stager via named pipe, which deploys a loader and custom-encrypted DLL, culminating in the stealer executable. Each layer employs distinct... This pulse includes 9 indicators of compromise (IOCs). Targeted industries: Hospitality. Associated malware: Lunex Stealer.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6ae86a19eabc583f87c50fd6",
+    "url": "https://otx.alienvault.com/pulse/6b128a79e30d4bcc2591f85e",
     "verification": "verified"
   }
 ]

@@ -12,25 +12,25 @@
     }
   },
   "labor": {
-    "unemployment_rate": 4.1,
-    "date": "2026-10-01"
+    "unemployment_rate": 4.0,
+    "date": "2026-11-01"
   },
   "fed_policy": {
     "funds_rate": 3.88,
     "date": "2026-11-01"
   },
   "yield_curve": {
-    "ten_year": 5.06,
-    "two_year": 4.84,
-    "spread": 0.21999999999999975,
+    "ten_year": 5.07,
+    "two_year": 4.86,
+    "spread": 0.20999999999999996,
     "inverted": false,
-    "date": "2026-12-01"
+    "date": "2026-12-02"
   },
   "sentiment": {
     "consumer_sentiment": 48.0,
     "date": "2026-10-01"
   },
-  "last_updated": "2026-12-03T06:10:55.770134Z",
+  "last_updated": "2026-12-04T14:17:28.875097Z",
   "_verification": {
     "status_counts": {
       "verified": 10

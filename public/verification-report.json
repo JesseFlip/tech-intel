@@ -1,29 +1,29 @@
 {
   "cyber": {
     "feed": "cyber",
-    "checked": 15,
+    "checked": 9,
     "items": [
       {
         "index": 0,
-        "title": "Risk Alert: Widespread Propagation of the FlyLegit Botnet",
+        "title": "KeyHunter Operation: Harvard Alumni Data, Stanford Applications and LLM Key Theft",
         "numbers_checked": 4,
         "status": "verified"
       },
       {
         "index": 1,
-        "title": "Shutting the Door on the XCPE Botnet",
-        "numbers_checked": 3,
+        "title": "Poisoned Source: APT29 Watering Holes Targets Mobile Devices",
+        "numbers_checked": 2,
         "status": "verified"
       },
       {
         "index": 2,
-        "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims",
-        "numbers_checked": 6,
+        "title": "Inside IRAHook: Unpacking an Electron-Wrapped Java RAT",
+        "numbers_checked": 1,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "CyberStrikeAI attacks educational institutions",
+        "title": "Lunex Stealer adds a new delivery route: a multi-stage JavaScript and PowerShell chain",
         "numbers_checked": 2,
         "status": "verified"
       }
@@ -109,69 +109,15 @@
           "ok present in source text"
         ],
         "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 15
+      "verified": 9
     },
-    "verified_at": "2026-12-03T06:10:54.287575Z",
+    "verified_at": "2026-12-04T14:17:26.732378Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-12-03T06:10:55.770542Z",
+  "last_updated": "2026-12-04T14:17:28.875447Z",
   "ai": {
     "feed": "ai",
     "checked": 4,
@@ -190,13 +136,13 @@
       },
       {
         "index": 2,
-        "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+        "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
         "numbers_checked": 1,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+        "title": "Silicon Valley, is this your king?",
         "numbers_checked": 0,
         "status": "verified"
       }
@@ -242,7 +188,7 @@
     "status_counts": {
       "verified": 4
     },
-    "verified_at": "2026-12-03T06:10:54.486658Z",
+    "verified_at": "2026-12-04T14:17:27.016775Z",
     "llm_adversary": false
   },
   "macro": {
@@ -287,7 +233,7 @@
       },
       {
         "metric": "unemployment_rate",
-        "value": 4.1,
+        "value": 4.0,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -305,7 +251,7 @@
       },
       {
         "metric": "treasury_10y",
-        "value": 5.06,
+        "value": 5.07,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -314,7 +260,7 @@
       },
       {
         "metric": "treasury_2y",
-        "value": 4.84,
+        "value": 4.86,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -332,7 +278,7 @@
       },
       {
         "metric": "yield_spread",
-        "value": 0.21999999999999975,
+        "value": 0.20999999999999996,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -344,7 +290,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-12-03T06:10:55.770542Z",
+    "verified_at": "2026-12-04T14:17:28.875447Z",
     "llm_adversary": false
   }
 }
