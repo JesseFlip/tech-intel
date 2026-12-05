@@ -1,30 +1,30 @@
 {
   "cyber": {
     "feed": "cyber",
-    "checked": 9,
+    "checked": 16,
     "items": [
       {
         "index": 0,
-        "title": "KeyHunter Operation: Harvard Alumni Data, Stanford Applications and LLM Key Theft",
-        "numbers_checked": 4,
+        "title": "CWPdoor: The Invisible Backdoor Living Inside Control Web Panel",
+        "numbers_checked": 2,
         "status": "verified"
       },
       {
         "index": 1,
-        "title": "Poisoned Source: APT29 Watering Holes Targets Mobile Devices",
-        "numbers_checked": 2,
+        "title": "Inside Phexia: A macOS malware delivered through ClickFix",
+        "numbers_checked": 3,
         "status": "verified"
       },
       {
         "index": 2,
-        "title": "Inside IRAHook: Unpacking an Electron-Wrapped Java RAT",
-        "numbers_checked": 1,
+        "title": "Summary of Malicious Program Distribution via Goddess of Victory: NIKKE PC Launcher",
+        "numbers_checked": 5,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "Lunex Stealer adds a new delivery route: a multi-stage JavaScript and PowerShell chain",
-        "numbers_checked": 2,
+        "title": "4EverAble2Shell three weeks on: who came after the first miner",
+        "numbers_checked": 6,
         "status": "verified"
       }
     ],
@@ -109,18 +109,81 @@
           "ok present in source text"
         ],
         "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 9
+      "verified": 16
     },
-    "verified_at": "2026-12-04T14:17:26.732378Z",
+    "verified_at": "2026-12-05T15:11:16.022273Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-12-04T14:17:28.875447Z",
+  "last_updated": "2026-12-05T15:11:17.531820Z",
   "ai": {
     "feed": "ai",
-    "checked": 4,
+    "checked": 3,
     "items": [
       {
         "index": 0,
@@ -136,13 +199,13 @@
       },
       {
         "index": 2,
-        "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-        "numbers_checked": 1,
+        "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+        "numbers_checked": 0,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "Silicon Valley, is this your king?",
+        "title": "Trump is flip-flopping on Jensen Huang — or is he?",
         "numbers_checked": 0,
         "status": "verified"
       }
@@ -174,21 +237,12 @@
           "ok present in source text"
         ],
         "notes": ""
-      },
-      {
-        "metric": "text:ai",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 4
+      "verified": 3
     },
-    "verified_at": "2026-12-04T14:17:27.016775Z",
+    "verified_at": "2026-12-05T15:11:16.190465Z",
     "llm_adversary": false
   },
   "macro": {
@@ -251,7 +305,7 @@
       },
       {
         "metric": "treasury_10y",
-        "value": 5.07,
+        "value": 5.08,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -278,7 +332,7 @@
       },
       {
         "metric": "yield_spread",
-        "value": 0.20999999999999996,
+        "value": 0.21999999999999975,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -290,7 +344,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-12-04T14:17:28.875447Z",
+    "verified_at": "2026-12-05T15:11:17.531820Z",
     "llm_adversary": false
   }
 }

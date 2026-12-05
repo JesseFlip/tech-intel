@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-05",
+  "timestamp": "2026-12-05T15:11:16.023014",
+  "category": "cyber",
+  "items": [
+    {
+      "title": "CWPdoor: The Invisible Backdoor Living Inside Control Web Panel",
+      "content": "A sophisticated passive backdoor named cwpdoor has been discovered targeting Control Web Panel (CWP), a free open-source server management control panel for Linux. The malware embeds malicious code directly into the legitimate cwpsrv binary and is triggered only by specially crafted HTTP requests containing cryptographic signatures. It executes commands remotely while suppressing access logs,... This pulse includes 6 indicators of compromise (IOCs). Associated malware: cwpdoor, Ebury - S0377.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6aeca135ab4fb550bdc9ee28",
+      "verification": "verified"
+    },
+    {
+      "title": "Inside Phexia: A macOS malware delivered through ClickFix",
+      "content": "Phexia is a modular macOS backdoor and infostealer actively distributed through ClickFix campaigns since late 2025. The malware employs a multi-stage infection chain beginning with Terminal command execution that downloads shell scripts, establishes persistence via LaunchAgents, and deploys AppleScript-based loaders. A significant evolution occurred in May 2026 when operators began using Polygon... This pulse includes 20 indicators of compromise (IOCs). Associated malware: Phexia, XMRig, MacSync.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6aec6059b2260af9dd811d39",
+      "verification": "verified"
+    },
+    {
+      "title": "Summary of Malicious Program Distribution via Goddess of Victory: NIKKE PC Launcher",
+      "content": "Level Infinite disclosed that the PC launcher for the game \"Goddess of Victory: NIKKE\" was compromised when four script files on the official CDN were tampered with between September 27 and November 4, 2026. The modified scripts downloaded a remote access agent (internally named K2F) that could execute arbitrary commands, steal credentials from browsers, cryptocurrency wallets, and cloud... This pulse includes 53 indicators of compromise (IOCs). Associated malware: K2F.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6aec3e073e76c608aeccf05d",
+      "verification": "verified"
+    },
+    {
+      "title": "4EverAble2Shell three weeks on: who came after the first miner",
+      "content": "A proof-of-concept exploit for Apache Axis vulnerability CVE-2024-90436 affecting N-central remote management servers was rapidly weaponized by multiple threat operators over three weeks starting November 12, 2024. Seventeen distinct sources deployed various payloads including cryptocurrency miners, remote control implants, credential harvesters, and reconnaissance tools. Most operators modified... This pulse includes 26 indicators of compromise (IOCs). Targeted industries: Technology.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b12e09a14bcfa1978ab19cf",
+      "verification": "verified"
+    }
+  ]
+}
