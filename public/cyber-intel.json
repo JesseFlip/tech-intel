@@ -1,30 +1,30 @@
 [
   {
+    "title": "Armorsteal Unpacked: Breaking Down a Python Malware Kit That Steals Data and Mines Crypto",
+    "content": "Armorsteal is a sophisticated Python-based malware kit that combines information stealing, cryptocurrency mining, and backdoor capabilities. Distributed through fake download pages for legitimate tools, it installs into C:\\Windows\\SystemHealth\\Update with three scheduled tasks maintaining persistence. The malware uses PyArmor obfuscation and includes sandbox evasion by checking for cloud... This pulse includes 37 indicators of compromise (IOCs). Associated malware: Armorsteal, XMRig.",
+    "linkText": "View on AlienVault OTX →",
+    "url": "https://otx.alienvault.com/pulse/6aeddff8a8cf552b829954c3",
+    "verification": "verified"
+  },
+  {
+    "title": "ARTEX: Agentic Asbestos",
+    "content": "ARTEX is an open-source, LLM-driven autonomous penetration testing framework released in July 2026 that integrates AI agents with reconnaissance and exploitation capabilities. As of November 2026, 1,465 hosts run exposed ARTEX consoles globally, with approximately 815 distinct deployments. CrowdStrike linked ARTEX usage to attacks against South Korean financial institutions, while Microsoft... This pulse includes 1 indicators of compromise (IOCs). Targeted industries: Finance. Associated malware: Cobalt Strike - S0154, Vshell, Adaptix C2.",
+    "linkText": "View on AlienVault OTX →",
+    "url": "https://otx.alienvault.com/pulse/6aed89b36eddd48d6b209367",
+    "verification": "verified"
+  },
+  {
+    "title": "A Dish Served Lukewarm: The Refrigerator Botnet",
+    "content": "Exposed Dixell/Copeland XWEB PRO refrigeration controllers are being exploited as abuse infrastructure. The STRIKE Team discovered a suspected SMTP botnet comprising nine IP addresses, with three confirmed as refrigeration controllers. These devices, used in supermarkets and cold storage facilities, remain exposed on the internet with unpatched vulnerabilities, particularly CVE-2026-25085.... This pulse includes 3 indicators of compromise (IOCs). Targeted industries: Retail.",
+    "linkText": "View on AlienVault OTX →",
+    "url": "https://otx.alienvault.com/pulse/6aed32c8b1c53b811aaa8bb0",
+    "verification": "verified"
+  },
+  {
     "title": "CWPdoor: The Invisible Backdoor Living Inside Control Web Panel",
     "content": "A sophisticated passive backdoor named cwpdoor has been discovered targeting Control Web Panel (CWP), a free open-source server management control panel for Linux. The malware embeds malicious code directly into the legitimate cwpsrv binary and is triggered only by specially crafted HTTP requests containing cryptographic signatures. It executes commands remotely while suppressing access logs,... This pulse includes 6 indicators of compromise (IOCs). Associated malware: cwpdoor, Ebury - S0377.",
     "linkText": "View on AlienVault OTX →",
     "url": "https://otx.alienvault.com/pulse/6aeca135ab4fb550bdc9ee28",
-    "verification": "verified"
-  },
-  {
-    "title": "Inside Phexia: A macOS malware delivered through ClickFix",
-    "content": "Phexia is a modular macOS backdoor and infostealer actively distributed through ClickFix campaigns since late 2025. The malware employs a multi-stage infection chain beginning with Terminal command execution that downloads shell scripts, establishes persistence via LaunchAgents, and deploys AppleScript-based loaders. A significant evolution occurred in May 2026 when operators began using Polygon... This pulse includes 20 indicators of compromise (IOCs). Associated malware: Phexia, XMRig, MacSync.",
-    "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6aec6059b2260af9dd811d39",
-    "verification": "verified"
-  },
-  {
-    "title": "Summary of Malicious Program Distribution via Goddess of Victory: NIKKE PC Launcher",
-    "content": "Level Infinite disclosed that the PC launcher for the game \"Goddess of Victory: NIKKE\" was compromised when four script files on the official CDN were tampered with between September 27 and November 4, 2026. The modified scripts downloaded a remote access agent (internally named K2F) that could execute arbitrary commands, steal credentials from browsers, cryptocurrency wallets, and cloud... This pulse includes 53 indicators of compromise (IOCs). Associated malware: K2F.",
-    "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6aec3e073e76c608aeccf05d",
-    "verification": "verified"
-  },
-  {
-    "title": "4EverAble2Shell three weeks on: who came after the first miner",
-    "content": "A proof-of-concept exploit for Apache Axis vulnerability CVE-2024-90436 affecting N-central remote management servers was rapidly weaponized by multiple threat operators over three weeks starting November 12, 2024. Seventeen distinct sources deployed various payloads including cryptocurrency miners, remote control implants, credential harvesters, and reconnaissance tools. Most operators modified... This pulse includes 26 indicators of compromise (IOCs). Targeted industries: Technology.",
-    "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b12e09a14bcfa1978ab19cf",
     "verification": "verified"
   }
 ]

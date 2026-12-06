@@ -1,30 +1,30 @@
 {
   "cyber": {
     "feed": "cyber",
-    "checked": 16,
+    "checked": 12,
     "items": [
       {
         "index": 0,
-        "title": "CWPdoor: The Invisible Backdoor Living Inside Control Web Panel",
-        "numbers_checked": 2,
+        "title": "Armorsteal Unpacked: Breaking Down a Python Malware Kit That Steals Data and Mines Crypto",
+        "numbers_checked": 1,
         "status": "verified"
       },
       {
         "index": 1,
-        "title": "Inside Phexia: A macOS malware delivered through ClickFix",
-        "numbers_checked": 3,
+        "title": "ARTEX: Agentic Asbestos",
+        "numbers_checked": 7,
         "status": "verified"
       },
       {
         "index": 2,
-        "title": "Summary of Malicious Program Distribution via Goddess of Victory: NIKKE PC Launcher",
-        "numbers_checked": 5,
+        "title": "A Dish Served Lukewarm: The Refrigerator Botnet",
+        "numbers_checked": 2,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "4EverAble2Shell three weeks on: who came after the first miner",
-        "numbers_checked": 6,
+        "title": "CWPdoor: The Invisible Backdoor Living Inside Control Web Panel",
+        "numbers_checked": 2,
         "status": "verified"
       }
     ],
@@ -136,51 +136,15 @@
           "ok present in source text"
         ],
         "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 16
+      "verified": 12
     },
-    "verified_at": "2026-12-05T15:11:16.022273Z",
+    "verified_at": "2026-12-06T15:12:35.883392Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-12-05T15:11:17.531820Z",
+  "last_updated": "2026-12-06T15:12:37.302127Z",
   "ai": {
     "feed": "ai",
     "checked": 3,
@@ -199,13 +163,13 @@
       },
       {
         "index": 2,
-        "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+        "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
         "numbers_checked": 0,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+        "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
         "numbers_checked": 0,
         "status": "verified"
       }
@@ -242,7 +206,7 @@
     "status_counts": {
       "verified": 3
     },
-    "verified_at": "2026-12-05T15:11:16.190465Z",
+    "verified_at": "2026-12-06T15:12:36.343792Z",
     "llm_adversary": false
   },
   "macro": {
@@ -344,7 +308,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-12-05T15:11:17.531820Z",
+    "verified_at": "2026-12-06T15:12:37.302127Z",
     "llm_adversary": false
   }
 }
