@@ -1,5 +1,12 @@
 [
   {
+    "title": "ARTEX abuse expands as cybercriminals target financial sector",
+    "content": "In October 2026, the Cambodia-based threat actor Storm-3358 began leveraging the agentic AI offensive framework ARTEX to target financial organizations primarily in Southeast Asia and select global institutions. The group combines ARTEX with conventional automated tools to scan internet-connected systems, exploit vulnerabilities including anonymous file upload and server-side request forgery, and... Targeted industries: Finance. Associated malware: ARTEX, WISP, vshell.",
+    "linkText": "View on AlienVault OTX →",
+    "url": "https://otx.alienvault.com/pulse/6aeeb5bc2f487ae6d84ea7e9",
+    "verification": "verified"
+  },
+  {
     "title": "Armorsteal Unpacked: Breaking Down a Python Malware Kit That Steals Data and Mines Crypto",
     "content": "Armorsteal is a sophisticated Python-based malware kit that combines information stealing, cryptocurrency mining, and backdoor capabilities. Distributed through fake download pages for legitimate tools, it installs into C:\\Windows\\SystemHealth\\Update with three scheduled tasks maintaining persistence. The malware uses PyArmor obfuscation and includes sandbox evasion by checking for cloud... This pulse includes 37 indicators of compromise (IOCs). Associated malware: Armorsteal, XMRig.",
     "linkText": "View on AlienVault OTX →",
@@ -18,13 +25,6 @@
     "content": "Exposed Dixell/Copeland XWEB PRO refrigeration controllers are being exploited as abuse infrastructure. The STRIKE Team discovered a suspected SMTP botnet comprising nine IP addresses, with three confirmed as refrigeration controllers. These devices, used in supermarkets and cold storage facilities, remain exposed on the internet with unpatched vulnerabilities, particularly CVE-2026-25085.... This pulse includes 3 indicators of compromise (IOCs). Targeted industries: Retail.",
     "linkText": "View on AlienVault OTX →",
     "url": "https://otx.alienvault.com/pulse/6aed32c8b1c53b811aaa8bb0",
-    "verification": "verified"
-  },
-  {
-    "title": "CWPdoor: The Invisible Backdoor Living Inside Control Web Panel",
-    "content": "A sophisticated passive backdoor named cwpdoor has been discovered targeting Control Web Panel (CWP), a free open-source server management control panel for Linux. The malware embeds malicious code directly into the legitimate cwpsrv binary and is triggered only by specially crafted HTTP requests containing cryptographic signatures. It executes commands remotely while suppressing access logs,... This pulse includes 6 indicators of compromise (IOCs). Associated malware: cwpdoor, Ebury - S0377.",
-    "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6aeca135ab4fb550bdc9ee28",
     "verification": "verified"
   }
 ]
