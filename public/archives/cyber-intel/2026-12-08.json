@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-08",
+  "timestamp": "2026-12-08T17:38:16.035307",
+  "category": "cyber",
+  "items": [
+    {
+      "title": "Kimsuky Attacks Targeting Japanese Organizations in 2026",
+      "content": "In October 2026, the Kimsuky threat group conducted spear-phishing attacks against organizations in Japan using spoofed sender emails. The attacks involved links to cloud storage hosting compressed archives containing malicious shortcut files disguised with PDF icons. Upon execution, a multi-stage infection chain deploys VBS and batch files that download decoy PDFs while establishing persistence... This pulse includes 16 indicators of compromise (IOCs).",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b1770c5567269919b1a94e8",
+      "verification": "verified"
+    },
+    {
+      "title": "Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software Downloads",
+      "content": "A large-scale distribution campaign leveraged over 3,500 GitHub repositories across 350+ accounts to spread Mops Stealer, an information-stealing malware. The operation used fake software lures including Roblox scripts, game cheats, cracked applications, AI tools, and crypto bots, with many targeting specific languages like Turkish, Polish, and German. Accounts were created months in advance... This pulse includes 158 indicators of compromise (IOCs). Associated malware: Mops Stealer.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b17bbbbee0098e7094ea229",
+      "verification": "verified"
+    },
+    {
+      "title": "Inside a 500,000-Domain SEO Poisoning Ecosystem",
+      "content": "An investigation uncovered a massive SEO poisoning operation spanning over 500,000 domains that redirects users searching for gaming content, particularly Roblox-related queries, to adult websites. The scheme exploits free hosting platforms like Cloudflare Pages, Netlify, and Vercel, using 165,000 enumerated domains that deploy malicious overlays forcing redirects through the Adsterra ad network.... This pulse includes 13 indicators of compromise (IOCs). Targeted industries: Education, Technology, Media.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b17c03ef5f7decbb6d8164d",
+      "verification": "verified"
+    },
+    {
+      "title": "QuartzLine Malware Hides Inside PDF Reader to Steal Chrome History and Evade Removal",
+      "content": "QuartzLine malware was distributed in October 2026 as a versioned Windows installer disguised as a PDF reader application. The malware utilized scheduled tasks for persistence and was designed to steal Google Chrome browsing history from infected systems. It demonstrated sophisticated evasion capabilities by replacing its original task and executable with new versions, making removal difficult.... This pulse includes 2 indicators of compromise (IOCs). Targeted industries: Education, Government, Healthcare. Associated malware: QuartzLine.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b17cb33dc856c3c36ec1939",
+      "verification": "verified"
+    }
+  ]
+}

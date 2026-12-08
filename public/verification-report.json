@@ -1,29 +1,29 @@
 {
   "cyber": {
     "feed": "cyber",
-    "checked": 12,
+    "checked": 11,
     "items": [
       {
         "index": 0,
-        "title": "ARTEX abuse expands as cybercriminals target financial sector",
-        "numbers_checked": 2,
+        "title": "Kimsuky Attacks Targeting Japanese Organizations in 2026",
+        "numbers_checked": 3,
         "status": "verified"
       },
       {
         "index": 1,
-        "title": "Armorsteal Unpacked: Breaking Down a Python Malware Kit That Steals Data and Mines Crypto",
-        "numbers_checked": 1,
+        "title": "Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software Downloads",
+        "numbers_checked": 3,
         "status": "verified"
       },
       {
         "index": 2,
-        "title": "ARTEX: Agentic Asbestos",
-        "numbers_checked": 7,
+        "title": "Inside a 500,000-Domain SEO Poisoning Ecosystem",
+        "numbers_checked": 3,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "A Dish Served Lukewarm: The Refrigerator Botnet",
+        "title": "QuartzLine Malware Hides Inside PDF Reader to Steal Chrome History and Evade Removal",
         "numbers_checked": 2,
         "status": "verified"
       }
@@ -127,27 +127,18 @@
           "ok present in source text"
         ],
         "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 12
+      "verified": 11
     },
-    "verified_at": "2026-12-07T18:24:30.579339Z",
+    "verified_at": "2026-12-08T17:38:16.034424Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-12-07T18:24:32.221288Z",
+  "last_updated": "2026-12-08T17:38:19.557662Z",
   "ai": {
     "feed": "ai",
-    "checked": 3,
+    "checked": 5,
     "items": [
       {
         "index": 0,
@@ -163,14 +154,14 @@
       },
       {
         "index": 2,
-        "title": "Welcome to the age of AI paranoia",
-        "numbers_checked": 0,
+        "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+        "numbers_checked": 1,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "Apple could build an App Store for AI agents",
-        "numbers_checked": 0,
+        "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+        "numbers_checked": 1,
         "status": "verified"
       }
     ],
@@ -201,12 +192,30 @@
           "ok present in source text"
         ],
         "notes": ""
+      },
+      {
+        "metric": "text:ai",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:ai",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 3
+      "verified": 5
     },
-    "verified_at": "2026-12-07T18:24:30.823496Z",
+    "verified_at": "2026-12-08T17:38:16.464709Z",
     "llm_adversary": false
   },
   "macro": {
@@ -269,7 +278,7 @@
       },
       {
         "metric": "treasury_10y",
-        "value": 5.08,
+        "value": 5.01,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -278,7 +287,7 @@
       },
       {
         "metric": "treasury_2y",
-        "value": 4.86,
+        "value": 4.79,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -308,7 +317,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-12-07T18:24:32.221288Z",
+    "verified_at": "2026-12-08T17:38:19.557662Z",
     "llm_adversary": false
   }
 }

@@ -1,30 +1,30 @@
 [
   {
-    "title": "ARTEX abuse expands as cybercriminals target financial sector",
-    "content": "In October 2026, the Cambodia-based threat actor Storm-3358 began leveraging the agentic AI offensive framework ARTEX to target financial organizations primarily in Southeast Asia and select global institutions. The group combines ARTEX with conventional automated tools to scan internet-connected systems, exploit vulnerabilities including anonymous file upload and server-side request forgery, and... Targeted industries: Finance. Associated malware: ARTEX, WISP, vshell.",
+    "title": "Kimsuky Attacks Targeting Japanese Organizations in 2026",
+    "content": "In October 2026, the Kimsuky threat group conducted spear-phishing attacks against organizations in Japan using spoofed sender emails. The attacks involved links to cloud storage hosting compressed archives containing malicious shortcut files disguised with PDF icons. Upon execution, a multi-stage infection chain deploys VBS and batch files that download decoy PDFs while establishing persistence... This pulse includes 16 indicators of compromise (IOCs).",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6aeeb5bc2f487ae6d84ea7e9",
+    "url": "https://otx.alienvault.com/pulse/6b1770c5567269919b1a94e8",
     "verification": "verified"
   },
   {
-    "title": "Armorsteal Unpacked: Breaking Down a Python Malware Kit That Steals Data and Mines Crypto",
-    "content": "Armorsteal is a sophisticated Python-based malware kit that combines information stealing, cryptocurrency mining, and backdoor capabilities. Distributed through fake download pages for legitimate tools, it installs into C:\\Windows\\SystemHealth\\Update with three scheduled tasks maintaining persistence. The malware uses PyArmor obfuscation and includes sandbox evasion by checking for cloud... This pulse includes 37 indicators of compromise (IOCs). Associated malware: Armorsteal, XMRig.",
+    "title": "Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software Downloads",
+    "content": "A large-scale distribution campaign leveraged over 3,500 GitHub repositories across 350+ accounts to spread Mops Stealer, an information-stealing malware. The operation used fake software lures including Roblox scripts, game cheats, cracked applications, AI tools, and crypto bots, with many targeting specific languages like Turkish, Polish, and German. Accounts were created months in advance... This pulse includes 158 indicators of compromise (IOCs). Associated malware: Mops Stealer.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6aeddff8a8cf552b829954c3",
+    "url": "https://otx.alienvault.com/pulse/6b17bbbbee0098e7094ea229",
     "verification": "verified"
   },
   {
-    "title": "ARTEX: Agentic Asbestos",
-    "content": "ARTEX is an open-source, LLM-driven autonomous penetration testing framework released in July 2026 that integrates AI agents with reconnaissance and exploitation capabilities. As of November 2026, 1,465 hosts run exposed ARTEX consoles globally, with approximately 815 distinct deployments. CrowdStrike linked ARTEX usage to attacks against South Korean financial institutions, while Microsoft... This pulse includes 1 indicators of compromise (IOCs). Targeted industries: Finance. Associated malware: Cobalt Strike - S0154, Vshell, Adaptix C2.",
+    "title": "Inside a 500,000-Domain SEO Poisoning Ecosystem",
+    "content": "An investigation uncovered a massive SEO poisoning operation spanning over 500,000 domains that redirects users searching for gaming content, particularly Roblox-related queries, to adult websites. The scheme exploits free hosting platforms like Cloudflare Pages, Netlify, and Vercel, using 165,000 enumerated domains that deploy malicious overlays forcing redirects through the Adsterra ad network.... This pulse includes 13 indicators of compromise (IOCs). Targeted industries: Education, Technology, Media.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6aed89b36eddd48d6b209367",
+    "url": "https://otx.alienvault.com/pulse/6b17c03ef5f7decbb6d8164d",
     "verification": "verified"
   },
   {
-    "title": "A Dish Served Lukewarm: The Refrigerator Botnet",
-    "content": "Exposed Dixell/Copeland XWEB PRO refrigeration controllers are being exploited as abuse infrastructure. The STRIKE Team discovered a suspected SMTP botnet comprising nine IP addresses, with three confirmed as refrigeration controllers. These devices, used in supermarkets and cold storage facilities, remain exposed on the internet with unpatched vulnerabilities, particularly CVE-2026-25085.... This pulse includes 3 indicators of compromise (IOCs). Targeted industries: Retail.",
+    "title": "QuartzLine Malware Hides Inside PDF Reader to Steal Chrome History and Evade Removal",
+    "content": "QuartzLine malware was distributed in October 2026 as a versioned Windows installer disguised as a PDF reader application. The malware utilized scheduled tasks for persistence and was designed to steal Google Chrome browsing history from infected systems. It demonstrated sophisticated evasion capabilities by replacing its original task and executable with new versions, making removal difficult.... This pulse includes 2 indicators of compromise (IOCs). Targeted industries: Education, Government, Healthcare. Associated malware: QuartzLine.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6aed32c8b1c53b811aaa8bb0",
+    "url": "https://otx.alienvault.com/pulse/6b17cb33dc856c3c36ec1939",
     "verification": "verified"
   }
 ]
