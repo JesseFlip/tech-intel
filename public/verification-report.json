@@ -1,29 +1,29 @@
 {
   "cyber": {
     "feed": "cyber",
-    "checked": 11,
+    "checked": 6,
     "items": [
       {
         "index": 0,
-        "title": "Kimsuky Attacks Targeting Japanese Organizations in 2026",
-        "numbers_checked": 3,
+        "title": "ClickFix campaign targets crypto users with AI coding agent",
+        "numbers_checked": 1,
         "status": "verified"
       },
       {
         "index": 1,
-        "title": "Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software Downloads",
-        "numbers_checked": 3,
+        "title": "QuartzLine's Update Checker Routine Hides a Multi-Stage Persistence Campaign",
+        "numbers_checked": 2,
         "status": "verified"
       },
       {
         "index": 2,
-        "title": "Inside a 500,000-Domain SEO Poisoning Ecosystem",
-        "numbers_checked": 3,
+        "title": "QuickBooks Tech Support Scam Hides an Account in QBO",
+        "numbers_checked": 1,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "QuartzLine Malware Hides Inside PDF Reader to Steal Chrome History and Evade Removal",
+        "title": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
         "numbers_checked": 2,
         "status": "verified"
       }
@@ -82,63 +82,18 @@
           "ok present in source text"
         ],
         "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 11
+      "verified": 6
     },
-    "verified_at": "2026-12-08T17:38:16.034424Z",
+    "verified_at": "2026-12-09T19:55:55.905117Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-12-08T17:38:19.557662Z",
+  "last_updated": "2026-12-09T19:56:01.282831Z",
   "ai": {
     "feed": "ai",
-    "checked": 5,
+    "checked": 3,
     "items": [
       {
         "index": 0,
@@ -154,14 +109,14 @@
       },
       {
         "index": 2,
-        "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-        "numbers_checked": 1,
+        "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+        "numbers_checked": 0,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-        "numbers_checked": 1,
+        "title": "The transition to post-quantum cryptography is urgent but confusing",
+        "numbers_checked": 0,
         "status": "verified"
       }
     ],
@@ -192,30 +147,12 @@
           "ok present in source text"
         ],
         "notes": ""
-      },
-      {
-        "metric": "text:ai",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:ai",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 5
+      "verified": 3
     },
-    "verified_at": "2026-12-08T17:38:16.464709Z",
+    "verified_at": "2026-12-09T19:55:56.799520Z",
     "llm_adversary": false
   },
   "macro": {
@@ -317,7 +254,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-12-08T17:38:19.557662Z",
+    "verified_at": "2026-12-09T19:56:01.282831Z",
     "llm_adversary": false
   }
 }
