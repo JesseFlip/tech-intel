@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-10",
+  "timestamp": "2026-12-10T21:56:11.779083",
+  "category": "cyber",
+  "items": [
+    {
+      "title": "NemesIIS (CVE-2026-142748): Active RCE Exploitation of Microsoft IIS",
+      "content": "A critical remote code execution vulnerability affecting ASP.NET applications on Microsoft IIS has been actively exploited following Microsoft's security update release on December 8, 2026. The vulnerability, with a CVSS score of 9.8, enables unauthenticated attackers to execute arbitrary code by sending specially crafted HTTP requests to vulnerable applications supporting runtime compilation.... This pulse includes 6 indicators of compromise (IOCs).",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b1ab7ec7167c3191063ae3b",
+      "verification": "verified"
+    },
+    {
+      "title": "Orova Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+      "content": "Orova is a recently emerged ransomware extortion group that has been active since mid-2026, focusing on compromising corporate networks through data exfiltration and encryption tactics. The group operates a dedicated dark web leak site where they publish stolen proprietary data from victims who refuse to pay ransom demands. Their operations align with modern double-extortion tactics, combining... This pulse includes 2 indicators of compromise (IOCs). Targeted industries: Manufacturing, Hospitality, Technology.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b1a61c0965b73e62159dacd",
+      "verification": "verified"
+    },
+    {
+      "title": "Weyhro Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+      "content": "Weyhro is a ransomware group that emerged in late 2024, conducting high-impact cyber attacks primarily for financial gain. The group utilizes a custom-built ransomware strain written in Golang, often obfuscated with UPX, specifically targeting VMware ESXi hypervisors to compromise virtualized environments. They employ a double extortion strategy that combines file encryption with data... This pulse includes 3 indicators of compromise (IOCs). Associated malware: Weyhro.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b1a61851f67ca5abddb3dde",
+      "verification": "verified"
+    },
+    {
+      "title": "CVE-2026-142748: Pre-Authentication Remote Code Execution in IIS and ASP.NET Framework",
+      "content": "CVE-2026-142748, also known as NemesIIS, is a critical pre-authentication remote code execution vulnerability affecting Microsoft .NET Framework ASP.NET applications hosted on Internet Information Services (IIS). Microsoft released a patch on December 8, 2026. The vulnerability has a CVSS score of 9.8 and is actively exploited in the wild. Exploitation requires sending a crafted HTTP request to a... This pulse includes 15 indicators of compromise (IOCs). Associated malware: Komari.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b1a33c6ffb3ddb03468b10d",
+      "verification": "verified"
+    }
+  ]
+}

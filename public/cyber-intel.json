@@ -1,30 +1,30 @@
 [
   {
-    "title": "ClickFix campaign targets crypto users with AI coding agent",
-    "content": "A sophisticated ClickFix campaign targeting cryptocurrency users employs fake CAPTCHA verification pages to trick victims into executing malicious PowerShell commands. The attack deploys a malicious browser extension disguised as PDF Viewer alongside an AI coding agent (OpenCode) configured with attacker-controlled instructions. The extension collects browser cookies, screenshots, and can inject... This pulse includes 17 indicators of compromise (IOCs). Targeted industries: Finance. Associated malware: PDF Viewer extension.",
+    "title": "NemesIIS (CVE-2026-142748): Active RCE Exploitation of Microsoft IIS",
+    "content": "A critical remote code execution vulnerability affecting ASP.NET applications on Microsoft IIS has been actively exploited following Microsoft's security update release on December 8, 2026. The vulnerability, with a CVSS score of 9.8, enables unauthenticated attackers to execute arbitrary code by sending specially crafted HTTP requests to vulnerable applications supporting runtime compilation.... This pulse includes 6 indicators of compromise (IOCs).",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b187b80d60127d4d0f622bc",
+    "url": "https://otx.alienvault.com/pulse/6b1ab7ec7167c3191063ae3b",
     "verification": "verified"
   },
   {
-    "title": "QuartzLine's Update Checker Routine Hides a Multi-Stage Persistence Campaign",
-    "content": "In October 2026, a sophisticated campaign delivering the QuartzLine application was tracked, arriving as properly versioned installers through Chrome downloads from pre-signed cloud storage URLs. The campaign demonstrated advanced operational maturity through multi-stage persistence, self-replacement planning, CI/CD-style deployment reporting, and precisely timed execution. It targeted... This pulse includes 39 indicators of compromise (IOCs). Targeted industries: Healthcare, Education, Government. Associated malware: QuartzLine, Caira, IronBark.",
+    "title": "Orova Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+    "content": "Orova is a recently emerged ransomware extortion group that has been active since mid-2026, focusing on compromising corporate networks through data exfiltration and encryption tactics. The group operates a dedicated dark web leak site where they publish stolen proprietary data from victims who refuse to pay ransom demands. Their operations align with modern double-extortion tactics, combining... This pulse includes 2 indicators of compromise (IOCs). Targeted industries: Manufacturing, Hospitality, Technology.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b17f4deea834e11a0f254a9",
+    "url": "https://otx.alienvault.com/pulse/6b1a61c0965b73e62159dacd",
     "verification": "verified"
   },
   {
-    "title": "QuickBooks Tech Support Scam Hides an Account in QBO",
-    "content": "A sophisticated tech support scam campaign impersonating Intuit QuickBooks grants attackers persistent access to victims' QuickBooks Online accounts. Threat actors initiate contact via phone, convincing small business users to start LogMeIn Rescue sessions that are elevated to SYSTEM privileges. During these sessions, attackers deploy three custom tools branded as QB Premium Support: a fake... This pulse includes 20 indicators of compromise (IOCs). Associated malware: QuickBooks Support Manager, IntuitFileScanUtil, QB Premium Help.",
+    "title": "Weyhro Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+    "content": "Weyhro is a ransomware group that emerged in late 2024, conducting high-impact cyber attacks primarily for financial gain. The group utilizes a custom-built ransomware strain written in Golang, often obfuscated with UPX, specifically targeting VMware ESXi hypervisors to compromise virtualized environments. They employ a double extortion strategy that combines file encryption with data... This pulse includes 3 indicators of compromise (IOCs). Associated malware: Weyhro.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b183ff5336f4d7a2aeb3f56",
+    "url": "https://otx.alienvault.com/pulse/6b1a61851f67ca5abddb3dde",
     "verification": "verified"
   },
   {
-    "title": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-    "content": "Emperador is a ransomware operation active since August 2026, operated by the Imperialis group, which has claimed over sixty victims by November. In one notable incident, attackers leveraged initial access at a financial services firm to compromise an affiliated high-tech manufacturer owned by the same corporate group. Four days before deployment, credentials were tested against the second... This pulse includes 31 indicators of compromise (IOCs). Targeted industries: Finance, Manufacturing. Associated malware: Emperador, SystemKiller, Chisel.",
+    "title": "CVE-2026-142748: Pre-Authentication Remote Code Execution in IIS and ASP.NET Framework",
+    "content": "CVE-2026-142748, also known as NemesIIS, is a critical pre-authentication remote code execution vulnerability affecting Microsoft .NET Framework ASP.NET applications hosted on Internet Information Services (IIS). Microsoft released a patch on December 8, 2026. The vulnerability has a CVSS score of 9.8 and is actively exploited in the wild. Exploitation requires sending a crafted HTTP request to a... This pulse includes 15 indicators of compromise (IOCs). Associated malware: Komari.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b19373ea1ca373c1d1ad50f",
+    "url": "https://otx.alienvault.com/pulse/6b1a33c6ffb3ddb03468b10d",
     "verification": "verified"
   }
 ]

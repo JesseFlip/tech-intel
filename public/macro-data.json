@@ -1,9 +1,9 @@
 {
   "inflation": {
     "cpi": {
-      "value": 337.476,
-      "yoy": 3.8186443858575143,
-      "date": "2026-10-01"
+      "value": 337.196,
+      "yoy": 3.732507237058674,
+      "date": "2026-11-01"
     },
     "core_pce": {
       "value": 131.312,
@@ -20,17 +20,17 @@
     "date": "2026-11-01"
   },
   "yield_curve": {
-    "ten_year": 5.01,
-    "two_year": 4.79,
-    "spread": 0.21999999999999975,
+    "ten_year": 4.92,
+    "two_year": 4.78,
+    "spread": 0.13999999999999968,
     "inverted": false,
-    "date": "2026-12-07"
+    "date": "2026-12-09"
   },
   "sentiment": {
     "consumer_sentiment": 48.0,
     "date": "2026-10-01"
   },
-  "last_updated": "2026-12-09T19:56:01.282389Z",
+  "last_updated": "2026-12-10T21:56:13.953577Z",
   "_verification": {
     "status_counts": {
       "verified": 10

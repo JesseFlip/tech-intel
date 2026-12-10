@@ -1,30 +1,30 @@
 {
   "cyber": {
     "feed": "cyber",
-    "checked": 6,
+    "checked": 14,
     "items": [
       {
         "index": 0,
-        "title": "ClickFix campaign targets crypto users with AI coding agent",
-        "numbers_checked": 1,
+        "title": "NemesIIS (CVE-2026-142748): Active RCE Exploitation of Microsoft IIS",
+        "numbers_checked": 5,
         "status": "verified"
       },
       {
         "index": 1,
-        "title": "QuartzLine's Update Checker Routine Hides a Multi-Stage Persistence Campaign",
+        "title": "Orova Ransomware Group: Victims, Leak Site, TTPs & IOCs",
         "numbers_checked": 2,
         "status": "verified"
       },
       {
         "index": 2,
-        "title": "QuickBooks Tech Support Scam Hides an Account in QBO",
-        "numbers_checked": 1,
+        "title": "Weyhro Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+        "numbers_checked": 2,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "numbers_checked": 2,
+        "title": "CVE-2026-142748: Pre-Authentication Remote Code Execution in IIS and ASP.NET Framework",
+        "numbers_checked": 5,
         "status": "verified"
       }
     ],
@@ -82,18 +82,90 @@
           "ok present in source text"
         ],
         "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 6
+      "verified": 14
     },
-    "verified_at": "2026-12-09T19:55:55.905117Z",
+    "verified_at": "2026-12-10T21:56:11.762446Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-12-09T19:56:01.282831Z",
+  "last_updated": "2026-12-10T21:56:13.953929Z",
   "ai": {
     "feed": "ai",
-    "checked": 3,
+    "checked": 6,
     "items": [
       {
         "index": 0,
@@ -109,18 +181,45 @@
       },
       {
         "index": 2,
-        "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+        "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
         "numbers_checked": 0,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "The transition to post-quantum cryptography is urgent but confusing",
-        "numbers_checked": 0,
+        "title": "Google’s new Gemini transcription models are built right into the app",
+        "numbers_checked": 3,
         "status": "verified"
       }
     ],
     "verdicts": [
+      {
+        "metric": "text:ai",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:ai",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:ai",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
       {
         "metric": "text:ai",
         "value": null,
@@ -150,9 +249,9 @@
       }
     ],
     "status_counts": {
-      "verified": 3
+      "verified": 6
     },
-    "verified_at": "2026-12-09T19:55:56.799520Z",
+    "verified_at": "2026-12-10T21:56:12.313192Z",
     "llm_adversary": false
   },
   "macro": {
@@ -161,7 +260,7 @@
     "verdicts": [
       {
         "metric": "cpi_yoy",
-        "value": 3.8186443858575143,
+        "value": 3.732507237058674,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -179,7 +278,7 @@
       },
       {
         "metric": "cpi_value",
-        "value": 337.476,
+        "value": 337.196,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -215,7 +314,7 @@
       },
       {
         "metric": "treasury_10y",
-        "value": 5.01,
+        "value": 4.92,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -224,7 +323,7 @@
       },
       {
         "metric": "treasury_2y",
-        "value": 4.79,
+        "value": 4.78,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -242,7 +341,7 @@
       },
       {
         "metric": "yield_spread",
-        "value": 0.21999999999999975,
+        "value": 0.13999999999999968,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -254,7 +353,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-12-09T19:56:01.282831Z",
+    "verified_at": "2026-12-10T21:56:13.953929Z",
     "llm_adversary": false
   }
 }
