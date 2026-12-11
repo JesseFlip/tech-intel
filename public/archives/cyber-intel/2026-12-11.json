@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-11",
+  "timestamp": "2026-12-11T22:50:05.484751",
+  "category": "cyber",
+  "items": [
+    {
+      "title": "TURNTAG by the Numbers: Internet Scan Data Versus Attacker Logs",
+      "content": "In July 2026, coordinated cyberattacks compromised multiple water and wastewater facilities across at least 12 U.S. states using TURNTAG, the tenth known ICS-specific malware. The campaign occurred in two waves targeting Rockwell Automation PLCs: first against MicroLogix 1100/1400 controllers (July 26-27) and second against CompactLogix controllers (July 28-31). Attackers stopped control logic,... This pulse includes 2 indicators of compromise (IOCs). Targeted industries: Energy, Government, Water. Associated malware: TURNTAG.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b1c6891e5e310d01fb84fa3",
+      "verification": "verified"
+    },
+    {
+      "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard's .NET arsenal",
+      "content": "Russian state actor Secret Blizzard employs sophisticated custom .NET-based espionage frameworks featuring modular architectures, layered communications, and custom obfuscation for persistent intelligence collection. This analysis examines the backdoor ShadowWraith and multi-component framework FrostyStash (STOCKSTAY), along with custom obfuscator FrostyMorph (K1MORPHER). ShadowWraith, used by... This pulse includes 14 indicators of compromise (IOCs). Targeted industries: Government, Defense. Associated malware: ShadowWraith, FrostyStash, FrostyMorph.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b1c68907e87a6dea9872816",
+      "verification": "verified"
+    },
+    {
+      "title": "NemesIIS Exploitation (CVE-2026-142748)",
+      "content": "In early December 2026, multiple threat actors exploited CVE-2026-142748, a critical remote code execution vulnerability in Microsoft IIS and ASP.NET Framework. Since December 9, hundreds of successful exploits occurred across manufacturing, government, and healthcare sectors, resulting in approximately 190 investigations. Attackers deployed various payloads including Cobalt Strike, XMRig... This pulse includes 27 indicators of compromise (IOCs). Targeted industries: Manufacturing, Government, Healthcare. Associated malware: Cobalt Strike - S0154, XMRig, AntSword.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b1c04e30ea591c981b0bd5b",
+      "verification": "verified"
+    },
+    {
+      "title": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
+      "content": "Threat actors exploited hype around GTA VI by distributing malware through GitHub repositories disguised as game emulators. The campaign used a fake PlayStation 5 emulator setup that employed DLL sideloading with a legitimate gVim text editor binary to load malicious code. An AutoIt loader established persistence through scheduled tasks and deployed an infostealer capable of harvesting browser... This pulse includes 5 indicators of compromise (IOCs).",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b1bf0bc5a758f18f7be71fe",
+      "verification": "verified"
+    }
+  ]
+}

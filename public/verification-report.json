@@ -1,30 +1,30 @@
 {
   "cyber": {
     "feed": "cyber",
-    "checked": 14,
+    "checked": 18,
     "items": [
       {
         "index": 0,
-        "title": "NemesIIS (CVE-2026-142748): Active RCE Exploitation of Microsoft IIS",
-        "numbers_checked": 5,
+        "title": "TURNTAG by the Numbers: Internet Scan Data Versus Attacker Logs",
+        "numbers_checked": 9,
         "status": "verified"
       },
       {
         "index": 1,
-        "title": "Orova Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+        "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard's .NET arsenal",
         "numbers_checked": 2,
         "status": "verified"
       },
       {
         "index": 2,
-        "title": "Weyhro Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "numbers_checked": 2,
+        "title": "NemesIIS Exploitation (CVE-2026-142748)",
+        "numbers_checked": 6,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "CVE-2026-142748: Pre-Authentication Remote Code Execution in IIS and ASP.NET Framework",
-        "numbers_checked": 5,
+        "title": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
+        "numbers_checked": 1,
         "status": "verified"
       }
     ],
@@ -154,18 +154,54 @@
           "ok present in source text"
         ],
         "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 14
+      "verified": 18
     },
-    "verified_at": "2026-12-10T21:56:11.762446Z",
+    "verified_at": "2026-12-11T22:50:05.484157Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-12-10T21:56:13.953929Z",
+  "last_updated": "2026-12-11T22:50:07.835899Z",
   "ai": {
     "feed": "ai",
-    "checked": 6,
+    "checked": 5,
     "items": [
       {
         "index": 0,
@@ -181,14 +217,14 @@
       },
       {
         "index": 2,
-        "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-        "numbers_checked": 0,
+        "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+        "numbers_checked": 1,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "Google’s new Gemini transcription models are built right into the app",
-        "numbers_checked": 3,
+        "title": "The minimalist phones are starting to figure it out",
+        "numbers_checked": 1,
         "status": "verified"
       }
     ],
@@ -237,21 +273,12 @@
           "ok present in source text"
         ],
         "notes": ""
-      },
-      {
-        "metric": "text:ai",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 6
+      "verified": 5
     },
-    "verified_at": "2026-12-10T21:56:12.313192Z",
+    "verified_at": "2026-12-11T22:50:05.939421Z",
     "llm_adversary": false
   },
   "macro": {
@@ -314,7 +341,7 @@
       },
       {
         "metric": "treasury_10y",
-        "value": 4.92,
+        "value": 4.93,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -341,7 +368,7 @@
       },
       {
         "metric": "yield_spread",
-        "value": 0.13999999999999968,
+        "value": 0.14999999999999947,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -353,7 +380,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-12-10T21:56:13.953929Z",
+    "verified_at": "2026-12-11T22:50:07.835899Z",
     "llm_adversary": false
   }
 }
