@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-12",
+  "timestamp": "2026-12-12T21:31:00.666763",
+  "category": "cyber",
+  "items": [
+    {
+      "title": "ScreenConnect Attack: SCKit Turns Remote Support Into an Attack Platform",
+      "content": "On November 11, 2026, widespread unauthorized ScreenConnect deployments were detected originating from legitimate cloud-hosted management instances. The investigation uncovered SCKit, a malicious toolkit designed to abuse ScreenConnect's remote management functionality. SCKit combines rogue remote access installations with attempts to compromise technicians through a Guest-to-Host file execution... This pulse includes 8 indicators of compromise (IOCs). Associated malware: SCKit, RelayTrap, ToolboxRelayUploader.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6af5e214a7ab22c3761899ed",
+      "verification": "verified"
+    },
+    {
+      "title": "PHP2Shell Exploitation on Check Point Gateway",
+      "content": "In late October 2026, approximately one week after security fixes became available, attackers exploited vulnerable Mobile Access portals on Security Gateways, targeting Israeli organizations from IP address 130.94.19[.]204. The exploitation leveraged PHP2Shell vulnerabilities to gain initial access, followed by privilege escalation to root level. Attackers deployed PHP webshells for persistence,... This pulse includes 17 indicators of compromise (IOCs). Associated malware: PHP2Shell, TSGA, TSProxy.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6af5c9723703485eb3ab2b49",
+      "verification": "verified"
+    },
+    {
+      "title": "How AI Revived a Stalled Attack on a U.S. Retailer",
+      "content": "In September 2026, attackers targeting a U.S. retail organization initially struggled with hand-typed commands that contained errors and were blocked by security software. The following day, their tactics dramatically shifted to using AI-generated PowerShell scripts characterized by error-free code, labeled output sections, and reasoning comments typical of large language models. This AI... This pulse includes 55 indicators of compromise (IOCs). Targeted industries: Retail, Education, Technology. Associated malware: ShadowPad - S0596, POISONPLUG.SHADOW, Chisel.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6af5a58a01f1f0317453e3f6",
+      "verification": "verified"
+    },
+    {
+      "title": "SCKit Worm Installs Rogue ScreenConnect Clients and Session Cookie Relays Across Hundreds of Endpoints",
+      "content": "On November 11, 2026, operators exploited cloud-hosted ScreenConnect panels to deploy attacker-controlled clients and the SCKit toolkit across 288 hosts in 48 organizations. ConnectWise disabled five third-party extensions as a precaution but had not identified the initial access vector. The attack involved two stages: spreading from infected endpoints to technician workstations via session... This pulse includes 27 indicators of compromise (IOCs). Associated malware: SCKit, RelayTrap.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6af52586b68571a7151ac421",
+      "verification": "verified"
+    }
+  ]
+}
