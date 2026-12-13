@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-13",
+  "timestamp": "2026-12-13T20:52:43.660659",
+  "category": "cyber",
+  "items": [
+    {
+      "title": "GeoVision Camera Software Abused to Deploy XMRig Cryptominer",
+      "content": "Widespread malicious activity was observed targeting GeoVision webcam software between November 8 and November 10, affecting ten accounts and 13 organizations across various industries. Attackers exploited publicly exposed GeoVision devices to execute commands through GeoStartupAgentService.exe under SYSTEM privileges. The attack chain involved PowerShell download cradles retrieving malicious... This pulse includes 6 indicators of compromise (IOCs). Associated malware: XMRig.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6af756af3fb9352962a1bd8f",
+      "verification": "verified"
+    },
+    {
+      "title": "TypoPrompting: From AI Typos to Malware",
+      "content": "Attackers leveraged 186 typosquatting domains across 27 AI brands including Claude, ChatGPT, DeepSeek, Perplexity, Midjourney, and ElevenLabs to distribute malicious payloads. Simple typing mistakes lead users to ClickFix lures executing hidden PowerShell commands, Microsoft Store-signed browser-hijacking applications, or search-hijacking extensions. One Claude typo delivered commands from... This pulse includes 60 indicators of compromise (IOCs). Targeted industries: Finance, Technology, Healthcare. Associated malware: Net Guard, Aurora stealer, Invalid Printer.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6af754d99146a92e2897881f",
+      "verification": "verified"
+    },
+    {
+      "title": "56 AWS API calls in 141 milliseconds: Inside an AI-run intrusion",
+      "content": "Between September 30 and October 16, 2026, a CyberStrikeAI server executed a sophisticated AWS intrusion spanning four accounts using eight compromised identities. The attack featured machine-speed credential harvesting, with one role executing 56 EC2 user data requests in just 141 milliseconds. The adversary systematically validated stolen credentials, extracted secrets from Secrets Manager,...",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6af718eb6d8fdb6cdc927201",
+      "verification": "verified"
+    },
+    {
+      "title": "ESXi ransomware: why it is dangerous and how to defend against it",
+      "content": "A recent investigation revealed how adversaries systematically destroyed an organization's virtualization estate over ten days by compromising four ESXi hosts, all virtual machines, both vCenter Server Appliances, and backup infrastructure. The attackers, identified as BlackNevas, exploited legitimate VMware management interfaces without using vulnerabilities. They gained access through... This pulse includes 16 indicators of compromise (IOCs). Associated malware: Babuk - S0638, Babyk, Vasa Locker.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6af6dd4e596db4bd8d7a709b",
+      "verification": "verified"
+    }
+  ]
+}

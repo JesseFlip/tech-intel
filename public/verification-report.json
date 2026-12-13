@@ -1,30 +1,30 @@
 {
   "cyber": {
     "feed": "cyber",
-    "checked": 17,
+    "checked": 15,
     "items": [
       {
         "index": 0,
-        "title": "ScreenConnect Attack: SCKit Turns Remote Support Into an Attack Platform",
-        "numbers_checked": 3,
+        "title": "GeoVision Camera Software Abused to Deploy XMRig Cryptominer",
+        "numbers_checked": 4,
         "status": "verified"
       },
       {
         "index": 1,
-        "title": "PHP2Shell Exploitation on Check Point Gateway",
-        "numbers_checked": 6,
-        "status": "verified"
-      },
-      {
-        "index": 2,
-        "title": "How AI Revived a Stalled Attack on a U.S. Retailer",
+        "title": "TypoPrompting: From AI Typos to Malware",
         "numbers_checked": 3,
         "status": "verified"
       },
       {
+        "index": 2,
+        "title": "56 AWS API calls in 141 milliseconds: Inside an AI-run intrusion",
+        "numbers_checked": 6,
+        "status": "verified"
+      },
+      {
         "index": 3,
-        "title": "SCKit Worm Installs Rogue ScreenConnect Clients and Session Cookie Relays Across Hundreds of Endpoints",
-        "numbers_checked": 5,
+        "title": "ESXi ransomware: why it is dangerous and how to defend against it",
+        "numbers_checked": 2,
         "status": "verified"
       }
     ],
@@ -163,33 +163,15 @@
           "ok present in source text"
         ],
         "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 17
+      "verified": 15
     },
-    "verified_at": "2026-12-12T21:31:00.665733Z",
+    "verified_at": "2026-12-13T20:52:43.659722Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-12-12T21:31:02.530446Z",
+  "last_updated": "2026-12-13T20:52:46.110692Z",
   "ai": {
     "feed": "ai",
     "checked": 4,
@@ -260,7 +242,7 @@
     "status_counts": {
       "verified": 4
     },
-    "verified_at": "2026-12-12T21:31:00.982415Z",
+    "verified_at": "2026-12-13T20:52:44.161897Z",
     "llm_adversary": false
   },
   "macro": {
@@ -362,7 +344,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-12-12T21:31:02.530446Z",
+    "verified_at": "2026-12-13T20:52:46.110692Z",
     "llm_adversary": false
   }
 }
