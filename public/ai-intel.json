@@ -14,17 +14,17 @@
     "verification": "verified"
   },
   {
-    "title": "Researchers derailed AI cyberattacks with video games",
-    "content": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in thei",
+    "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+    "content": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click ",
     "linkText": "Read Full Article →",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
     "verification": "verified"
   },
   {
-    "title": "OpenAI’s new water and power numbers are missing the big picture",
-    "content": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughl",
+    "title": "Apple’s iOS 27.3 update expands Siri AI",
+    "content": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting",
     "linkText": "Read Full Article →",
-    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+    "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
     "verification": "verified"
   }
 ]

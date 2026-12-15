@@ -1,30 +1,30 @@
 {
   "cyber": {
     "feed": "cyber",
-    "checked": 15,
+    "checked": 13,
     "items": [
       {
         "index": 0,
-        "title": "GeoVision Camera Software Abused to Deploy XMRig Cryptominer",
-        "numbers_checked": 4,
+        "title": "Threat Overview of ARTEX Autonomous Penetration Testing Framework",
+        "numbers_checked": 1,
         "status": "verified"
       },
       {
         "index": 1,
-        "title": "TypoPrompting: From AI Typos to Malware",
-        "numbers_checked": 3,
+        "title": "NemesIIS: widespread exploitation within 24 hours of disclosure",
+        "numbers_checked": 5,
         "status": "verified"
       },
       {
         "index": 2,
-        "title": "56 AWS API calls in 141 milliseconds: Inside an AI-run intrusion",
-        "numbers_checked": 6,
+        "title": "NemesIIS (CVE-2026-142748): Remote code execution in IIS",
+        "numbers_checked": 2,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "ESXi ransomware: why it is dangerous and how to defend against it",
-        "numbers_checked": 2,
+        "title": "Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware",
+        "numbers_checked": 5,
         "status": "verified"
       }
     ],
@@ -145,36 +145,18 @@
           "ok present in source text"
         ],
         "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 15
+      "verified": 13
     },
-    "verified_at": "2026-12-13T20:52:43.659722Z",
+    "verified_at": "2026-12-15T00:27:36.774692Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-12-13T20:52:46.110692Z",
+  "last_updated": "2026-12-15T00:27:38.833166Z",
   "ai": {
     "feed": "ai",
-    "checked": 4,
+    "checked": 6,
     "items": [
       {
         "index": 0,
@@ -190,14 +172,14 @@
       },
       {
         "index": 2,
-        "title": "Researchers derailed AI cyberattacks with video games",
-        "numbers_checked": 0,
+        "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+        "numbers_checked": 1,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "OpenAI’s new water and power numbers are missing the big picture",
-        "numbers_checked": 1,
+        "title": "Apple’s iOS 27.3 update expands Siri AI",
+        "numbers_checked": 2,
         "status": "verified"
       }
     ],
@@ -237,12 +219,30 @@
           "ok present in source text"
         ],
         "notes": ""
+      },
+      {
+        "metric": "text:ai",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:ai",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 4
+      "verified": 6
     },
-    "verified_at": "2026-12-13T20:52:44.161897Z",
+    "verified_at": "2026-12-15T00:27:37.190753Z",
     "llm_adversary": false
   },
   "macro": {
@@ -305,7 +305,7 @@
       },
       {
         "metric": "treasury_10y",
-        "value": 4.93,
+        "value": 4.88,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -314,7 +314,7 @@
       },
       {
         "metric": "treasury_2y",
-        "value": 4.78,
+        "value": 4.74,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -332,7 +332,7 @@
       },
       {
         "metric": "yield_spread",
-        "value": 0.14999999999999947,
+        "value": 0.13999999999999968,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -344,7 +344,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-12-13T20:52:46.110692Z",
+    "verified_at": "2026-12-15T00:27:38.833166Z",
     "llm_adversary": false
   }
 }

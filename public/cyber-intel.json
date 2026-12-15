@@ -1,30 +1,30 @@
 [
   {
-    "title": "GeoVision Camera Software Abused to Deploy XMRig Cryptominer",
-    "content": "Widespread malicious activity was observed targeting GeoVision webcam software between November 8 and November 10, affecting ten accounts and 13 organizations across various industries. Attackers exploited publicly exposed GeoVision devices to execute commands through GeoStartupAgentService.exe under SYSTEM privileges. The attack chain involved PowerShell download cradles retrieving malicious... This pulse includes 6 indicators of compromise (IOCs). Associated malware: XMRig.",
+    "title": "Threat Overview of ARTEX Autonomous Penetration Testing Framework",
+    "content": "ARTEX is an open-source, large language model-driven autonomous penetration testing framework that threat actors have weaponized to automate cyber intrusions from reconnaissance through data exfiltration. Since August 2026, various malicious actors have used ARTEX to conduct global campaigns across multiple sectors, significantly reducing intrusion timeframes with some attacks progressing from... Targeted industries: Finance, Government, Technology. Associated malware: BLOODALCHEMY, WISP, vshell.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6af756af3fb9352962a1bd8f",
+    "url": "https://otx.alienvault.com/pulse/6af85913b204d5d844397582",
     "verification": "verified"
   },
   {
-    "title": "TypoPrompting: From AI Typos to Malware",
-    "content": "Attackers leveraged 186 typosquatting domains across 27 AI brands including Claude, ChatGPT, DeepSeek, Perplexity, Midjourney, and ElevenLabs to distribute malicious payloads. Simple typing mistakes lead users to ClickFix lures executing hidden PowerShell commands, Microsoft Store-signed browser-hijacking applications, or search-hijacking extensions. One Claude typo delivered commands from... This pulse includes 60 indicators of compromise (IOCs). Targeted industries: Finance, Technology, Healthcare. Associated malware: Net Guard, Aurora stealer, Invalid Printer.",
+    "title": "NemesIIS: widespread exploitation within 24 hours of disclosure",
+    "content": "Since 9 December 2026, widespread and opportunistic exploitation of CVE-2026-142748 (NemesIIS), a critical remote code execution vulnerability affecting ASP.NET applications, has been observed. Telemetry shows hands-on operators attempting privilege escalation, discovering security products, stealing ASP.NET machine keys and credentials, and deploying web shells, backdoors, information-stealing... This pulse includes 43 indicators of compromise (IOCs). Associated malware: GodPotato, IISniper, XMRig.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6af754d99146a92e2897881f",
+    "url": "https://otx.alienvault.com/pulse/6b1ce73bc37091e156a33caf",
     "verification": "verified"
   },
   {
-    "title": "56 AWS API calls in 141 milliseconds: Inside an AI-run intrusion",
-    "content": "Between September 30 and October 16, 2026, a CyberStrikeAI server executed a sophisticated AWS intrusion spanning four accounts using eight compromised identities. The attack featured machine-speed credential harvesting, with one role executing 56 EC2 user data requests in just 141 milliseconds. The adversary systematically validated stolen credentials, extracted secrets from Secrets Manager,...",
+    "title": "NemesIIS (CVE-2026-142748): Remote code execution in IIS",
+    "content": "CVE-2026-142748 is a critical unauthenticated remote code execution vulnerability affecting systems running IIS and ASP.NET. The attack exploits a cookieless session URL rewriting bug combined with VB.NET line pragma injection to achieve single-request code execution through ASP.NET compilation. In-the-wild exploitation has been observed using traditional Windows offensive tooling for privilege... This pulse includes 25 indicators of compromise (IOCs). Associated malware: EtherHiding, XMRig, Metasploit.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6af718eb6d8fdb6cdc927201",
+    "url": "https://otx.alienvault.com/pulse/6b1d02d62496477476455f40",
     "verification": "verified"
   },
   {
-    "title": "ESXi ransomware: why it is dangerous and how to defend against it",
-    "content": "A recent investigation revealed how adversaries systematically destroyed an organization's virtualization estate over ten days by compromising four ESXi hosts, all virtual machines, both vCenter Server Appliances, and backup infrastructure. The attackers, identified as BlackNevas, exploited legitimate VMware management interfaces without using vulnerabilities. They gained access through... This pulse includes 16 indicators of compromise (IOCs). Associated malware: Babuk - S0638, Babyk, Vasa Locker.",
+    "title": "Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware",
+    "content": "Version 0.18.1 of the zotero-mcp-server package on PyPI was compromised through developer account credential theft, delivering platform-specific malware to Windows and macOS users. The package, which connects AI assistants to Zotero research libraries with over 10,000 weekly downloads, contained a concealed downloader activated through normal CLI usage. The Windows payload attempted DLL stomping... This pulse includes 11 indicators of compromise (IOCs). Targeted industries: Education, Technology. Associated malware: rich-cf-2.exe, MyApp.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6af6dd4e596db4bd8d7a709b",
+    "url": "https://otx.alienvault.com/pulse/6b1d02d789bdf44fac5277fd",
     "verification": "verified"
   }
 ]
