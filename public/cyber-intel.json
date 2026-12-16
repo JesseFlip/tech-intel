@@ -1,30 +1,30 @@
 [
   {
-    "title": "Threat Overview of ARTEX Autonomous Penetration Testing Framework",
-    "content": "ARTEX is an open-source, large language model-driven autonomous penetration testing framework that threat actors have weaponized to automate cyber intrusions from reconnaissance through data exfiltration. Since August 2026, various malicious actors have used ARTEX to conduct global campaigns across multiple sectors, significantly reducing intrusion timeframes with some attacks progressing from... Targeted industries: Finance, Government, Technology. Associated malware: BLOODALCHEMY, WISP, vshell.",
+    "title": "A Look Inside an Offensive Agentic Platform",
+    "content": "Analysis of approximately 2 GB of artifacts from an exploit_agent node reveals an industrial offensive platform combining AI automation with human oversight. Across more than 67,000 runs targeting predominantly French domains, the platform yielded only 10 exploitable vulnerabilities, while 12,000 cases required manual operator completion. The system operates human-on-the-loop, with the operator... This pulse includes 7 indicators of compromise (IOCs). Targeted industries: Media, Education, Hospitality.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6af85913b204d5d844397582",
+    "url": "https://otx.alienvault.com/pulse/6b2133ad7b32c9d18067dfa6",
     "verification": "verified"
   },
   {
-    "title": "NemesIIS: widespread exploitation within 24 hours of disclosure",
-    "content": "Since 9 December 2026, widespread and opportunistic exploitation of CVE-2026-142748 (NemesIIS), a critical remote code execution vulnerability affecting ASP.NET applications, has been observed. Telemetry shows hands-on operators attempting privilege escalation, discovering security products, stealing ASP.NET machine keys and credentials, and deploying web shells, backdoors, information-stealing... This pulse includes 43 indicators of compromise (IOCs). Associated malware: GodPotato, IISniper, XMRig.",
+    "title": "Machine Speed: AI-Assisted Attacks in the Wild - How attackers are using AI to run intrusions, build malware, and go after AI tools and credentials",
+    "content": "During 2026, attackers rapidly transitioned from experimental AI usage to routine deployment across ransomware, payment card theft, espionage, and financially motivated operations. State-sponsored groups linked to China and North Korea, alongside criminal actors, now leverage AI to accelerate attack execution, achieving speeds where commands arrive at one-second intervals across hundreds of... This pulse includes 339 indicators of compromise (IOCs). Targeted industries: Finance, Retail, Government. Associated malware: WallStreet, ShadowPad - S0596, POISONPLUG.SHADOW.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b1ce73bc37091e156a33caf",
+    "url": "https://otx.alienvault.com/pulse/6b2133ae70aa780b3c3998fa",
     "verification": "verified"
   },
   {
-    "title": "NemesIIS (CVE-2026-142748): Remote code execution in IIS",
-    "content": "CVE-2026-142748 is a critical unauthenticated remote code execution vulnerability affecting systems running IIS and ASP.NET. The attack exploits a cookieless session URL rewriting bug combined with VB.NET line pragma injection to achieve single-request code execution through ASP.NET compilation. In-the-wild exploitation has been observed using traditional Windows offensive tooling for privilege... This pulse includes 25 indicators of compromise (IOCs). Associated malware: EtherHiding, XMRig, Metasploit.",
+    "title": "Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs",
+    "content": "Socket's Threat Research team discovered a sophisticated supply chain attack targeting the Bex AI-native deployment platform. Seven malicious commits were pushed directly to the main branch of the public bex-co/bex repository, planting credential-harvesting hooks in CI scripts and bypassing secret masking mechanisms. The attack evolved through two generations: first attempting network-based... This pulse includes 7 indicators of compromise (IOCs). Targeted industries: Technology.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b1d02d62496477476455f40",
+    "url": "https://otx.alienvault.com/pulse/6b214b7acb962e585ea0db44",
     "verification": "verified"
   },
   {
-    "title": "Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware",
-    "content": "Version 0.18.1 of the zotero-mcp-server package on PyPI was compromised through developer account credential theft, delivering platform-specific malware to Windows and macOS users. The package, which connects AI assistants to Zotero research libraries with over 10,000 weekly downloads, contained a concealed downloader activated through normal CLI usage. The Windows payload attempted DLL stomping... This pulse includes 11 indicators of compromise (IOCs). Targeted industries: Education, Technology. Associated malware: rich-cf-2.exe, MyApp.",
+    "title": "Threat Bulletin: Additional NemesIIS Detection Signals",
+    "content": "This analysis provides detection markers for active exploitation of CVE-2026-142748 affecting internet-facing Microsoft IIS servers. Exploitation involves Python scripts that send HTTP requests with specific characteristics including a bare Mozilla/5.0 User-Agent, missing standard browser headers, and optional X-Cmd headers for command execution. The activity has been linked to Cobalt Strike... This pulse includes 6 indicators of compromise (IOCs). Associated malware: Cobalt Strike - S0154, NemesIIS.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b1d02d789bdf44fac5277fd",
+    "url": "https://otx.alienvault.com/pulse/6b214b8da19e29bfbca691e7",
     "verification": "verified"
   }
 ]

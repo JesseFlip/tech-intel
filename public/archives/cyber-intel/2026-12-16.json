@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-16",
+  "timestamp": "2026-12-16T01:52:58.118162",
+  "category": "cyber",
+  "items": [
+    {
+      "title": "A Look Inside an Offensive Agentic Platform",
+      "content": "Analysis of approximately 2 GB of artifacts from an exploit_agent node reveals an industrial offensive platform combining AI automation with human oversight. Across more than 67,000 runs targeting predominantly French domains, the platform yielded only 10 exploitable vulnerabilities, while 12,000 cases required manual operator completion. The system operates human-on-the-loop, with the operator... This pulse includes 7 indicators of compromise (IOCs). Targeted industries: Media, Education, Hospitality.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b2133ad7b32c9d18067dfa6",
+      "verification": "verified"
+    },
+    {
+      "title": "Machine Speed: AI-Assisted Attacks in the Wild - How attackers are using AI to run intrusions, build malware, and go after AI tools and credentials",
+      "content": "During 2026, attackers rapidly transitioned from experimental AI usage to routine deployment across ransomware, payment card theft, espionage, and financially motivated operations. State-sponsored groups linked to China and North Korea, alongside criminal actors, now leverage AI to accelerate attack execution, achieving speeds where commands arrive at one-second intervals across hundreds of... This pulse includes 339 indicators of compromise (IOCs). Targeted industries: Finance, Retail, Government. Associated malware: WallStreet, ShadowPad - S0596, POISONPLUG.SHADOW.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b2133ae70aa780b3c3998fa",
+      "verification": "verified"
+    },
+    {
+      "title": "Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs",
+      "content": "Socket's Threat Research team discovered a sophisticated supply chain attack targeting the Bex AI-native deployment platform. Seven malicious commits were pushed directly to the main branch of the public bex-co/bex repository, planting credential-harvesting hooks in CI scripts and bypassing secret masking mechanisms. The attack evolved through two generations: first attempting network-based... This pulse includes 7 indicators of compromise (IOCs). Targeted industries: Technology.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b214b7acb962e585ea0db44",
+      "verification": "verified"
+    },
+    {
+      "title": "Threat Bulletin: Additional NemesIIS Detection Signals",
+      "content": "This analysis provides detection markers for active exploitation of CVE-2026-142748 affecting internet-facing Microsoft IIS servers. Exploitation involves Python scripts that send HTTP requests with specific characteristics including a bare Mozilla/5.0 User-Agent, missing standard browser headers, and optional X-Cmd headers for command execution. The activity has been linked to Cobalt Strike... This pulse includes 6 indicators of compromise (IOCs). Associated malware: Cobalt Strike - S0154, NemesIIS.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b214b8da19e29bfbca691e7",
+      "verification": "verified"
+    }
+  ]
+}
