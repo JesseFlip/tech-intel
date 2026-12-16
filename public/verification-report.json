@@ -1,30 +1,30 @@
 {
   "cyber": {
     "feed": "cyber",
-    "checked": 13,
+    "checked": 7,
     "items": [
       {
         "index": 0,
-        "title": "A Look Inside an Offensive Agentic Platform",
-        "numbers_checked": 5,
-        "status": "verified"
-      },
-      {
-        "index": 1,
-        "title": "Machine Speed: AI-Assisted Attacks in the Wild - How attackers are using AI to run intrusions, build malware, and go after AI tools and credentials",
+        "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
         "numbers_checked": 3,
         "status": "verified"
       },
       {
+        "index": 1,
+        "title": "Holiday Phishing 2026: SOC Readiness for Christmas & New Year",
+        "numbers_checked": 2,
+        "status": "verified"
+      },
+      {
         "index": 2,
-        "title": "Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs",
+        "title": "A TerminalFix Lure to Hands-on-Keyboard Intrusion",
         "numbers_checked": 1,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "Threat Bulletin: Additional NemesIIS Detection Signals",
-        "numbers_checked": 4,
+        "title": "Tracing Contagious Interview's Git and ClickFix attacks to the same OtterCandy infrastructure",
+        "numbers_checked": 1,
         "status": "verified"
       }
     ],
@@ -91,72 +91,18 @@
           "ok present in source text"
         ],
         "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 13
+      "verified": 7
     },
-    "verified_at": "2026-12-16T01:52:58.117620Z",
+    "verified_at": "2026-12-16T16:40:24.326971Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-12-16T01:53:00.655369Z",
+  "last_updated": "2026-12-16T16:40:26.659792Z",
   "ai": {
     "feed": "ai",
-    "checked": 4,
+    "checked": 3,
     "items": [
       {
         "index": 0,
@@ -172,13 +118,13 @@
       },
       {
         "index": 2,
-        "title": "Gemini’s computer use is now free on Mac",
-        "numbers_checked": 1,
+        "title": "OpenAI thinks AI agents need to get simpler",
+        "numbers_checked": 0,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "The New York Times reaches AI licensing deal with Google",
+        "title": "Photoshop and Lightroom will let you disable generative AI",
         "numbers_checked": 0,
         "status": "verified"
       }
@@ -210,21 +156,12 @@
           "ok present in source text"
         ],
         "notes": ""
-      },
-      {
-        "metric": "text:ai",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 4
+      "verified": 3
     },
-    "verified_at": "2026-12-16T01:52:58.632894Z",
+    "verified_at": "2026-12-16T16:40:24.537903Z",
     "llm_adversary": false
   },
   "macro": {
@@ -326,7 +263,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-12-16T01:53:00.655369Z",
+    "verified_at": "2026-12-16T16:40:26.659792Z",
     "llm_adversary": false
   }
 }

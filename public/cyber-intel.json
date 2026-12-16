@@ -1,30 +1,30 @@
 [
   {
-    "title": "A Look Inside an Offensive Agentic Platform",
-    "content": "Analysis of approximately 2 GB of artifacts from an exploit_agent node reveals an industrial offensive platform combining AI automation with human oversight. Across more than 67,000 runs targeting predominantly French domains, the platform yielded only 10 exploitable vulnerabilities, while 12,000 cases required manual operator completion. The system operates human-on-the-loop, with the operator... This pulse includes 7 indicators of compromise (IOCs). Targeted industries: Media, Education, Hospitality.",
+    "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+    "content": "Microsoft is tracking active exploitation of two critical vulnerabilities affecting ASP.NET and Internet Information Services. CVE-2026-142748 (NemesIIS) is a remote code execution vulnerability in ASP.NET runtime compilation pipeline on .NET Framework, while CVE-2026-105519 affects IIS, allowing authentication bypass and potential RCE. Threat actors have been observed using ARTEX, an agentic... This pulse includes 20 indicators of compromise (IOCs). Associated malware: ARTEX, NemesIIS.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b2133ad7b32c9d18067dfa6",
+    "url": "https://otx.alienvault.com/pulse/6b2265bc8f621f89cfbb5f3d",
     "verification": "verified"
   },
   {
-    "title": "Machine Speed: AI-Assisted Attacks in the Wild - How attackers are using AI to run intrusions, build malware, and go after AI tools and credentials",
-    "content": "During 2026, attackers rapidly transitioned from experimental AI usage to routine deployment across ransomware, payment card theft, espionage, and financially motivated operations. State-sponsored groups linked to China and North Korea, alongside criminal actors, now leverage AI to accelerate attack execution, achieving speeds where commands arrive at one-second intervals across hundreds of... This pulse includes 339 indicators of compromise (IOCs). Targeted industries: Finance, Retail, Government. Associated malware: WallStreet, ShadowPad - S0596, POISONPLUG.SHADOW.",
+    "title": "Holiday Phishing 2026: SOC Readiness for Christmas & New Year",
+    "content": "During the 2026 holiday season, attackers exploited familiar seasonal communications to conduct phishing campaigns targeting US businesses. Three distinct attack patterns emerged: corporate Christmas dinner invitations containing QR codes that redirected to credential theft pages displaying fake Microsoft authentication portals; fraudulent Christmas giveaways impersonating major retailers like... This pulse includes 16 indicators of compromise (IOCs). Associated malware: ConnectWise ScreenConnect.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b2133ae70aa780b3c3998fa",
+    "url": "https://otx.alienvault.com/pulse/6b216ee5f34f6598a36cdd5b",
     "verification": "verified"
   },
   {
-    "title": "Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs",
-    "content": "Socket's Threat Research team discovered a sophisticated supply chain attack targeting the Bex AI-native deployment platform. Seven malicious commits were pushed directly to the main branch of the public bex-co/bex repository, planting credential-harvesting hooks in CI scripts and bypassing secret masking mechanisms. The attack evolved through two generations: first attempting network-based... This pulse includes 7 indicators of compromise (IOCs). Targeted industries: Technology.",
+    "title": "A TerminalFix Lure to Hands-on-Keyboard Intrusion",
+    "content": "Threat actors exploited a TerminalFix lure variant through a compromised landscape-architecture firm website displaying a fake Cloudflare verification page. Victims were social-engineered into pasting malicious commands into Windows Terminal, bypassing traditional ClickFix detection methods. The attack downloaded a signed binary that sideloaded a malicious DLL, establishing initial persistence.... This pulse includes 5 indicators of compromise (IOCs).",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b214b7acb962e585ea0db44",
+    "url": "https://otx.alienvault.com/pulse/6b216ee6e4c6f43562dcad7e",
     "verification": "verified"
   },
   {
-    "title": "Threat Bulletin: Additional NemesIIS Detection Signals",
-    "content": "This analysis provides detection markers for active exploitation of CVE-2026-142748 affecting internet-facing Microsoft IIS servers. Exploitation involves Python scripts that send HTTP requests with specific characteristics including a bare Mozilla/5.0 User-Agent, missing standard browser headers, and optional X-Cmd headers for command execution. The activity has been linked to Cobalt Strike... This pulse includes 6 indicators of compromise (IOCs). Associated malware: Cobalt Strike - S0154, NemesIIS.",
+    "title": "Tracing Contagious Interview's Git and ClickFix attacks to the same OtterCandy infrastructure",
+    "content": "North Korean-linked attackers are distributing malicious repositories through fake job offers that execute code via Git clean filters when read-only commands like git status are run. The attack delivers OtterCandy, a cross-platform Node.js stealer targeting browser credentials, cryptocurrency wallets, SSH keys, and developer secrets. The same operator uses multiple delivery methods including Git... This pulse includes 44 indicators of compromise (IOCs). Targeted industries: Technology, Finance. Associated malware: OtterCandy, BeaverTail, OtterCookie.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b214b8da19e29bfbca691e7",
+    "url": "https://otx.alienvault.com/pulse/6b216f30348311ba39a701fb",
     "verification": "verified"
   }
 ]

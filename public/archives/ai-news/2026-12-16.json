@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "timestamp": "2026-12-16T01:52:58.638848",
+  "timestamp": "2026-12-16T16:40:24.548652",
   "items": [
     {
       "title": "As AI safety concerns mount, three pioneers make the case for staying open",
@@ -17,17 +17,17 @@
       "verification": "verified"
     },
     {
-      "title": "Gemini’s computer use is now free on Mac",
-      "content": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web [&#8230",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "content": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibau",
       "linkText": "Read Full Article →",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
       "verification": "verified"
     },
     {
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "content": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks ",
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "content": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests ",
       "linkText": "Read Full Article →",
-      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
       "verification": "verified"
     }
   ]
