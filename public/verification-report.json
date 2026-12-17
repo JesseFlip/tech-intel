@@ -1,29 +1,29 @@
 {
   "cyber": {
     "feed": "cyber",
-    "checked": 7,
+    "checked": 13,
     "items": [
       {
         "index": 0,
-        "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-        "numbers_checked": 3,
+        "title": "Detected Exploitation of CVE-2026-90436 against Atlassian Confluence Data Center, N-able N-central also Exploited",
+        "numbers_checked": 6,
         "status": "verified"
       },
       {
         "index": 1,
-        "title": "Holiday Phishing 2026: SOC Readiness for Christmas & New Year",
-        "numbers_checked": 2,
+        "title": "Lotuslite V2: The Evolution of Mustang Panda's .NET Backdoor",
+        "numbers_checked": 3,
         "status": "verified"
       },
       {
         "index": 2,
-        "title": "A TerminalFix Lure to Hands-on-Keyboard Intrusion",
-        "numbers_checked": 1,
+        "title": "XaocMail ClickFix Campaign Drops Phantom53 and HavoX Across Latin America, Asia, and Europe",
+        "numbers_checked": 3,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "Tracing Contagious Interview's Git and ClickFix attacks to the same OtterCandy infrastructure",
+        "title": "Operation ShadowCloud: initial infection and the GitDoor backdoor",
         "numbers_checked": 1,
         "status": "verified"
       }
@@ -91,18 +91,72 @@
           "ok present in source text"
         ],
         "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 7
+      "verified": 13
     },
-    "verified_at": "2026-12-16T16:40:24.326971Z",
+    "verified_at": "2026-12-17T12:20:06.745354Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-12-16T16:40:26.659792Z",
+  "last_updated": "2026-12-17T12:20:09.982152Z",
   "ai": {
     "feed": "ai",
-    "checked": 3,
+    "checked": 4,
     "items": [
       {
         "index": 0,
@@ -118,13 +172,13 @@
       },
       {
         "index": 2,
-        "title": "OpenAI thinks AI agents need to get simpler",
-        "numbers_checked": 0,
+        "title": "You can talk to Muse on Meta’s AI smart glasses now",
+        "numbers_checked": 1,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "Photoshop and Lightroom will let you disable generative AI",
+        "title": "Google scraps plan to force schools to allow AI summaries to use search",
         "numbers_checked": 0,
         "status": "verified"
       }
@@ -156,12 +210,21 @@
           "ok present in source text"
         ],
         "notes": ""
+      },
+      {
+        "metric": "text:ai",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 3
+      "verified": 4
     },
-    "verified_at": "2026-12-16T16:40:24.537903Z",
+    "verified_at": "2026-12-17T12:20:07.041804Z",
     "llm_adversary": false
   },
   "macro": {
@@ -224,7 +287,7 @@
       },
       {
         "metric": "treasury_10y",
-        "value": 4.86,
+        "value": 4.84,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -233,7 +296,7 @@
       },
       {
         "metric": "treasury_2y",
-        "value": 4.72,
+        "value": 4.67,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -251,7 +314,7 @@
       },
       {
         "metric": "yield_spread",
-        "value": 0.14000000000000057,
+        "value": 0.16999999999999993,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -263,7 +326,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-12-16T16:40:26.659792Z",
+    "verified_at": "2026-12-17T12:20:09.982152Z",
     "llm_adversary": false
   }
 }
