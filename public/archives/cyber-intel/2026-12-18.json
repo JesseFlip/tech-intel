@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-18",
+  "timestamp": "2026-12-18T11:57:33.198252",
+  "category": "cyber",
+  "items": [
+    {
+      "title": "From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign",
+      "content": "An operation exploiting CVE-2025-9387 and CVE-2023-30135 compromises DCN DCME-720 gateways and Tenda AC18 routers across Vietnam, Brazil, India, South Africa, and Indonesia. Attackers inject commands through vulnerable parameters to deliver VShell, a Go-based remote access trojan obfuscated with Garble. The shell-script dropper identifies system architecture and deploys appropriate builds for... This pulse includes 15 indicators of compromise (IOCs). Targeted industries: Technology, Manufacturing, Construction. Associated malware: VShell, m12-agent.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b24e752edee397a303e773d",
+      "verification": "verified"
+    },
+    {
+      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+      "content": "Attackers deployed 16 malicious Open VSX extensions that typosquatted popular Solidity extensions, targeting Ethereum developers. These extensions functioned as legitimate Solidity linters while establishing cross-platform persistence on macOS, Linux and Windows systems. The campaign used an innovative approach by retrieving payload URLs from Ethereum smart contracts instead of traditional... This pulse includes 18 indicators of compromise (IOCs). Targeted industries: Technology. Associated malware: Fiber.Program.dll.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b241d5d01b67b36910b6de4",
+      "verification": "verified"
+    },
+    {
+      "title": "Operation WhiteArmor",
+      "content": "Between November 6-19, 2026, an operator using the WhiteArmor brand compromised five Colombian healthcare institutions sharing the UROSOFT electronic health record platform, exfiltrating approximately 896 GB of data covering 742,729 patients and destroying databases at three facilities. The intrusion exploited SQL injection vulnerabilities in unauthenticated endpoints, leveraging PostgreSQL's... This pulse includes 9 indicators of compromise (IOCs). Targeted industries: Healthcare.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b241d5ea29d0ed737cd419a",
+      "verification": "verified"
+    },
+    {
+      "title": "Analysis of Lazarus Fake Interview Campaign and Victim Fund Triage Platform",
+      "content": "Throughout 2026, Lazarus continued its DeceptiveDevelopment campaign targeting job-seeking and freelance developers worldwide through fake coding interviews and outsourcing tasks. The operation delivers trojanized Node.js projects to steal cryptocurrency wallets, 2FA secrets, and password credentials. Over 2,300 victims across 94 countries have been identified. The campaign employs an... This pulse includes 7 indicators of compromise (IOCs). Targeted industries: Technology, Finance.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b241d5e917bb2efdfa38ca4",
+      "verification": "verified"
+    }
+  ]
+}
