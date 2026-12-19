@@ -1,30 +1,30 @@
 [
   {
-    "title": "From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign",
-    "content": "An operation exploiting CVE-2025-9387 and CVE-2023-30135 compromises DCN DCME-720 gateways and Tenda AC18 routers across Vietnam, Brazil, India, South Africa, and Indonesia. Attackers inject commands through vulnerable parameters to deliver VShell, a Go-based remote access trojan obfuscated with Garble. The shell-script dropper identifies system architecture and deploys appropriate builds for... This pulse includes 15 indicators of compromise (IOCs). Targeted industries: Technology, Manufacturing, Construction. Associated malware: VShell, m12-agent.",
+    "title": "Eclipse Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+    "content": "Nightmare Eclipse, also known as Chaotic Eclipse and Dead Eclipse, is a rogue threat actor that emerged in April 2026, operating from Russian-geolocated infrastructure. This individual conducts high-impact zero-day disclosure campaigns against Microsoft products driven by personal vengeance rather than financial motivation. The actor utilizes zero-day exploits targeting Windows security... This pulse includes 17 indicators of compromise (IOCs). Targeted industries: Retail, Transportation, Healthcare.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b24e752edee397a303e773d",
+    "url": "https://otx.alienvault.com/pulse/6afeb29a01ebff4882e70dae",
     "verification": "verified"
   },
   {
-    "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-    "content": "Attackers deployed 16 malicious Open VSX extensions that typosquatted popular Solidity extensions, targeting Ethereum developers. These extensions functioned as legitimate Solidity linters while establishing cross-platform persistence on macOS, Linux and Windows systems. The campaign used an innovative approach by retrieving payload URLs from Ethereum smart contracts instead of traditional... This pulse includes 18 indicators of compromise (IOCs). Targeted industries: Technology. Associated malware: Fiber.Program.dll.",
+    "title": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+    "content": "A credential-harvesting campaign exploited PHP2Shell vulnerabilities within days of public disclosure on October 21, 2026. The operation utilized attacker infrastructure at 206.245.153[.]56 serving as command-and-control, payload hosting, and data collection. An AI-agent system orchestrated exploitation using a custom job dispatcher with DeepSeek V4.1 endpoints, processing targets from a Shodan... This pulse includes 34 indicators of compromise (IOCs). Targeted industries: Finance, Education, Technology.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b241d5d01b67b36910b6de4",
+    "url": "https://otx.alienvault.com/pulse/6afeb20f28d6ef2c94a8c482",
     "verification": "verified"
   },
   {
-    "title": "Operation WhiteArmor",
-    "content": "Between November 6-19, 2026, an operator using the WhiteArmor brand compromised five Colombian healthcare institutions sharing the UROSOFT electronic health record platform, exfiltrating approximately 896 GB of data covering 742,729 patients and destroying databases at three facilities. The intrusion exploited SQL injection vulnerabilities in unauthenticated endpoints, leveraging PostgreSQL's... This pulse includes 9 indicators of compromise (IOCs). Targeted industries: Healthcare.",
+    "title": "ROMULUS Campaign: CNCMachineRMS RAT Analysis",
+    "content": "Starting in late September 2026, widespread ClickFix activity was observed involving multiple malware delivery chains impersonating legitimate software. The ROMULUS platform distributed both CNCMachineRMS and LegionLoader through separate infection chains, utilizing ChatGPT Custom GPTs and DLL sideloading techniques. The investigation recovered a final RAT from a malicious Stardock installer... This pulse includes 30 indicators of compromise (IOCs). Associated malware: CNCMachineRMS, LegionLoader.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b241d5ea29d0ed737cd419a",
+    "url": "https://otx.alienvault.com/pulse/6afe618212d4bcf4450d3cb6",
     "verification": "verified"
   },
   {
-    "title": "Analysis of Lazarus Fake Interview Campaign and Victim Fund Triage Platform",
-    "content": "Throughout 2026, Lazarus continued its DeceptiveDevelopment campaign targeting job-seeking and freelance developers worldwide through fake coding interviews and outsourcing tasks. The operation delivers trojanized Node.js projects to steal cryptocurrency wallets, 2FA secrets, and password credentials. Over 2,300 victims across 94 countries have been identified. The campaign employs an... This pulse includes 7 indicators of compromise (IOCs). Targeted industries: Technology, Finance.",
+    "title": "Fake FMCSA, DAT, and TIMOCOM Portals: 3 Cyberattacks Targeting US Logistics",
+    "content": "Three distinct campaigns are actively targeting American trucking and logistics companies through digital platforms used for routine business operations. HelloFriends employs fraudulent carrier verification portals impersonating SAFER and Motus to harvest credentials, personal identification data, and fuel card information via sophisticated phishing infrastructure. NodeRemote distributes malware... This pulse includes 10 indicators of compromise (IOCs). Targeted industries: Transportation. Associated malware: NodeRemote, NetSupport Manager, MeshCentral.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b241d5e917bb2efdfa38ca4",
+    "url": "https://otx.alienvault.com/pulse/6afe21487f55b1567b331b59",
     "verification": "verified"
   }
 ]

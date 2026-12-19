@@ -1,30 +1,30 @@
 {
   "cyber": {
     "feed": "cyber",
-    "checked": 20,
+    "checked": 14,
     "items": [
       {
         "index": 0,
-        "title": "From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign",
-        "numbers_checked": 6,
+        "title": "Eclipse Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+        "numbers_checked": 2,
         "status": "verified"
       },
       {
         "index": 1,
-        "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-        "numbers_checked": 3,
+        "title": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "numbers_checked": 8,
         "status": "verified"
       },
       {
         "index": 2,
-        "title": "Operation WhiteArmor",
-        "numbers_checked": 6,
+        "title": "ROMULUS Campaign: CNCMachineRMS RAT Analysis",
+        "numbers_checked": 2,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "Analysis of Lazarus Fake Interview Campaign and Victim Fund Triage Platform",
-        "numbers_checked": 5,
+        "title": "Fake FMCSA, DAT, and TIMOCOM Portals: 3 Cyberattacks Targeting US Logistics",
+        "numbers_checked": 2,
         "status": "verified"
       }
     ],
@@ -154,69 +154,15 @@
           "ok present in source text"
         ],
         "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 20
+      "verified": 14
     },
-    "verified_at": "2026-12-18T11:57:33.197369Z",
+    "verified_at": "2026-12-19T11:28:18.644154Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-12-18T11:57:35.676501Z",
+  "last_updated": "2026-12-19T11:28:21.120496Z",
   "ai": {
     "feed": "ai",
     "checked": 3,
@@ -235,13 +181,13 @@
       },
       {
         "index": 2,
-        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+        "title": "ChatGPT’s Skydive voice control is now on Windows",
         "numbers_checked": 0,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "Congress found a guy they’re madder at than Jensen Huang",
+        "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
         "numbers_checked": 0,
         "status": "verified"
       }
@@ -278,7 +224,7 @@
     "status_counts": {
       "verified": 3
     },
-    "verified_at": "2026-12-18T11:57:33.428852Z",
+    "verified_at": "2026-12-19T11:28:19.122315Z",
     "llm_adversary": false
   },
   "macro": {
@@ -341,7 +287,7 @@
       },
       {
         "metric": "treasury_10y",
-        "value": 4.9,
+        "value": 4.99,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -350,7 +296,7 @@
       },
       {
         "metric": "treasury_2y",
-        "value": 4.71,
+        "value": 4.81,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -359,7 +305,7 @@
       },
       {
         "metric": "consumer_sentiment",
-        "value": 48.0,
+        "value": 51.5,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -368,7 +314,7 @@
       },
       {
         "metric": "yield_spread",
-        "value": 0.1900000000000004,
+        "value": 0.1800000000000006,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -380,7 +326,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-12-18T11:57:35.676501Z",
+    "verified_at": "2026-12-19T11:28:21.120496Z",
     "llm_adversary": false
   }
 }
