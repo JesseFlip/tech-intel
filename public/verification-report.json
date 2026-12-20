@@ -1,30 +1,30 @@
 {
   "cyber": {
     "feed": "cyber",
-    "checked": 14,
+    "checked": 13,
     "items": [
       {
         "index": 0,
-        "title": "Eclipse Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "numbers_checked": 2,
+        "title": "Inside the 'Party' Panel: How Fraudsters Rent Android Banking Trojans to Target Indian Bank Customers",
+        "numbers_checked": 3,
         "status": "verified"
       },
       {
         "index": 1,
-        "title": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
-        "numbers_checked": 8,
+        "title": "Unsolicited audits: how AuditTeam masks ransomware",
+        "numbers_checked": 2,
         "status": "verified"
       },
       {
         "index": 2,
-        "title": "ROMULUS Campaign: CNCMachineRMS RAT Analysis",
-        "numbers_checked": 2,
+        "title": "ARMORY CASTLE Exploits vSphere",
+        "numbers_checked": 4,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "Fake FMCSA, DAT, and TIMOCOM Portals: 3 Cyberattacks Targeting US Logistics",
-        "numbers_checked": 2,
+        "title": "US Bank, IRS, and Social Security Logins Stolen by a Russian-Speaking Operation",
+        "numbers_checked": 4,
         "status": "verified"
       }
     ],
@@ -145,27 +145,18 @@
           "ok present in source text"
         ],
         "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 14
+      "verified": 13
     },
-    "verified_at": "2026-12-19T11:28:18.644154Z",
+    "verified_at": "2026-12-20T11:37:02.817529Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-12-19T11:28:21.120496Z",
+  "last_updated": "2026-12-20T11:37:04.888683Z",
   "ai": {
     "feed": "ai",
-    "checked": 3,
+    "checked": 4,
     "items": [
       {
         "index": 0,
@@ -181,13 +172,13 @@
       },
       {
         "index": 2,
-        "title": "ChatGPT’s Skydive voice control is now on Windows",
-        "numbers_checked": 0,
+        "title": "The year AI got better, and the backlash got worse",
+        "numbers_checked": 1,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+        "title": "Of course AI can’t make GTA VI",
         "numbers_checked": 0,
         "status": "verified"
       }
@@ -219,12 +210,21 @@
           "ok present in source text"
         ],
         "notes": ""
+      },
+      {
+        "metric": "text:ai",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 3
+      "verified": 4
     },
-    "verified_at": "2026-12-19T11:28:19.122315Z",
+    "verified_at": "2026-12-20T11:37:03.096153Z",
     "llm_adversary": false
   },
   "macro": {
@@ -326,7 +326,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-12-19T11:28:21.120496Z",
+    "verified_at": "2026-12-20T11:37:04.888683Z",
     "llm_adversary": false
   }
 }

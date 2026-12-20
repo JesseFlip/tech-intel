@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-20",
+  "timestamp": "2026-12-20T11:37:02.818539",
+  "category": "cyber",
+  "items": [
+    {
+      "title": "Inside the 'Party' Panel: How Fraudsters Rent Android Banking Trojans to Target Indian Bank Customers",
+      "content": "A multi-tenant malware-as-a-service platform enables fraudsters to deploy fake Google Play pages and branded Android banking trojans targeting Indian financial institutions. The operation, discovered via an unprotected server, hosted 50 tenant accounts with 34 active paid licenses targeting customers of six Indian banks and card issuers. Victims are lured through convincing fake Play Store pages... This pulse includes 5 indicators of compromise (IOCs). Targeted industries: Finance, Government, Agriculture. Associated malware: SecuriDropper.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b001df518d887db38d8b386",
+      "verification": "verified"
+    },
+    {
+      "title": "Unsolicited audits: how AuditTeam masks ransomware",
+      "content": "AuditTeam is an active threat group operating since January 2026, using the sophisticated OpsAgent framework to compromise organizations across multiple countries including Russia, Italy, Philippines, Hong Kong, Senegal, Finland, and China. The group demands an 'Audit & Consulting fee' for vulnerability reports, masking ransomware operations as security consulting. OpsAgent evolved from C++ to... This pulse includes 6 indicators of compromise (IOCs). Associated malware: OpsAgent, OpsAgent-rs.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6afd6e9a1376c3625c410a29",
+      "verification": "verified"
+    },
+    {
+      "title": "ARMORY CASTLE Exploits vSphere",
+      "content": "In September 2026, the suspected PRC-nexus threat actor ARMORY CASTLE exploited CVE-2026-123890, a zero-day vulnerability in VMware vCenter Server, following their initial exploitation of CVE-2026-102764 in BeyondTrust Remote Support. The group demonstrated sophisticated post-exploitation capabilities by deploying five newly identified malware families: BONESAW (a Golang exploitation utility),... This pulse includes 10 indicators of compromise (IOCs). Associated malware: BONESAW, SAWSNAKE, SLIMSAVAGE.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6aff569e13ea32795e9750a1",
+      "verification": "verified"
+    },
+    {
+      "title": "US Bank, IRS, and Social Security Logins Stolen by a Russian-Speaking Operation",
+      "content": "A Russian-speaking credential-theft operation compromised 603 Windows systems between October and November 2026, stealing US bank credentials and federal identity logins from victims' own machines. Operating from a Netherlands VPS, the attackers deployed three parallel command-and-control frameworks (HavoX, Phantom53, Kraken Bridge) and bypassed Chrome app-bound encryption, cracked LastPass,... This pulse includes 5 indicators of compromise (IOCs). Targeted industries: Finance, Government, Technology. Associated malware: HavoX, Phantom53, Kraken Bridge.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6aff1974fdd6b0d529aa3708",
+      "verification": "verified"
+    }
+  ]
+}

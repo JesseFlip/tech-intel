@@ -1,30 +1,30 @@
 [
   {
-    "title": "Eclipse Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-    "content": "Nightmare Eclipse, also known as Chaotic Eclipse and Dead Eclipse, is a rogue threat actor that emerged in April 2026, operating from Russian-geolocated infrastructure. This individual conducts high-impact zero-day disclosure campaigns against Microsoft products driven by personal vengeance rather than financial motivation. The actor utilizes zero-day exploits targeting Windows security... This pulse includes 17 indicators of compromise (IOCs). Targeted industries: Retail, Transportation, Healthcare.",
+    "title": "Inside the 'Party' Panel: How Fraudsters Rent Android Banking Trojans to Target Indian Bank Customers",
+    "content": "A multi-tenant malware-as-a-service platform enables fraudsters to deploy fake Google Play pages and branded Android banking trojans targeting Indian financial institutions. The operation, discovered via an unprotected server, hosted 50 tenant accounts with 34 active paid licenses targeting customers of six Indian banks and card issuers. Victims are lured through convincing fake Play Store pages... This pulse includes 5 indicators of compromise (IOCs). Targeted industries: Finance, Government, Agriculture. Associated malware: SecuriDropper.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6afeb29a01ebff4882e70dae",
+    "url": "https://otx.alienvault.com/pulse/6b001df518d887db38d8b386",
     "verification": "verified"
   },
   {
-    "title": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
-    "content": "A credential-harvesting campaign exploited PHP2Shell vulnerabilities within days of public disclosure on October 21, 2026. The operation utilized attacker infrastructure at 206.245.153[.]56 serving as command-and-control, payload hosting, and data collection. An AI-agent system orchestrated exploitation using a custom job dispatcher with DeepSeek V4.1 endpoints, processing targets from a Shodan... This pulse includes 34 indicators of compromise (IOCs). Targeted industries: Finance, Education, Technology.",
+    "title": "Unsolicited audits: how AuditTeam masks ransomware",
+    "content": "AuditTeam is an active threat group operating since January 2026, using the sophisticated OpsAgent framework to compromise organizations across multiple countries including Russia, Italy, Philippines, Hong Kong, Senegal, Finland, and China. The group demands an 'Audit & Consulting fee' for vulnerability reports, masking ransomware operations as security consulting. OpsAgent evolved from C++ to... This pulse includes 6 indicators of compromise (IOCs). Associated malware: OpsAgent, OpsAgent-rs.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6afeb20f28d6ef2c94a8c482",
+    "url": "https://otx.alienvault.com/pulse/6afd6e9a1376c3625c410a29",
     "verification": "verified"
   },
   {
-    "title": "ROMULUS Campaign: CNCMachineRMS RAT Analysis",
-    "content": "Starting in late September 2026, widespread ClickFix activity was observed involving multiple malware delivery chains impersonating legitimate software. The ROMULUS platform distributed both CNCMachineRMS and LegionLoader through separate infection chains, utilizing ChatGPT Custom GPTs and DLL sideloading techniques. The investigation recovered a final RAT from a malicious Stardock installer... This pulse includes 30 indicators of compromise (IOCs). Associated malware: CNCMachineRMS, LegionLoader.",
+    "title": "ARMORY CASTLE Exploits vSphere",
+    "content": "In September 2026, the suspected PRC-nexus threat actor ARMORY CASTLE exploited CVE-2026-123890, a zero-day vulnerability in VMware vCenter Server, following their initial exploitation of CVE-2026-102764 in BeyondTrust Remote Support. The group demonstrated sophisticated post-exploitation capabilities by deploying five newly identified malware families: BONESAW (a Golang exploitation utility),... This pulse includes 10 indicators of compromise (IOCs). Associated malware: BONESAW, SAWSNAKE, SLIMSAVAGE.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6afe618212d4bcf4450d3cb6",
+    "url": "https://otx.alienvault.com/pulse/6aff569e13ea32795e9750a1",
     "verification": "verified"
   },
   {
-    "title": "Fake FMCSA, DAT, and TIMOCOM Portals: 3 Cyberattacks Targeting US Logistics",
-    "content": "Three distinct campaigns are actively targeting American trucking and logistics companies through digital platforms used for routine business operations. HelloFriends employs fraudulent carrier verification portals impersonating SAFER and Motus to harvest credentials, personal identification data, and fuel card information via sophisticated phishing infrastructure. NodeRemote distributes malware... This pulse includes 10 indicators of compromise (IOCs). Targeted industries: Transportation. Associated malware: NodeRemote, NetSupport Manager, MeshCentral.",
+    "title": "US Bank, IRS, and Social Security Logins Stolen by a Russian-Speaking Operation",
+    "content": "A Russian-speaking credential-theft operation compromised 603 Windows systems between October and November 2026, stealing US bank credentials and federal identity logins from victims' own machines. Operating from a Netherlands VPS, the attackers deployed three parallel command-and-control frameworks (HavoX, Phantom53, Kraken Bridge) and bypassed Chrome app-bound encryption, cracked LastPass,... This pulse includes 5 indicators of compromise (IOCs). Targeted industries: Finance, Government, Technology. Associated malware: HavoX, Phantom53, Kraken Bridge.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6afe21487f55b1567b331b59",
+    "url": "https://otx.alienvault.com/pulse/6aff1974fdd6b0d529aa3708",
     "verification": "verified"
   }
 ]
