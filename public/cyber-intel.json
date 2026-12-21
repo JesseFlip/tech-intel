@@ -1,30 +1,30 @@
 [
   {
-    "title": "Inside the 'Party' Panel: How Fraudsters Rent Android Banking Trojans to Target Indian Bank Customers",
-    "content": "A multi-tenant malware-as-a-service platform enables fraudsters to deploy fake Google Play pages and branded Android banking trojans targeting Indian financial institutions. The operation, discovered via an unprotected server, hosted 50 tenant accounts with 34 active paid licenses targeting customers of six Indian banks and card issuers. Victims are lured through convincing fake Play Store pages... This pulse includes 5 indicators of compromise (IOCs). Targeted industries: Finance, Government, Agriculture. Associated malware: SecuriDropper.",
+    "title": "Gophish at Global Scale: Tracing a Multi-Continent Phishing Campaign",
+    "content": "Investigation of a Gophish admin panel at 45.56.69.210 revealed a multi-continent phishing infrastructure spanning North America, Europe, and Asia. A single self-signed certificate linked eight hosts across six countries operating Gophish and Evilgophish frameworks, with six hosts specifically running Evilgophish - a fork that adds Evilginx2 for adversary-in-the-middle session theft to bypass... This pulse includes 13 indicators of compromise (IOCs). Targeted industries: Finance. Associated malware: Gophish, Evilgophish, Evilginx2.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b001df518d887db38d8b386",
+    "url": "https://otx.alienvault.com/pulse/6b25610661c120489b91a5d7",
     "verification": "verified"
   },
   {
-    "title": "Unsolicited audits: how AuditTeam masks ransomware",
-    "content": "AuditTeam is an active threat group operating since January 2026, using the sophisticated OpsAgent framework to compromise organizations across multiple countries including Russia, Italy, Philippines, Hong Kong, Senegal, Finland, and China. The group demands an 'Audit & Consulting fee' for vulnerability reports, masking ransomware operations as security consulting. OpsAgent evolved from C++ to... This pulse includes 6 indicators of compromise (IOCs). Associated malware: OpsAgent, OpsAgent-rs.",
+    "title": "Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS",
+    "content": "Analysis of an internet-exposed Windows Server running IIS reveals exploitation via NemesIIS (CVE-2026-142748) web vulnerability leading to multi-wave deployment of Sorry ransomware (.sorry extension). Between December 12-13, 2026, attackers compromised the unprivileged IIS worker process to stage seven DeviceHealth folders and escalate to SYSTEM privileges. The attack leveraged... This pulse includes 39 indicators of compromise (IOCs). Associated malware: Sorry, FileEncryptor20.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6afd6e9a1376c3625c410a29",
+    "url": "https://otx.alienvault.com/pulse/6b28f4fa7c92b4dc378f3617",
     "verification": "verified"
   },
   {
-    "title": "ARMORY CASTLE Exploits vSphere",
-    "content": "In September 2026, the suspected PRC-nexus threat actor ARMORY CASTLE exploited CVE-2026-123890, a zero-day vulnerability in VMware vCenter Server, following their initial exploitation of CVE-2026-102764 in BeyondTrust Remote Support. The group demonstrated sophisticated post-exploitation capabilities by deploying five newly identified malware families: BONESAW (a Golang exploitation utility),... This pulse includes 10 indicators of compromise (IOCs). Associated malware: BONESAW, SAWSNAKE, SLIMSAVAGE.",
+    "title": "Iranian Hackers Use Fake CBS News and Atlantic Council Websites to Deliver macOS and Windows Backdoors",
+    "content": "An Iranian cyber espionage operation known as the RandApp campaign deploys macOS and Windows backdoors through fraudulent CBS News and Atlantic Council domains. The operation uses ClickFix-style lures that mimic Cloudflare challenges and deliver platform-specific payloads. On macOS, DotNetAgent, a C# implant compiled with .NET NativeAOT, establishes persistence via LaunchAgent and communicates... This pulse includes 11 indicators of compromise (IOCs). Associated malware: RandApp, DotNetAgent, umpdc.dll.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6aff569e13ea32795e9750a1",
+    "url": "https://otx.alienvault.com/pulse/6b290e676b67eaaf9b8c712e",
     "verification": "verified"
   },
   {
-    "title": "US Bank, IRS, and Social Security Logins Stolen by a Russian-Speaking Operation",
-    "content": "A Russian-speaking credential-theft operation compromised 603 Windows systems between October and November 2026, stealing US bank credentials and federal identity logins from victims' own machines. Operating from a Netherlands VPS, the attackers deployed three parallel command-and-control frameworks (HavoX, Phantom53, Kraken Bridge) and bypassed Chrome app-bound encryption, cracked LastPass,... This pulse includes 5 indicators of compromise (IOCs). Targeted industries: Finance, Government, Technology. Associated malware: HavoX, Phantom53, Kraken Bridge.",
+    "title": "Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows",
+    "content": "Attackers are deploying SUOMIRAT, a Rust-based backdoor, through fake browser verification pages hosted on compromised websites. The campaign leverages KongTuke, a traffic distribution system that presents ClickFix verification lures requiring user interaction to execute malicious commands via the Windows Run dialog. The infection chain involves a batch script that stages a signed Embarcadero... This pulse includes 33 indicators of compromise (IOCs). Associated malware: SUOMIRAT, NodeSnake, InterlockRAT.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6aff1974fdd6b0d529aa3708",
+    "url": "https://otx.alienvault.com/pulse/6b290f4a054e56a1fa1dd5e7",
     "verification": "verified"
   }
 ]

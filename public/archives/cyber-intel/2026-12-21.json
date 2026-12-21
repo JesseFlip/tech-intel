@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-21",
+  "timestamp": "2026-12-21T14:11:42.388951",
+  "category": "cyber",
+  "items": [
+    {
+      "title": "Gophish at Global Scale: Tracing a Multi-Continent Phishing Campaign",
+      "content": "Investigation of a Gophish admin panel at 45.56.69.210 revealed a multi-continent phishing infrastructure spanning North America, Europe, and Asia. A single self-signed certificate linked eight hosts across six countries operating Gophish and Evilgophish frameworks, with six hosts specifically running Evilgophish - a fork that adds Evilginx2 for adversary-in-the-middle session theft to bypass... This pulse includes 13 indicators of compromise (IOCs). Targeted industries: Finance. Associated malware: Gophish, Evilgophish, Evilginx2.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b25610661c120489b91a5d7",
+      "verification": "verified"
+    },
+    {
+      "title": "Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS",
+      "content": "Analysis of an internet-exposed Windows Server running IIS reveals exploitation via NemesIIS (CVE-2026-142748) web vulnerability leading to multi-wave deployment of Sorry ransomware (.sorry extension). Between December 12-13, 2026, attackers compromised the unprivileged IIS worker process to stage seven DeviceHealth folders and escalate to SYSTEM privileges. The attack leveraged... This pulse includes 39 indicators of compromise (IOCs). Associated malware: Sorry, FileEncryptor20.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b28f4fa7c92b4dc378f3617",
+      "verification": "verified"
+    },
+    {
+      "title": "Iranian Hackers Use Fake CBS News and Atlantic Council Websites to Deliver macOS and Windows Backdoors",
+      "content": "An Iranian cyber espionage operation known as the RandApp campaign deploys macOS and Windows backdoors through fraudulent CBS News and Atlantic Council domains. The operation uses ClickFix-style lures that mimic Cloudflare challenges and deliver platform-specific payloads. On macOS, DotNetAgent, a C# implant compiled with .NET NativeAOT, establishes persistence via LaunchAgent and communicates... This pulse includes 11 indicators of compromise (IOCs). Associated malware: RandApp, DotNetAgent, umpdc.dll.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b290e676b67eaaf9b8c712e",
+      "verification": "verified"
+    },
+    {
+      "title": "Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows",
+      "content": "Attackers are deploying SUOMIRAT, a Rust-based backdoor, through fake browser verification pages hosted on compromised websites. The campaign leverages KongTuke, a traffic distribution system that presents ClickFix verification lures requiring user interaction to execute malicious commands via the Windows Run dialog. The infection chain involves a batch script that stages a signed Embarcadero... This pulse includes 33 indicators of compromise (IOCs). Associated malware: SUOMIRAT, NodeSnake, InterlockRAT.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b290f4a054e56a1fa1dd5e7",
+      "verification": "verified"
+    }
+  ]
+}

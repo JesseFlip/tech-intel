@@ -5,26 +5,26 @@
     "items": [
       {
         "index": 0,
-        "title": "Inside the 'Party' Panel: How Fraudsters Rent Android Banking Trojans to Target Indian Bank Customers",
-        "numbers_checked": 3,
+        "title": "Gophish at Global Scale: Tracing a Multi-Continent Phishing Campaign",
+        "numbers_checked": 5,
         "status": "verified"
       },
       {
         "index": 1,
-        "title": "Unsolicited audits: how AuditTeam masks ransomware",
-        "numbers_checked": 2,
+        "title": "Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS",
+        "numbers_checked": 6,
         "status": "verified"
       },
       {
         "index": 2,
-        "title": "ARMORY CASTLE Exploits vSphere",
-        "numbers_checked": 4,
+        "title": "Iranian Hackers Use Fake CBS News and Atlantic Council Websites to Deliver macOS and Windows Backdoors",
+        "numbers_checked": 1,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "US Bank, IRS, and Social Security Logins Stolen by a Russian-Speaking Operation",
-        "numbers_checked": 4,
+        "title": "Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows",
+        "numbers_checked": 1,
         "status": "verified"
       }
     ],
@@ -150,13 +150,13 @@
     "status_counts": {
       "verified": 13
     },
-    "verified_at": "2026-12-20T11:37:02.817529Z",
+    "verified_at": "2026-12-21T14:11:42.388244Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-12-20T11:37:04.888683Z",
+  "last_updated": "2026-12-21T14:11:44.139789Z",
   "ai": {
     "feed": "ai",
-    "checked": 4,
+    "checked": 3,
     "items": [
       {
         "index": 0,
@@ -172,13 +172,13 @@
       },
       {
         "index": 2,
-        "title": "The year AI got better, and the backlash got worse",
-        "numbers_checked": 1,
+        "title": "Instinct is the first AI agent given access to Amazon listings",
+        "numbers_checked": 0,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "Of course AI can’t make GTA VI",
+        "title": "When we look at AI all we see is ourselves",
         "numbers_checked": 0,
         "status": "verified"
       }
@@ -210,21 +210,12 @@
           "ok present in source text"
         ],
         "notes": ""
-      },
-      {
-        "metric": "text:ai",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 4
+      "verified": 3
     },
-    "verified_at": "2026-12-20T11:37:03.096153Z",
+    "verified_at": "2026-12-21T14:11:42.464505Z",
     "llm_adversary": false
   },
   "macro": {
@@ -326,7 +317,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-12-20T11:37:04.888683Z",
+    "verified_at": "2026-12-21T14:11:44.139789Z",
     "llm_adversary": false
   }
 }

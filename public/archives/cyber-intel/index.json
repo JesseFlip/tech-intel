@@ -1,7 +1,14 @@
 {
-  "last_updated": "2026-12-20T11:37:02.820208",
-  "total_archives": 186,
+  "last_updated": "2026-12-21T14:11:42.390115",
+  "total_archives": 187,
   "archives": [
+    {
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T14:11:42.388951",
+      "category": "cyber",
+      "item_count": 4,
+      "filename": "2026-12-21.json"
+    },
     {
       "date": "2026-12-20",
       "timestamp": "2026-12-20T11:37:02.818539",
