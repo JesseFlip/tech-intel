@@ -1,30 +1,30 @@
 [
   {
-    "title": "Gophish at Global Scale: Tracing a Multi-Continent Phishing Campaign",
-    "content": "Investigation of a Gophish admin panel at 45.56.69.210 revealed a multi-continent phishing infrastructure spanning North America, Europe, and Asia. A single self-signed certificate linked eight hosts across six countries operating Gophish and Evilgophish frameworks, with six hosts specifically running Evilgophish - a fork that adds Evilginx2 for adversary-in-the-middle session theft to bypass... This pulse includes 13 indicators of compromise (IOCs). Targeted industries: Finance. Associated malware: Gophish, Evilgophish, Evilginx2.",
+    "title": "Inside a new InstallFix campaign delivered via Bing search",
+    "content": "Cybersecurity researchers are tracking an InstallFix campaign featuring fake installation pages for at least 12 developer and AI tools, including Claude Code, Codex CLI, Gemini CLI, Qwen Code, OpenCode, OpenClaw, Hermes Agent, Ollama, Node.js, Chocolatey, Cyberduck, and Joplin. The campaign, active since April 2026, exploits poisoned Bing organic search results to deliver malicious payloads. Fake... This pulse includes 17 indicators of compromise (IOCs). Targeted industries: Technology.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b25610661c120489b91a5d7",
+    "url": "https://otx.alienvault.com/pulse/6b29309cac03b181130a1220",
     "verification": "verified"
   },
   {
-    "title": "Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS",
-    "content": "Analysis of an internet-exposed Windows Server running IIS reveals exploitation via NemesIIS (CVE-2026-142748) web vulnerability leading to multi-wave deployment of Sorry ransomware (.sorry extension). Between December 12-13, 2026, attackers compromised the unprivileged IIS worker process to stage seven DeviceHealth folders and escalate to SYSTEM privileges. The attack leveraged... This pulse includes 39 indicators of compromise (IOCs). Associated malware: Sorry, FileEncryptor20.",
+    "title": "CryRaster: A Four-Stage npm Attack That Drops a Windows RAT",
+    "content": "A sophisticated malware campaign discovered in December 2026 utilizes three npm packages to deliver a Windows remote access trojan. The attack chain splits a 64 MB installer across raster-svg (containing an encrypted payload hidden in an SVG logo), raster-decode (providing decryption capabilities), and raster-run (a launcher held in staged publishing). The installer deploys an Electron... This pulse includes 35 indicators of compromise (IOCs). Associated malware: CryRaster, CryBound, cry_advanced.dll.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b28f4fa7c92b4dc378f3617",
+    "url": "https://otx.alienvault.com/pulse/6b29309dcaa8dbc81fdf96dd",
     "verification": "verified"
   },
   {
-    "title": "Iranian Hackers Use Fake CBS News and Atlantic Council Websites to Deliver macOS and Windows Backdoors",
-    "content": "An Iranian cyber espionage operation known as the RandApp campaign deploys macOS and Windows backdoors through fraudulent CBS News and Atlantic Council domains. The operation uses ClickFix-style lures that mimic Cloudflare challenges and deliver platform-specific payloads. On macOS, DotNetAgent, a C# implant compiled with .NET NativeAOT, establishes persistence via LaunchAgent and communicates... This pulse includes 11 indicators of compromise (IOCs). Associated malware: RandApp, DotNetAgent, umpdc.dll.",
+    "title": "Hunting for Agentic Offensive Frameworks",
+    "content": "An investigation into ARTEX and other AI-driven autonomous penetration testing frameworks reveals growing adoption in real-world attacks. Analysis of 5.8 million canary records between October 2025 and December 2026 identified 414 high-confidence detections from 58 IP addresses, primarily associated with ARTEX. The framework, originally open-sourced by Chinese engineers and later closed by... This pulse includes 77 indicators of compromise (IOCs). Targeted industries: Finance, Technology.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b290e676b67eaaf9b8c712e",
+    "url": "https://otx.alienvault.com/pulse/6b29ab2878fa01b113f5cc67",
     "verification": "verified"
   },
   {
-    "title": "Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows",
-    "content": "Attackers are deploying SUOMIRAT, a Rust-based backdoor, through fake browser verification pages hosted on compromised websites. The campaign leverages KongTuke, a traffic distribution system that presents ClickFix verification lures requiring user interaction to execute malicious commands via the Windows Run dialog. The infection chain involves a batch script that stages a signed Embarcadero... This pulse includes 33 indicators of compromise (IOCs). Associated malware: SUOMIRAT, NodeSnake, InterlockRAT.",
+    "title": "Attacks Using AI Agents to Exploit a .NET Framework Vulnerability (CVE-2026-142748)",
+    "content": "Exploitation of a remote code execution vulnerability in .NET Framework has been observed targeting organizations in Japan shortly after disclosure. Attackers are employing agentic offensive frameworks that leverage AI agents, specifically the Strix penetration testing tool with DeepSeek V4 Pro, to rapidly discover and exploit vulnerabilities. These attacks utilize search engines like FOFA and... This pulse includes 3 indicators of compromise (IOCs). Associated malware: Mimikatz, Rubeus.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b290f4a054e56a1fa1dd5e7",
+    "url": "https://otx.alienvault.com/pulse/6b29ed5ac08a23906b95ab98",
     "verification": "verified"
   }
 ]

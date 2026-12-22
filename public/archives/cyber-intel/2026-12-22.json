@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-22",
+  "timestamp": "2026-12-22T13:27:59.638609",
+  "category": "cyber",
+  "items": [
+    {
+      "title": "Inside a new InstallFix campaign delivered via Bing search",
+      "content": "Cybersecurity researchers are tracking an InstallFix campaign featuring fake installation pages for at least 12 developer and AI tools, including Claude Code, Codex CLI, Gemini CLI, Qwen Code, OpenCode, OpenClaw, Hermes Agent, Ollama, Node.js, Chocolatey, Cyberduck, and Joplin. The campaign, active since April 2026, exploits poisoned Bing organic search results to deliver malicious payloads. Fake... This pulse includes 17 indicators of compromise (IOCs). Targeted industries: Technology.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b29309cac03b181130a1220",
+      "verification": "verified"
+    },
+    {
+      "title": "CryRaster: A Four-Stage npm Attack That Drops a Windows RAT",
+      "content": "A sophisticated malware campaign discovered in December 2026 utilizes three npm packages to deliver a Windows remote access trojan. The attack chain splits a 64 MB installer across raster-svg (containing an encrypted payload hidden in an SVG logo), raster-decode (providing decryption capabilities), and raster-run (a launcher held in staged publishing). The installer deploys an Electron... This pulse includes 35 indicators of compromise (IOCs). Associated malware: CryRaster, CryBound, cry_advanced.dll.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b29309dcaa8dbc81fdf96dd",
+      "verification": "verified"
+    },
+    {
+      "title": "Hunting for Agentic Offensive Frameworks",
+      "content": "An investigation into ARTEX and other AI-driven autonomous penetration testing frameworks reveals growing adoption in real-world attacks. Analysis of 5.8 million canary records between October 2025 and December 2026 identified 414 high-confidence detections from 58 IP addresses, primarily associated with ARTEX. The framework, originally open-sourced by Chinese engineers and later closed by... This pulse includes 77 indicators of compromise (IOCs). Targeted industries: Finance, Technology.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b29ab2878fa01b113f5cc67",
+      "verification": "verified"
+    },
+    {
+      "title": "Attacks Using AI Agents to Exploit a .NET Framework Vulnerability (CVE-2026-142748)",
+      "content": "Exploitation of a remote code execution vulnerability in .NET Framework has been observed targeting organizations in Japan shortly after disclosure. Attackers are employing agentic offensive frameworks that leverage AI agents, specifically the Strix penetration testing tool with DeepSeek V4 Pro, to rapidly discover and exploit vulnerabilities. These attacks utilize search engines like FOFA and... This pulse includes 3 indicators of compromise (IOCs). Associated malware: Mimikatz, Rubeus.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b29ed5ac08a23906b95ab98",
+      "verification": "verified"
+    }
+  ]
+}

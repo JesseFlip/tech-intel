@@ -1,30 +1,30 @@
 {
   "cyber": {
     "feed": "cyber",
-    "checked": 13,
+    "checked": 15,
     "items": [
       {
         "index": 0,
-        "title": "Gophish at Global Scale: Tracing a Multi-Continent Phishing Campaign",
-        "numbers_checked": 5,
+        "title": "Inside a new InstallFix campaign delivered via Bing search",
+        "numbers_checked": 3,
         "status": "verified"
       },
       {
         "index": 1,
-        "title": "Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS",
-        "numbers_checked": 6,
+        "title": "CryRaster: A Four-Stage npm Attack That Drops a Windows RAT",
+        "numbers_checked": 3,
         "status": "verified"
       },
       {
         "index": 2,
-        "title": "Iranian Hackers Use Fake CBS News and Atlantic Council Websites to Deliver macOS and Windows Backdoors",
-        "numbers_checked": 1,
+        "title": "Hunting for Agentic Offensive Frameworks",
+        "numbers_checked": 6,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows",
-        "numbers_checked": 1,
+        "title": "Attacks Using AI Agents to Exploit a .NET Framework Vulnerability (CVE-2026-142748)",
+        "numbers_checked": 3,
         "status": "verified"
       }
     ],
@@ -145,18 +145,36 @@
           "ok present in source text"
         ],
         "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 13
+      "verified": 15
     },
-    "verified_at": "2026-12-21T14:11:42.388244Z",
+    "verified_at": "2026-12-22T13:27:59.637971Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-12-21T14:11:44.139789Z",
+  "last_updated": "2026-12-22T13:28:02.110178Z",
   "ai": {
     "feed": "ai",
-    "checked": 3,
+    "checked": 5,
     "items": [
       {
         "index": 0,
@@ -172,14 +190,14 @@
       },
       {
         "index": 2,
-        "title": "Instinct is the first AI agent given access to Amazon listings",
+        "title": "Meta Muses can now talk to each other",
         "numbers_checked": 0,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "When we look at AI all we see is ourselves",
-        "numbers_checked": 0,
+        "title": "Nvidia scandal propels Congress to crack down on chip exports",
+        "numbers_checked": 2,
         "status": "verified"
       }
     ],
@@ -210,12 +228,30 @@
           "ok present in source text"
         ],
         "notes": ""
+      },
+      {
+        "metric": "text:ai",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:ai",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 3
+      "verified": 5
     },
-    "verified_at": "2026-12-21T14:11:42.464505Z",
+    "verified_at": "2026-12-22T13:27:59.726163Z",
     "llm_adversary": false
   },
   "macro": {
@@ -278,7 +314,7 @@
       },
       {
         "metric": "treasury_10y",
-        "value": 4.99,
+        "value": 4.98,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -305,7 +341,7 @@
       },
       {
         "metric": "yield_spread",
-        "value": 0.1800000000000006,
+        "value": 0.17000000000000082,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -317,7 +353,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-12-21T14:11:44.139789Z",
+    "verified_at": "2026-12-22T13:28:02.110178Z",
     "llm_adversary": false
   }
 }
