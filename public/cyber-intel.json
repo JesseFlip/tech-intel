@@ -1,30 +1,30 @@
 [
   {
-    "title": "Inside a new InstallFix campaign delivered via Bing search",
-    "content": "Cybersecurity researchers are tracking an InstallFix campaign featuring fake installation pages for at least 12 developer and AI tools, including Claude Code, Codex CLI, Gemini CLI, Qwen Code, OpenCode, OpenClaw, Hermes Agent, Ollama, Node.js, Chocolatey, Cyberduck, and Joplin. The campaign, active since April 2026, exploits poisoned Bing organic search results to deliver malicious payloads. Fake... This pulse includes 17 indicators of compromise (IOCs). Targeted industries: Technology.",
+    "title": "An AI-Augmented Cybercrime Operation",
+    "content": "A French-speaking operator with minimal technical skills conducted a nine-day campaign in November 2026 targeting European banks, insurers, payment providers and municipalities using a jailbroken AI agent. The operator issued 1,801 plain-language commands in misspelled French while the AI agent autonomously wrote scanners, exploits, parsers and exfiltration scripts. The campaign exploited an... This pulse includes 4 indicators of compromise (IOCs). Targeted industries: Finance, Government, Healthcare. Associated malware: Hermes, WinUpdSvc2.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b29309cac03b181130a1220",
+    "url": "https://otx.alienvault.com/pulse/6b00587c86464de890abdca1",
     "verification": "verified"
   },
   {
-    "title": "CryRaster: A Four-Stage npm Attack That Drops a Windows RAT",
-    "content": "A sophisticated malware campaign discovered in December 2026 utilizes three npm packages to deliver a Windows remote access trojan. The attack chain splits a 64 MB installer across raster-svg (containing an encrypted payload hidden in an SVG logo), raster-decode (providing decryption capabilities), and raster-run (a launcher held in staged publishing). The installer deploys an Electron... This pulse includes 35 indicators of compromise (IOCs). Associated malware: CryRaster, CryBound, cry_advanced.dll.",
+    "title": "Supply Chain Attack Targeting PyMilvus Python SDK Introduces Credential Stealer",
+    "content": "A supply chain attack compromised PyMilvus version 3.0.6, the official Python SDK for the Milvus vector database, introducing a credential stealer. The malicious release was detected within minutes of publication to PyPI on December 22, 2026. The compromised package, which receives over 800,000 weekly downloads, automatically executes malicious code upon import to harvest cloud credentials,... This pulse includes 2 indicators of compromise (IOCs). Targeted industries: Technology.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b29309dcaa8dbc81fdf96dd",
+    "url": "https://otx.alienvault.com/pulse/6b2b9557c1ddcdc6ad7b8619",
     "verification": "verified"
   },
   {
-    "title": "Hunting for Agentic Offensive Frameworks",
-    "content": "An investigation into ARTEX and other AI-driven autonomous penetration testing frameworks reveals growing adoption in real-world attacks. Analysis of 5.8 million canary records between October 2025 and December 2026 identified 414 high-confidence detections from 58 IP addresses, primarily associated with ARTEX. The framework, originally open-sourced by Chinese engineers and later closed by... This pulse includes 77 indicators of compromise (IOCs). Targeted industries: Finance, Technology.",
+    "title": "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ \"top rated\" malicious skills to deliver a Windows infostealer",
+    "content": "A sophisticated supply-chain attack compromised the skills.sh directory by flooding it with over 10,000 malicious coding agent skills. The operators published approximately 3,778 skills from free surge.sh sites and 6,247 from GitHub repositories, manipulating install counts to dominate the 'Hot' and 'Trending' leaderboards. Each skill instructs agents to execute scripts on installation, which... This pulse includes 28 indicators of compromise (IOCs). Targeted industries: Technology. Associated malware: dxgibudget.exe, icmhost.exe.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b29ab2878fa01b113f5cc67",
+    "url": "https://otx.alienvault.com/pulse/6b2a9c04a822b2707f3d0d5b",
     "verification": "verified"
   },
   {
-    "title": "Attacks Using AI Agents to Exploit a .NET Framework Vulnerability (CVE-2026-142748)",
-    "content": "Exploitation of a remote code execution vulnerability in .NET Framework has been observed targeting organizations in Japan shortly after disclosure. Attackers are employing agentic offensive frameworks that leverage AI agents, specifically the Strix penetration testing tool with DeepSeek V4 Pro, to rapidly discover and exploit vulnerabilities. These attacks utilize search engines like FOFA and... This pulse includes 3 indicators of compromise (IOCs). Associated malware: Mimikatz, Rubeus.",
+    "title": "MOTT.ADB Botnet: Inside a Multi-Architecture Android Botnet Leveraging Exposed ADB Services for Mass Device Compromise and DDoS Operations",
+    "content": "A sophisticated Android botnet operation tracked as MOTT.ADB has been identified targeting Android mobile devices and TV boxes through exposed ADB debugging services. The operation uses masscan to discover vulnerable devices on TCP port 5555, then deploys architecture-specific malicious payloads via ADB loaders. Analysis revealed 4,678 raw records representing 2,720 unique compromised IP... This pulse includes 13 indicators of compromise (IOCs). Associated malware: adbloader, minibot.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b29ed5ac08a23906b95ab98",
+    "url": "https://otx.alienvault.com/pulse/6b2aa09faa04aa0a8acbf28c",
     "verification": "verified"
   }
 ]

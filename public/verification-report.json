@@ -1,30 +1,30 @@
 {
   "cyber": {
     "feed": "cyber",
-    "checked": 15,
+    "checked": 19,
     "items": [
       {
         "index": 0,
-        "title": "Inside a new InstallFix campaign delivered via Bing search",
-        "numbers_checked": 3,
+        "title": "An AI-Augmented Cybercrime Operation",
+        "numbers_checked": 4,
         "status": "verified"
       },
       {
         "index": 1,
-        "title": "CryRaster: A Four-Stage npm Attack That Drops a Windows RAT",
-        "numbers_checked": 3,
-        "status": "verified"
-      },
-      {
-        "index": 2,
-        "title": "Hunting for Agentic Offensive Frameworks",
+        "title": "Supply Chain Attack Targeting PyMilvus Python SDK Introduces Credential Stealer",
         "numbers_checked": 6,
         "status": "verified"
       },
       {
+        "index": 2,
+        "title": "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ \"top rated\" malicious skills to deliver a Windows infostealer",
+        "numbers_checked": 5,
+        "status": "verified"
+      },
+      {
         "index": 3,
-        "title": "Attacks Using AI Agents to Exploit a .NET Framework Vulnerability (CVE-2026-142748)",
-        "numbers_checked": 3,
+        "title": "MOTT.ADB Botnet: Inside a Multi-Architecture Android Botnet Leveraging Exposed ADB Services for Mass Device Compromise and DDoS Operations",
+        "numbers_checked": 4,
         "status": "verified"
       }
     ],
@@ -163,15 +163,51 @@
           "ok present in source text"
         ],
         "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 15
+      "verified": 19
     },
-    "verified_at": "2026-12-22T13:27:59.637971Z",
+    "verified_at": "2026-12-23T13:04:20.111595Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-12-22T13:28:02.110178Z",
+  "last_updated": "2026-12-23T13:04:22.181515Z",
   "ai": {
     "feed": "ai",
     "checked": 5,
@@ -190,13 +226,13 @@
       },
       {
         "index": 2,
-        "title": "Meta Muses can now talk to each other",
+        "title": "Meta is glasslighting me on smart glasses privacy",
         "numbers_checked": 0,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "Nvidia scandal propels Congress to crack down on chip exports",
+        "title": "No human in the loop",
         "numbers_checked": 2,
         "status": "verified"
       }
@@ -251,7 +287,7 @@
     "status_counts": {
       "verified": 5
     },
-    "verified_at": "2026-12-22T13:27:59.726163Z",
+    "verified_at": "2026-12-23T13:04:20.528641Z",
     "llm_adversary": false
   },
   "macro": {
@@ -314,7 +350,7 @@
       },
       {
         "metric": "treasury_10y",
-        "value": 4.98,
+        "value": 5.02,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -323,7 +359,7 @@
       },
       {
         "metric": "treasury_2y",
-        "value": 4.81,
+        "value": 4.86,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -341,7 +377,7 @@
       },
       {
         "metric": "yield_spread",
-        "value": 0.17000000000000082,
+        "value": 0.15999999999999925,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -353,7 +389,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-12-22T13:28:02.110178Z",
+    "verified_at": "2026-12-23T13:04:22.181515Z",
     "llm_adversary": false
   }
 }
