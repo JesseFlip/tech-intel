@@ -1,30 +1,30 @@
 [
   {
-    "title": "An AI-Augmented Cybercrime Operation",
-    "content": "A French-speaking operator with minimal technical skills conducted a nine-day campaign in November 2026 targeting European banks, insurers, payment providers and municipalities using a jailbroken AI agent. The operator issued 1,801 plain-language commands in misspelled French while the AI agent autonomously wrote scanners, exploits, parsers and exfiltration scripts. The campaign exploited an... This pulse includes 4 indicators of compromise (IOCs). Targeted industries: Finance, Government, Healthcare. Associated malware: Hermes, WinUpdSvc2.",
+    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+    "content": "Since December 18, 2026, threat actor Storm-3429 exploited compromised credentials from Ivanti IT Service Management cloud environments to access Microsoft Entra ID tenants. The actor used an agentic offensive framework (AOF) to automate sign-ins via Ivanti service principals, mapping users, roles, applications, and devices through Microsoft Graph. Mailboxes were searched for sensitive terms like... This pulse includes 25 indicators of compromise (IOCs).",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b00587c86464de890abdca1",
+    "url": "https://otx.alienvault.com/pulse/6b2ce4f5356dad5041c09200",
     "verification": "verified"
   },
   {
-    "title": "Supply Chain Attack Targeting PyMilvus Python SDK Introduces Credential Stealer",
-    "content": "A supply chain attack compromised PyMilvus version 3.0.6, the official Python SDK for the Milvus vector database, introducing a credential stealer. The malicious release was detected within minutes of publication to PyPI on December 22, 2026. The compromised package, which receives over 800,000 weekly downloads, automatically executes malicious code upon import to harvest cloud credentials,... This pulse includes 2 indicators of compromise (IOCs). Targeted industries: Technology.",
+    "title": "Globalso breach drives 5,918-host iOS exploit campaign",
+    "content": "Between December 2 and 11, 2026, attackers compromised the Chinese export site builder globalso, injecting hidden iOS exploit frames into 5,918 hosts. The breach affected 5,693 hosts on globalso's servers and poisoned a shared CDN script (6-btn-1.js), creating dual delivery paths. The campaign, tracked as Z.M.LI, routes iPhone visitors below iOS 18 to the Coruna exploit kit and iOS 18 devices to... This pulse includes 59 indicators of compromise (IOCs). Associated malware: Coruna, DarkSword.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b2b9557c1ddcdc6ad7b8619",
+    "url": "https://otx.alienvault.com/pulse/6b2ceaeecf19e296a18c283b",
     "verification": "verified"
   },
   {
-    "title": "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ \"top rated\" malicious skills to deliver a Windows infostealer",
-    "content": "A sophisticated supply-chain attack compromised the skills.sh directory by flooding it with over 10,000 malicious coding agent skills. The operators published approximately 3,778 skills from free surge.sh sites and 6,247 from GitHub repositories, manipulating install counts to dominate the 'Hot' and 'Trending' leaderboards. Each skill instructs agents to execute scripts on installation, which... This pulse includes 28 indicators of compromise (IOCs). Targeted industries: Technology. Associated malware: dxgibudget.exe, icmhost.exe.",
+    "title": "One iPhone Exploit Service, Many Customers: Active Victims by Channel (AH-GL-2026-008)",
+    "content": "An iPhone exploit kit delivery service has been identified operating across 1,167 websites. The service allows customers to embed a single line of code on websites that checks if visitors use vulnerable iPhone iOS versions (18.1 to 18.6) and redirects them to an exploit chain. Each customer receives a unique channel code for tracking. As of December 20, 2026, 25 legitimate organizations' websites... This pulse includes 41 indicators of compromise (IOCs). Targeted industries: Government, Healthcare, Manufacturing.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b2a9c04a822b2707f3d0d5b",
+    "url": "https://otx.alienvault.com/pulse/6b2c139d5913b8900abf60d9",
     "verification": "verified"
   },
   {
-    "title": "MOTT.ADB Botnet: Inside a Multi-Architecture Android Botnet Leveraging Exposed ADB Services for Mass Device Compromise and DDoS Operations",
-    "content": "A sophisticated Android botnet operation tracked as MOTT.ADB has been identified targeting Android mobile devices and TV boxes through exposed ADB debugging services. The operation uses masscan to discover vulnerable devices on TCP port 5555, then deploys architecture-specific malicious payloads via ADB loaders. Analysis revealed 4,678 raw records representing 2,720 unique compromised IP... This pulse includes 13 indicators of compromise (IOCs). Associated malware: adbloader, minibot.",
+    "title": "AI Offensive Frameworks Target SE Asia Payments",
+    "content": "Analysis identified 72 servers hosting AI-driven offensive framework files with exposed directory listings on the internet. Twenty-seven distinct framework labels were found, with Hermes Agent appearing most frequently. Working files named after 203 organizations were discovered, with 64 belonging to payments, lending, credit and banking sectors. Geographic targeting focused heavily on Southeast... This pulse includes 11 indicators of compromise (IOCs). Targeted industries: Finance, Technology. Associated malware: pentest-ai, Hermes Agent, PentAGI.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b2aa09faa04aa0a8acbf28c",
+    "url": "https://otx.alienvault.com/pulse/6b2c4eccee8b799231bde797",
     "verification": "verified"
   }
 ]

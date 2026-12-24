@@ -1,29 +1,29 @@
 {
   "cyber": {
     "feed": "cyber",
-    "checked": 19,
+    "checked": 26,
     "items": [
       {
         "index": 0,
-        "title": "An AI-Augmented Cybercrime Operation",
+        "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
         "numbers_checked": 4,
         "status": "verified"
       },
       {
         "index": 1,
-        "title": "Supply Chain Attack Targeting PyMilvus Python SDK Introduces Credential Stealer",
-        "numbers_checked": 6,
+        "title": "Globalso breach drives 5,918-host iOS exploit campaign",
+        "numbers_checked": 9,
         "status": "verified"
       },
       {
         "index": 2,
-        "title": "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ \"top rated\" malicious skills to deliver a Windows infostealer",
-        "numbers_checked": 5,
+        "title": "One iPhone Exploit Service, Many Customers: Active Victims by Channel (AH-GL-2026-008)",
+        "numbers_checked": 9,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "MOTT.ADB Botnet: Inside a Multi-Architecture Android Botnet Leveraging Exposed ADB Services for Mass Device Compromise and DDoS Operations",
+        "title": "AI Offensive Frameworks Target SE Asia Payments",
         "numbers_checked": 4,
         "status": "verified"
       }
@@ -199,18 +199,81 @@
           "ok present in source text"
         ],
         "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 19
+      "verified": 26
     },
-    "verified_at": "2026-12-23T13:04:20.111595Z",
+    "verified_at": "2026-12-24T13:12:45.170256Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-12-23T13:04:22.181515Z",
+  "last_updated": "2026-12-24T13:12:47.362921Z",
   "ai": {
     "feed": "ai",
-    "checked": 5,
+    "checked": 3,
     "items": [
       {
         "index": 0,
@@ -226,14 +289,14 @@
       },
       {
         "index": 2,
-        "title": "Meta is glasslighting me on smart glasses privacy",
+        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
         "numbers_checked": 0,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "No human in the loop",
-        "numbers_checked": 2,
+        "title": "The night sky is not your server farm",
+        "numbers_checked": 0,
         "status": "verified"
       }
     ],
@@ -264,30 +327,12 @@
           "ok present in source text"
         ],
         "notes": ""
-      },
-      {
-        "metric": "text:ai",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:ai",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 5
+      "verified": 3
     },
-    "verified_at": "2026-12-23T13:04:20.528641Z",
+    "verified_at": "2026-12-24T13:12:45.917023Z",
     "llm_adversary": false
   },
   "macro": {
@@ -305,7 +350,7 @@
       },
       {
         "metric": "core_pce_yoy",
-        "value": 3.2611174458380887,
+        "value": 3.4130791517159684,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -323,7 +368,7 @@
       },
       {
         "metric": "core_pce_value",
-        "value": 131.312,
+        "value": 131.71,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -359,7 +404,7 @@
       },
       {
         "metric": "treasury_2y",
-        "value": 4.86,
+        "value": 4.85,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -377,7 +422,7 @@
       },
       {
         "metric": "yield_spread",
-        "value": 0.15999999999999925,
+        "value": 0.16999999999999993,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -389,7 +434,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-12-23T13:04:22.181515Z",
+    "verified_at": "2026-12-24T13:12:47.362921Z",
     "llm_adversary": false
   }
 }
