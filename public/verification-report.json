@@ -1,30 +1,30 @@
 {
   "cyber": {
     "feed": "cyber",
-    "checked": 26,
+    "checked": 18,
     "items": [
       {
         "index": 0,
-        "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-        "numbers_checked": 4,
+        "title": "Chaos Ransomware Profile: Tactics, Targets, and Indicators",
+        "numbers_checked": 3,
         "status": "verified"
       },
       {
         "index": 1,
-        "title": "Globalso breach drives 5,918-host iOS exploit campaign",
-        "numbers_checked": 9,
+        "title": "Volant Manticore: Flying Under the Radar",
+        "numbers_checked": 3,
         "status": "verified"
       },
       {
         "index": 2,
-        "title": "One iPhone Exploit Service, Many Customers: Active Victims by Channel (AH-GL-2026-008)",
-        "numbers_checked": 9,
+        "title": "Recent Trends and Tactics of Agentic AI Attacks",
+        "numbers_checked": 3,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "AI Offensive Frameworks Target SE Asia Payments",
-        "numbers_checked": 4,
+        "title": "Operator mass-exploits WordPress file-upload plugins from a university firewall",
+        "numbers_checked": 9,
         "status": "verified"
       }
     ],
@@ -190,90 +190,18 @@
           "ok present in source text"
         ],
         "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 26
+      "verified": 18
     },
-    "verified_at": "2026-12-24T13:12:45.170256Z",
+    "verified_at": "2026-12-25T13:01:04.357551Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-12-24T13:12:47.362921Z",
+  "last_updated": "2026-12-25T13:01:13.496960Z",
   "ai": {
     "feed": "ai",
-    "checked": 3,
+    "checked": 7,
     "items": [
       {
         "index": 0,
@@ -289,14 +217,14 @@
       },
       {
         "index": 2,
-        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-        "numbers_checked": 0,
+        "title": "Jensen Huang and the dark side of the founder myth",
+        "numbers_checked": 1,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "The night sky is not your server farm",
-        "numbers_checked": 0,
+        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+        "numbers_checked": 3,
         "status": "verified"
       }
     ],
@@ -327,12 +255,48 @@
           "ok present in source text"
         ],
         "notes": ""
+      },
+      {
+        "metric": "text:ai",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:ai",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:ai",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:ai",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 3
+      "verified": 7
     },
-    "verified_at": "2026-12-24T13:12:45.917023Z",
+    "verified_at": "2026-12-25T13:01:04.676626Z",
     "llm_adversary": false
   },
   "macro": {
@@ -434,7 +398,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-12-24T13:12:47.362921Z",
+    "verified_at": "2026-12-25T13:01:13.496960Z",
     "llm_adversary": false
   }
 }

@@ -1,7 +1,13 @@
 {
-  "last_updated": "2026-12-24T13:12:45.927483",
-  "total_archives": 204,
+  "last_updated": "2026-12-25T13:01:04.685891",
+  "total_archives": 205,
   "archives": [
+    {
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T13:01:04.684703",
+      "item_count": 4,
+      "filename": "2026-12-25.json"
+    },
     {
       "date": "2026-12-24",
       "timestamp": "2026-12-24T13:12:45.926200",

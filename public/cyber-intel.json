@@ -1,30 +1,30 @@
 [
   {
-    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-    "content": "Since December 18, 2026, threat actor Storm-3429 exploited compromised credentials from Ivanti IT Service Management cloud environments to access Microsoft Entra ID tenants. The actor used an agentic offensive framework (AOF) to automate sign-ins via Ivanti service principals, mapping users, roles, applications, and devices through Microsoft Graph. Mailboxes were searched for sensitive terms like... This pulse includes 25 indicators of compromise (IOCs).",
+    "title": "Chaos Ransomware Profile: Tactics, Targets, and Indicators",
+    "content": "Active since 2025, Chaos operates as a financially motivated ransomware-as-a-service group utilizing an affiliate model. Affiliates employ social engineering techniques, particularly spam campaigns and voice phishing impersonating IT support personnel, combined with legitimate remote-access tools to compromise target networks. Their extortion approach integrates multiple pressure tactics... This pulse includes 12 indicators of compromise (IOCs). Associated malware: Chaos - S0220.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b2ce4f5356dad5041c09200",
+    "url": "https://otx.alienvault.com/pulse/6b05f4b567c7668826d406d8",
     "verification": "verified"
   },
   {
-    "title": "Globalso breach drives 5,918-host iOS exploit campaign",
-    "content": "Between December 2 and 11, 2026, attackers compromised the Chinese export site builder globalso, injecting hidden iOS exploit frames into 5,918 hosts. The breach affected 5,693 hosts on globalso's servers and poisoned a shared CDN script (6-btn-1.js), creating dual delivery paths. The campaign, tracked as Z.M.LI, routes iPhone visitors below iOS 18 to the Coruna exploit kit and iOS 18 devices to... This pulse includes 59 indicators of compromise (IOCs). Associated malware: Coruna, DarkSword.",
+    "title": "Volant Manticore: Flying Under the Radar",
+    "content": "An Iran-nexus threat group named Volant Manticore has been conducting espionage operations since at least September 2025, with links to the Ministry of Intelligence and Security (MOIS). The group shares tooling and tradecraft with MuddyWater but operates independently with custom implants including KuboShell backdoor and the Homa Framework. Cyprus represents the primary target focus, with... This pulse includes 96 indicators of compromise (IOCs). Targeted industries: Telecommunications, Transportation, Healthcare. Associated malware: KuboShell, Homa Framework, MuddyC2Go.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b2ceaeecf19e296a18c283b",
+    "url": "https://otx.alienvault.com/pulse/6b05b53f25f012a58e23b63c",
     "verification": "verified"
   },
   {
-    "title": "One iPhone Exploit Service, Many Customers: Active Victims by Channel (AH-GL-2026-008)",
-    "content": "An iPhone exploit kit delivery service has been identified operating across 1,167 websites. The service allows customers to embed a single line of code on websites that checks if visitors use vulnerable iPhone iOS versions (18.1 to 18.6) and redirects them to an exploit chain. Each customer receives a unique channel code for tracking. As of December 20, 2026, 25 legitimate organizations' websites... This pulse includes 41 indicators of compromise (IOCs). Targeted industries: Government, Healthcare, Manufacturing.",
+    "title": "Recent Trends and Tactics of Agentic AI Attacks",
+    "content": "Attackers are deploying autonomous AI agents in real-world campaigns, operating at machine speed and compressing attack lifecycles from weeks into hours. Between July and September 2026, over 10 global campaigns were identified targeting government, logistics, hospitality, manufacturing, agriculture and education sectors. Initial access was achieved through web shells on vulnerable web... This pulse includes 4 indicators of compromise (IOCs). Targeted industries: Government, Hospitality, Manufacturing.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b2c139d5913b8900abf60d9",
+    "url": "https://otx.alienvault.com/pulse/6b05b4a5dd58cdb3c3b8dc64",
     "verification": "verified"
   },
   {
-    "title": "AI Offensive Frameworks Target SE Asia Payments",
-    "content": "Analysis identified 72 servers hosting AI-driven offensive framework files with exposed directory listings on the internet. Twenty-seven distinct framework labels were found, with Hermes Agent appearing most frequently. Working files named after 203 organizations were discovered, with 64 belonging to payments, lending, credit and banking sectors. Geographic targeting focused heavily on Southeast... This pulse includes 11 indicators of compromise (IOCs). Targeted industries: Finance, Technology. Associated malware: pentest-ai, Hermes Agent, PentAGI.",
+    "title": "Operator mass-exploits WordPress file-upload plugins from a university firewall",
+    "content": "An operator conducted a mass WordPress exploitation campaign from December 12-23, 2026, using a compromised Indonesian university firewall (OPNsense on FreeBSD). The attacker deployed an extensive toolkit containing 1,103 files targeting file-upload vulnerabilities in 13 WordPress plugins and WordPress core, exploiting 14 CVEs from 2026. The campaign scanned over 325,000 ranked sites,... This pulse includes 32 indicators of compromise (IOCs). Targeted industries: Healthcare, Technology, Education. Associated malware: Alfa Team webshell.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b2c4eccee8b799231bde797",
+    "url": "https://otx.alienvault.com/pulse/6b2d09a946b7ae3a82a4d944",
     "verification": "verified"
   }
 ]
