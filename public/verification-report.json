@@ -195,10 +195,10 @@
     "status_counts": {
       "verified": 18
     },
-    "verified_at": "2026-12-25T13:01:04.357551Z",
+    "verified_at": "2026-12-26T12:24:19.364577Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-12-25T13:01:13.496960Z",
+  "last_updated": "2026-12-26T12:24:21.841112Z",
   "ai": {
     "feed": "ai",
     "checked": 7,
@@ -296,7 +296,7 @@
     "status_counts": {
       "verified": 7
     },
-    "verified_at": "2026-12-25T13:01:04.676626Z",
+    "verified_at": "2026-12-26T12:24:19.873171Z",
     "llm_adversary": false
   },
   "macro": {
@@ -398,7 +398,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-12-25T13:01:13.496960Z",
+    "verified_at": "2026-12-26T12:24:21.841112Z",
     "llm_adversary": false
   }
 }

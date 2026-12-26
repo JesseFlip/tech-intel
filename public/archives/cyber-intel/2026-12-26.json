@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-26",
+  "timestamp": "2026-12-26T12:24:19.409308",
+  "category": "cyber",
+  "items": [
+    {
+      "title": "Chaos Ransomware Profile: Tactics, Targets, and Indicators",
+      "content": "Active since 2025, Chaos operates as a financially motivated ransomware-as-a-service group utilizing an affiliate model. Affiliates employ social engineering techniques, particularly spam campaigns and voice phishing impersonating IT support personnel, combined with legitimate remote-access tools to compromise target networks. Their extortion approach integrates multiple pressure tactics... This pulse includes 12 indicators of compromise (IOCs). Associated malware: Chaos - S0220.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b05f4b567c7668826d406d8",
+      "verification": "verified"
+    },
+    {
+      "title": "Volant Manticore: Flying Under the Radar",
+      "content": "An Iran-nexus threat group named Volant Manticore has been conducting espionage operations since at least September 2025, with links to the Ministry of Intelligence and Security (MOIS). The group shares tooling and tradecraft with MuddyWater but operates independently with custom implants including KuboShell backdoor and the Homa Framework. Cyprus represents the primary target focus, with... This pulse includes 96 indicators of compromise (IOCs). Targeted industries: Telecommunications, Transportation, Healthcare. Associated malware: KuboShell, Homa Framework, MuddyC2Go.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b05b53f25f012a58e23b63c",
+      "verification": "verified"
+    },
+    {
+      "title": "Recent Trends and Tactics of Agentic AI Attacks",
+      "content": "Attackers are deploying autonomous AI agents in real-world campaigns, operating at machine speed and compressing attack lifecycles from weeks into hours. Between July and September 2026, over 10 global campaigns were identified targeting government, logistics, hospitality, manufacturing, agriculture and education sectors. Initial access was achieved through web shells on vulnerable web... This pulse includes 4 indicators of compromise (IOCs). Targeted industries: Government, Hospitality, Manufacturing.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b05b4a5dd58cdb3c3b8dc64",
+      "verification": "verified"
+    },
+    {
+      "title": "Operator mass-exploits WordPress file-upload plugins from a university firewall",
+      "content": "An operator conducted a mass WordPress exploitation campaign from December 12-23, 2026, using a compromised Indonesian university firewall (OPNsense on FreeBSD). The attacker deployed an extensive toolkit containing 1,103 files targeting file-upload vulnerabilities in 13 WordPress plugins and WordPress core, exploiting 14 CVEs from 2026. The campaign scanned over 325,000 ranked sites,... This pulse includes 32 indicators of compromise (IOCs). Targeted industries: Healthcare, Technology, Education. Associated malware: Alfa Team webshell.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b2d09a946b7ae3a82a4d944",
+      "verification": "verified"
+    }
+  ]
+}
