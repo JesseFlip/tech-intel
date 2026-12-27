@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-27",
+  "timestamp": "2026-12-27T12:38:42.134203",
+  "category": "cyber",
+  "items": [
+    {
+      "title": "182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal",
+      "content": "An exposed development folder revealed the operations of Godfather Tech, a Telegram-based seller distributing Android remote-access trojans derived from the Flying Eagle codebase. The toolkit targets 182 banks across 56 countries and 38 cryptocurrency platforms through overlay attacks, keylogging, and remote control capabilities. The malware requests extensive permissions including Accessibility... This pulse includes 24 indicators of compromise (IOCs). Targeted industries: Finance. Associated malware: Flying Eagle, Octopus Goes Overseas, Galaxy V6.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b0880718d39da854175cfda",
+      "verification": "verified"
+    },
+    {
+      "title": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests",
+      "content": "On October 19, 2026, the GitHub account Eternity0207 force-pushed malicious commits containing obfuscated PolinRider malware loaders into open pull requests across AsyncAPI Generator, CircuitVerse, and Open Food Facts. The loader was hidden in configuration files and fake font files, designed to steal credentials from developer machines and propagate itself. CircuitVerse's CI executed the... This pulse includes 13 indicators of compromise (IOCs). Associated malware: PolinRider.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b087f709c81241d08ab4b97",
+      "verification": "verified"
+    },
+    {
+      "title": "Silver Fox SEO Poisoning: How Fake Downloads Spread Gh0stRAT",
+      "content": "A sophisticated malware distribution campaign leverages SEO poisoning to deliver Gh0stRAT through fake oCam software installers. The threat actor, known as Silver Fox, distributes malicious installers via manipulated search results and third-party download portals hosted on Cloudflare Workers infrastructure. The installer deploys legitimate software alongside hidden malware, adapting its payload... This pulse includes 29 indicators of compromise (IOCs). Associated malware: Gh0stRAT.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b08442ee1d2276a3df5eca3",
+      "verification": "verified"
+    },
+    {
+      "title": "US hospital credentials taken, a US manufacturer's cloud accessed, law firms and federal agencies next",
+      "content": "Researchers discovered three exposed open directories containing files from an active intrusion crew targeting US organizations. Confirmed compromises include a large US hospital system whose staff credentials, 8,460-address directory, and VPN session logs were obtained, plus a US manufacturer whose Azure cloud storage was enumerated with a live SAS token capturing 155,568 object names. The... This pulse includes 33 indicators of compromise (IOCs). Targeted industries: Healthcare, Manufacturing, Government. Associated malware: Apollo, Poseidon, TlsChannelFix.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b0801fe5b5f5591879fc74d",
+      "verification": "verified"
+    }
+  ]
+}

@@ -1,30 +1,30 @@
 [
   {
-    "title": "Chaos Ransomware Profile: Tactics, Targets, and Indicators",
-    "content": "Active since 2025, Chaos operates as a financially motivated ransomware-as-a-service group utilizing an affiliate model. Affiliates employ social engineering techniques, particularly spam campaigns and voice phishing impersonating IT support personnel, combined with legitimate remote-access tools to compromise target networks. Their extortion approach integrates multiple pressure tactics... This pulse includes 12 indicators of compromise (IOCs). Associated malware: Chaos - S0220.",
+    "title": "182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal",
+    "content": "An exposed development folder revealed the operations of Godfather Tech, a Telegram-based seller distributing Android remote-access trojans derived from the Flying Eagle codebase. The toolkit targets 182 banks across 56 countries and 38 cryptocurrency platforms through overlay attacks, keylogging, and remote control capabilities. The malware requests extensive permissions including Accessibility... This pulse includes 24 indicators of compromise (IOCs). Targeted industries: Finance. Associated malware: Flying Eagle, Octopus Goes Overseas, Galaxy V6.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b05f4b567c7668826d406d8",
+    "url": "https://otx.alienvault.com/pulse/6b0880718d39da854175cfda",
     "verification": "verified"
   },
   {
-    "title": "Volant Manticore: Flying Under the Radar",
-    "content": "An Iran-nexus threat group named Volant Manticore has been conducting espionage operations since at least September 2025, with links to the Ministry of Intelligence and Security (MOIS). The group shares tooling and tradecraft with MuddyWater but operates independently with custom implants including KuboShell backdoor and the Homa Framework. Cyprus represents the primary target focus, with... This pulse includes 96 indicators of compromise (IOCs). Targeted industries: Telecommunications, Transportation, Healthcare. Associated malware: KuboShell, Homa Framework, MuddyC2Go.",
+    "title": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests",
+    "content": "On October 19, 2026, the GitHub account Eternity0207 force-pushed malicious commits containing obfuscated PolinRider malware loaders into open pull requests across AsyncAPI Generator, CircuitVerse, and Open Food Facts. The loader was hidden in configuration files and fake font files, designed to steal credentials from developer machines and propagate itself. CircuitVerse's CI executed the... This pulse includes 13 indicators of compromise (IOCs). Associated malware: PolinRider.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b05b53f25f012a58e23b63c",
+    "url": "https://otx.alienvault.com/pulse/6b087f709c81241d08ab4b97",
     "verification": "verified"
   },
   {
-    "title": "Recent Trends and Tactics of Agentic AI Attacks",
-    "content": "Attackers are deploying autonomous AI agents in real-world campaigns, operating at machine speed and compressing attack lifecycles from weeks into hours. Between July and September 2026, over 10 global campaigns were identified targeting government, logistics, hospitality, manufacturing, agriculture and education sectors. Initial access was achieved through web shells on vulnerable web... This pulse includes 4 indicators of compromise (IOCs). Targeted industries: Government, Hospitality, Manufacturing.",
+    "title": "Silver Fox SEO Poisoning: How Fake Downloads Spread Gh0stRAT",
+    "content": "A sophisticated malware distribution campaign leverages SEO poisoning to deliver Gh0stRAT through fake oCam software installers. The threat actor, known as Silver Fox, distributes malicious installers via manipulated search results and third-party download portals hosted on Cloudflare Workers infrastructure. The installer deploys legitimate software alongside hidden malware, adapting its payload... This pulse includes 29 indicators of compromise (IOCs). Associated malware: Gh0stRAT.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b05b4a5dd58cdb3c3b8dc64",
+    "url": "https://otx.alienvault.com/pulse/6b08442ee1d2276a3df5eca3",
     "verification": "verified"
   },
   {
-    "title": "Operator mass-exploits WordPress file-upload plugins from a university firewall",
-    "content": "An operator conducted a mass WordPress exploitation campaign from December 12-23, 2026, using a compromised Indonesian university firewall (OPNsense on FreeBSD). The attacker deployed an extensive toolkit containing 1,103 files targeting file-upload vulnerabilities in 13 WordPress plugins and WordPress core, exploiting 14 CVEs from 2026. The campaign scanned over 325,000 ranked sites,... This pulse includes 32 indicators of compromise (IOCs). Targeted industries: Healthcare, Technology, Education. Associated malware: Alfa Team webshell.",
+    "title": "US hospital credentials taken, a US manufacturer's cloud accessed, law firms and federal agencies next",
+    "content": "Researchers discovered three exposed open directories containing files from an active intrusion crew targeting US organizations. Confirmed compromises include a large US hospital system whose staff credentials, 8,460-address directory, and VPN session logs were obtained, plus a US manufacturer whose Azure cloud storage was enumerated with a live SAS token capturing 155,568 object names. The... This pulse includes 33 indicators of compromise (IOCs). Targeted industries: Healthcare, Manufacturing, Government. Associated malware: Apollo, Poseidon, TlsChannelFix.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b2d09a946b7ae3a82a4d944",
+    "url": "https://otx.alienvault.com/pulse/6b0801fe5b5f5591879fc74d",
     "verification": "verified"
   }
 ]

@@ -1,30 +1,30 @@
 {
   "cyber": {
     "feed": "cyber",
-    "checked": 18,
+    "checked": 14,
     "items": [
       {
         "index": 0,
-        "title": "Chaos Ransomware Profile: Tactics, Targets, and Indicators",
-        "numbers_checked": 3,
+        "title": "182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal",
+        "numbers_checked": 5,
         "status": "verified"
       },
       {
         "index": 1,
-        "title": "Volant Manticore: Flying Under the Radar",
-        "numbers_checked": 3,
+        "title": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests",
+        "numbers_checked": 4,
         "status": "verified"
       },
       {
         "index": 2,
-        "title": "Recent Trends and Tactics of Agentic AI Attacks",
-        "numbers_checked": 3,
+        "title": "Silver Fox SEO Poisoning: How Fake Downloads Spread Gh0stRAT",
+        "numbers_checked": 2,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "Operator mass-exploits WordPress file-upload plugins from a university firewall",
-        "numbers_checked": 9,
+        "title": "US hospital credentials taken, a US manufacturer's cloud accessed, law firms and federal agencies next",
+        "numbers_checked": 3,
         "status": "verified"
       }
     ],
@@ -154,51 +154,15 @@
           "ok present in source text"
         ],
         "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 18
+      "verified": 14
     },
-    "verified_at": "2026-12-26T12:24:19.364577Z",
+    "verified_at": "2026-12-27T12:38:42.133495Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-12-26T12:24:21.841112Z",
+  "last_updated": "2026-12-27T12:38:44.297421Z",
   "ai": {
     "feed": "ai",
     "checked": 7,
@@ -296,7 +260,7 @@
     "status_counts": {
       "verified": 7
     },
-    "verified_at": "2026-12-26T12:24:19.873171Z",
+    "verified_at": "2026-12-27T12:38:42.414369Z",
     "llm_adversary": false
   },
   "macro": {
@@ -398,7 +362,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-12-26T12:24:21.841112Z",
+    "verified_at": "2026-12-27T12:38:44.297421Z",
     "llm_adversary": false
   }
 }
