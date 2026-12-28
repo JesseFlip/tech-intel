@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-28",
+  "timestamp": "2026-12-28T15:32:18.136763",
+  "category": "cyber",
+  "items": [
+    {
+      "title": "Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims",
+      "content": "A North Korea-linked APT group compromised over 1,900 victims across more than two dozen countries in a cryptocurrency-focused campaign active since November 2025. Attackers utilized fake Microsoft Teams and Zoom meeting invitations employing ClickFix social engineering techniques, alongside a trojanized AI coding assistant installer targeting both Windows and macOS systems. Nearly two terabytes... This pulse includes 68 indicators of compromise (IOCs). Targeted industries: Finance, Technology.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b325b70f024d2c9d9e4b77f",
+      "verification": "verified"
+    },
+    {
+      "title": "BlueNoroff Uses ClickFix, Fileless PowerShell, and AI-Generated Fake Zoom Meetings to Target Web3 Sector",
+      "content": "A sophisticated campaign attributed to BlueNoroff targeted a North American Web3/cryptocurrency company through spear-phishing with typo-squatted Zoom domains. The attack leveraged fake meeting interfaces that exfiltrated live webcam feeds while deploying ClickFix clipboard injection attacks. A multi-stage PowerShell-based execution chain delivered browser credential stealers, Telegram session... This pulse includes 41 indicators of compromise (IOCs). Targeted industries: Finance, Technology.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b325be0454b25000bb3d11c",
+      "verification": "verified"
+    },
+    {
+      "title": "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass",
+      "content": "AmcaStealer is a Windows information stealer first observed in December 2026, built on Electron and disguised as a Microsoft system service. Developed by a Turkish-speaking actor using the alias Jayoraxed, it employs a Python payload that circumvents Chrome's App-Bound Encryption through five distinct methods, including COM interface exploitation, DLL injection, SYSTEM privilege escalation,... This pulse includes 26 indicators of compromise (IOCs). Associated malware: AmcaStealer, Skuld.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b3267f6bf97f37cfd662006",
+      "verification": "verified"
+    },
+    {
+      "title": "How attackers use AI in attacks on Russian companies",
+      "content": "This analysis examines the growing use of artificial intelligence by threat actors targeting Russian organizations. Attackers leverage large language models and autonomous AI agents to automate reconnaissance, vulnerability exploitation, and post-exploitation activities. Offensive frameworks like ARTEX and Cairn enable attackers to scale operations and reduce operator involvement. AI is being... This pulse includes 8 indicators of compromise (IOCs). Targeted industries: Transportation, Education, Retail. Associated malware: ARTEX, Cairn, BusySnake Stealer.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b2e7de6878d809ed0c2ce0e",
+      "verification": "verified"
+    }
+  ]
+}

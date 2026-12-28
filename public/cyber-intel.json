@@ -1,30 +1,30 @@
 [
   {
-    "title": "182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal",
-    "content": "An exposed development folder revealed the operations of Godfather Tech, a Telegram-based seller distributing Android remote-access trojans derived from the Flying Eagle codebase. The toolkit targets 182 banks across 56 countries and 38 cryptocurrency platforms through overlay attacks, keylogging, and remote control capabilities. The malware requests extensive permissions including Accessibility... This pulse includes 24 indicators of compromise (IOCs). Targeted industries: Finance. Associated malware: Flying Eagle, Octopus Goes Overseas, Galaxy V6.",
+    "title": "Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims",
+    "content": "A North Korea-linked APT group compromised over 1,900 victims across more than two dozen countries in a cryptocurrency-focused campaign active since November 2025. Attackers utilized fake Microsoft Teams and Zoom meeting invitations employing ClickFix social engineering techniques, alongside a trojanized AI coding assistant installer targeting both Windows and macOS systems. Nearly two terabytes... This pulse includes 68 indicators of compromise (IOCs). Targeted industries: Finance, Technology.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b0880718d39da854175cfda",
+    "url": "https://otx.alienvault.com/pulse/6b325b70f024d2c9d9e4b77f",
     "verification": "verified"
   },
   {
-    "title": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests",
-    "content": "On October 19, 2026, the GitHub account Eternity0207 force-pushed malicious commits containing obfuscated PolinRider malware loaders into open pull requests across AsyncAPI Generator, CircuitVerse, and Open Food Facts. The loader was hidden in configuration files and fake font files, designed to steal credentials from developer machines and propagate itself. CircuitVerse's CI executed the... This pulse includes 13 indicators of compromise (IOCs). Associated malware: PolinRider.",
+    "title": "BlueNoroff Uses ClickFix, Fileless PowerShell, and AI-Generated Fake Zoom Meetings to Target Web3 Sector",
+    "content": "A sophisticated campaign attributed to BlueNoroff targeted a North American Web3/cryptocurrency company through spear-phishing with typo-squatted Zoom domains. The attack leveraged fake meeting interfaces that exfiltrated live webcam feeds while deploying ClickFix clipboard injection attacks. A multi-stage PowerShell-based execution chain delivered browser credential stealers, Telegram session... This pulse includes 41 indicators of compromise (IOCs). Targeted industries: Finance, Technology.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b087f709c81241d08ab4b97",
+    "url": "https://otx.alienvault.com/pulse/6b325be0454b25000bb3d11c",
     "verification": "verified"
   },
   {
-    "title": "Silver Fox SEO Poisoning: How Fake Downloads Spread Gh0stRAT",
-    "content": "A sophisticated malware distribution campaign leverages SEO poisoning to deliver Gh0stRAT through fake oCam software installers. The threat actor, known as Silver Fox, distributes malicious installers via manipulated search results and third-party download portals hosted on Cloudflare Workers infrastructure. The installer deploys legitimate software alongside hidden malware, adapting its payload... This pulse includes 29 indicators of compromise (IOCs). Associated malware: Gh0stRAT.",
+    "title": "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass",
+    "content": "AmcaStealer is a Windows information stealer first observed in December 2026, built on Electron and disguised as a Microsoft system service. Developed by a Turkish-speaking actor using the alias Jayoraxed, it employs a Python payload that circumvents Chrome's App-Bound Encryption through five distinct methods, including COM interface exploitation, DLL injection, SYSTEM privilege escalation,... This pulse includes 26 indicators of compromise (IOCs). Associated malware: AmcaStealer, Skuld.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b08442ee1d2276a3df5eca3",
+    "url": "https://otx.alienvault.com/pulse/6b3267f6bf97f37cfd662006",
     "verification": "verified"
   },
   {
-    "title": "US hospital credentials taken, a US manufacturer's cloud accessed, law firms and federal agencies next",
-    "content": "Researchers discovered three exposed open directories containing files from an active intrusion crew targeting US organizations. Confirmed compromises include a large US hospital system whose staff credentials, 8,460-address directory, and VPN session logs were obtained, plus a US manufacturer whose Azure cloud storage was enumerated with a live SAS token capturing 155,568 object names. The... This pulse includes 33 indicators of compromise (IOCs). Targeted industries: Healthcare, Manufacturing, Government. Associated malware: Apollo, Poseidon, TlsChannelFix.",
+    "title": "How attackers use AI in attacks on Russian companies",
+    "content": "This analysis examines the growing use of artificial intelligence by threat actors targeting Russian organizations. Attackers leverage large language models and autonomous AI agents to automate reconnaissance, vulnerability exploitation, and post-exploitation activities. Offensive frameworks like ARTEX and Cairn enable attackers to scale operations and reduce operator involvement. AI is being... This pulse includes 8 indicators of compromise (IOCs). Targeted industries: Transportation, Education, Retail. Associated malware: ARTEX, Cairn, BusySnake Stealer.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b0801fe5b5f5591879fc74d",
+    "url": "https://otx.alienvault.com/pulse/6b2e7de6878d809ed0c2ce0e",
     "verification": "verified"
   }
 ]

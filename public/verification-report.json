@@ -1,30 +1,30 @@
 {
   "cyber": {
     "feed": "cyber",
-    "checked": 14,
+    "checked": 8,
     "items": [
       {
         "index": 0,
-        "title": "182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal",
-        "numbers_checked": 5,
+        "title": "Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims",
+        "numbers_checked": 3,
         "status": "verified"
       },
       {
         "index": 1,
-        "title": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests",
-        "numbers_checked": 4,
+        "title": "BlueNoroff Uses ClickFix, Fileless PowerShell, and AI-Generated Fake Zoom Meetings to Target Web3 Sector",
+        "numbers_checked": 2,
         "status": "verified"
       },
       {
         "index": 2,
-        "title": "Silver Fox SEO Poisoning: How Fake Downloads Spread Gh0stRAT",
+        "title": "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass",
         "numbers_checked": 2,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "US hospital credentials taken, a US manufacturer's cloud accessed, law firms and federal agencies next",
-        "numbers_checked": 3,
+        "title": "How attackers use AI in attacks on Russian companies",
+        "numbers_checked": 1,
         "status": "verified"
       }
     ],
@@ -100,72 +100,18 @@
           "ok present in source text"
         ],
         "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 14
+      "verified": 8
     },
-    "verified_at": "2026-12-27T12:38:42.133495Z",
+    "verified_at": "2026-12-28T15:32:18.135867Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-12-27T12:38:44.297421Z",
+  "last_updated": "2026-12-28T15:32:19.752641Z",
   "ai": {
     "feed": "ai",
-    "checked": 7,
+    "checked": 4,
     "items": [
       {
         "index": 0,
@@ -181,14 +127,14 @@
       },
       {
         "index": 2,
-        "title": "Jensen Huang and the dark side of the founder myth",
-        "numbers_checked": 1,
+        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "numbers_checked": 0,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-        "numbers_checked": 3,
+        "title": "I’m ready to hand my inbox over to AI",
+        "numbers_checked": 1,
         "status": "verified"
       }
     ],
@@ -228,39 +174,12 @@
           "ok present in source text"
         ],
         "notes": ""
-      },
-      {
-        "metric": "text:ai",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:ai",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:ai",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 7
+      "verified": 4
     },
-    "verified_at": "2026-12-27T12:38:42.414369Z",
+    "verified_at": "2026-12-28T15:32:18.519164Z",
     "llm_adversary": false
   },
   "macro": {
@@ -362,7 +281,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-12-27T12:38:44.297421Z",
+    "verified_at": "2026-12-28T15:32:19.752641Z",
     "llm_adversary": false
   }
 }
