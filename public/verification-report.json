@@ -105,10 +105,10 @@
     "status_counts": {
       "verified": 8
     },
-    "verified_at": "2026-12-28T15:32:18.135867Z",
+    "verified_at": "2026-12-29T14:30:50.464675Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-12-28T15:32:19.752641Z",
+  "last_updated": "2026-12-29T14:30:52.710191Z",
   "ai": {
     "feed": "ai",
     "checked": 4,
@@ -127,14 +127,14 @@
       },
       {
         "index": 2,
-        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-        "numbers_checked": 0,
+        "title": "PlayStation has been training AI on your personal data for months",
+        "numbers_checked": 1,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "I’m ready to hand my inbox over to AI",
-        "numbers_checked": 1,
+        "title": "Claude’s office suite is a logical step toward workplace slopification",
+        "numbers_checked": 0,
         "status": "verified"
       }
     ],
@@ -179,7 +179,7 @@
     "status_counts": {
       "verified": 4
     },
-    "verified_at": "2026-12-28T15:32:18.519164Z",
+    "verified_at": "2026-12-29T14:30:50.656749Z",
     "llm_adversary": false
   },
   "macro": {
@@ -242,7 +242,7 @@
       },
       {
         "metric": "treasury_10y",
-        "value": 5.02,
+        "value": 5.04,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -269,7 +269,7 @@
       },
       {
         "metric": "yield_spread",
-        "value": 0.16999999999999993,
+        "value": 0.1900000000000004,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -281,7 +281,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-12-28T15:32:19.752641Z",
+    "verified_at": "2026-12-29T14:30:52.710191Z",
     "llm_adversary": false
   }
 }
