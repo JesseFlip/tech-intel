@@ -1,30 +1,30 @@
 {
   "cyber": {
     "feed": "cyber",
-    "checked": 8,
+    "checked": 11,
     "items": [
       {
         "index": 0,
-        "title": "Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims",
-        "numbers_checked": 3,
+        "title": "LostTrust Revival Tied to Eclipse Ransomware Targets US",
+        "numbers_checked": 1,
         "status": "verified"
       },
       {
         "index": 1,
-        "title": "BlueNoroff Uses ClickFix, Fileless PowerShell, and AI-Generated Fake Zoom Meetings to Target Web3 Sector",
-        "numbers_checked": 2,
+        "title": "Critical WP Rocket RCE (CVE-2026-125812) Under Active Attack",
+        "numbers_checked": 6,
         "status": "verified"
       },
       {
         "index": 2,
-        "title": "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass",
+        "title": "Caught in 4K: The Rhysida Files",
         "numbers_checked": 2,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "How attackers use AI in attacks on Russian companies",
-        "numbers_checked": 1,
+        "title": "PolinRider Moves to Python with an Ethereum Calldata Loader",
+        "numbers_checked": 2,
         "status": "verified"
       }
     ],
@@ -100,18 +100,45 @@
           "ok present in source text"
         ],
         "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
+      },
+      {
+        "metric": "text:cyber",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 8
+      "verified": 11
     },
-    "verified_at": "2026-12-29T14:30:50.464675Z",
+    "verified_at": "2026-12-30T13:38:46.435310Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-12-29T14:30:52.710191Z",
+  "last_updated": "2026-12-30T13:38:48.033543Z",
   "ai": {
     "feed": "ai",
-    "checked": 4,
+    "checked": 5,
     "items": [
       {
         "index": 0,
@@ -127,14 +154,14 @@
       },
       {
         "index": 2,
-        "title": "PlayStation has been training AI on your personal data for months",
+        "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
         "numbers_checked": 1,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "Claude’s office suite is a logical step toward workplace slopification",
-        "numbers_checked": 0,
+        "title": "The year AI hacked it all",
+        "numbers_checked": 1,
         "status": "verified"
       }
     ],
@@ -174,12 +201,21 @@
           "ok present in source text"
         ],
         "notes": ""
+      },
+      {
+        "metric": "text:ai",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 4
+      "verified": 5
     },
-    "verified_at": "2026-12-29T14:30:50.656749Z",
+    "verified_at": "2026-12-30T13:38:46.806381Z",
     "llm_adversary": false
   },
   "macro": {
@@ -281,7 +317,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-12-29T14:30:52.710191Z",
+    "verified_at": "2026-12-30T13:38:48.033543Z",
     "llm_adversary": false
   }
 }

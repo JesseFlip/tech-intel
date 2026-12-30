@@ -1,30 +1,30 @@
 [
   {
-    "title": "Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims",
-    "content": "A North Korea-linked APT group compromised over 1,900 victims across more than two dozen countries in a cryptocurrency-focused campaign active since November 2025. Attackers utilized fake Microsoft Teams and Zoom meeting invitations employing ClickFix social engineering techniques, alongside a trojanized AI coding assistant installer targeting both Windows and macOS systems. Nearly two terabytes... This pulse includes 68 indicators of compromise (IOCs). Targeted industries: Finance, Technology.",
+    "title": "LostTrust Revival Tied to Eclipse Ransomware Targets US",
+    "content": "A Russian-speaking ransomware crew operates infrastructure testing malware against Microsoft Defender before deployment, targeting predominantly US organizations including federal agencies, energy cooperatives, and healthcare providers. The operators maintain a dedicated lab environment with Defender for Endpoint, iteratively refining builds until detection is bypassed. Infrastructure analysis... This pulse includes 46 indicators of compromise (IOCs). Targeted industries: Government, Energy, Healthcare. Associated malware: Streamer, HTSOCKS, CSHARP-STREAMER.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b325b70f024d2c9d9e4b77f",
+    "url": "https://otx.alienvault.com/pulse/6b0d5834a331e5172923ef99",
     "verification": "verified"
   },
   {
-    "title": "BlueNoroff Uses ClickFix, Fileless PowerShell, and AI-Generated Fake Zoom Meetings to Target Web3 Sector",
-    "content": "A sophisticated campaign attributed to BlueNoroff targeted a North American Web3/cryptocurrency company through spear-phishing with typo-squatted Zoom domains. The attack leveraged fake meeting interfaces that exfiltrated live webcam feeds while deploying ClickFix clipboard injection attacks. A multi-stage PowerShell-based execution chain delivered browser credential stealers, Telegram session... This pulse includes 41 indicators of compromise (IOCs). Targeted industries: Finance, Technology.",
+    "title": "Critical WP Rocket RCE (CVE-2026-125812) Under Active Attack",
+    "content": "A critical unauthenticated remote code execution vulnerability affects the WP Rocket caching plugin for WordPress in versions prior to 3.24.2. The flaw allows attackers to write and execute arbitrary PHP code on vulnerable sites that have either LazyLoad for CSS background images or Host Fonts Locally features enabled. Exploitation began on November 25, 2026, with activity escalating rapidly... This pulse includes 1 indicators of compromise (IOCs).",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b325be0454b25000bb3d11c",
+    "url": "https://otx.alienvault.com/pulse/6b0d5302cff8988bffb3e9a9",
     "verification": "verified"
   },
   {
-    "title": "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass",
-    "content": "AmcaStealer is a Windows information stealer first observed in December 2026, built on Electron and disguised as a Microsoft system service. Developed by a Turkish-speaking actor using the alias Jayoraxed, it employs a Python payload that circumvents Chrome's App-Bound Encryption through five distinct methods, including COM interface exploitation, DLL injection, SYSTEM privilege escalation,... This pulse includes 26 indicators of compromise (IOCs). Associated malware: AmcaStealer, Skuld.",
+    "title": "Caught in 4K: The Rhysida Files",
+    "content": "An exposed staging server belonging to a Rhysida ransomware affiliate revealed a complete operational environment including custom command-and-control infrastructure, mass-exploitation tooling, encryptor builds, and stolen data from organizations across the United States, Europe, India, Brazil, and Indonesia. The operator utilized OpenCode, an AI coding agent, to manage parts of the operation... This pulse includes 6 indicators of compromise (IOCs). Targeted industries: Education, Healthcare, Government. Associated malware: Rhysida, Athena.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b3267f6bf97f37cfd662006",
+    "url": "https://otx.alienvault.com/pulse/6b0c597ee3839080bf4b86ab",
     "verification": "verified"
   },
   {
-    "title": "How attackers use AI in attacks on Russian companies",
-    "content": "This analysis examines the growing use of artificial intelligence by threat actors targeting Russian organizations. Attackers leverage large language models and autonomous AI agents to automate reconnaissance, vulnerability exploitation, and post-exploitation activities. Offensive frameworks like ARTEX and Cairn enable attackers to scale operations and reduce operator involvement. AI is being... This pulse includes 8 indicators of compromise (IOCs). Targeted industries: Transportation, Education, Retail. Associated malware: ARTEX, Cairn, BusySnake Stealer.",
+    "title": "PolinRider Moves to Python with an Ethereum Calldata Loader",
+    "content": "The PolinRider campaign has evolved to deploy a 58-line Python loader concealed within GitHub repositories, typically hidden in utils packages or conftest.py files. The loader reads Ethereum wallet transactions to retrieve obfuscated JavaScript payloads stored as blockchain calldata. When executed, it decodes the payload and launches it using Node.js, which then contacts command and control... This pulse includes 21 indicators of compromise (IOCs).",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b2e7de6878d809ed0c2ce0e",
+    "url": "https://otx.alienvault.com/pulse/6b09348f30673cbc20a13095",
     "verification": "verified"
   }
 ]

@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-30",
+  "timestamp": "2026-12-30T13:38:46.436301",
+  "category": "cyber",
+  "items": [
+    {
+      "title": "LostTrust Revival Tied to Eclipse Ransomware Targets US",
+      "content": "A Russian-speaking ransomware crew operates infrastructure testing malware against Microsoft Defender before deployment, targeting predominantly US organizations including federal agencies, energy cooperatives, and healthcare providers. The operators maintain a dedicated lab environment with Defender for Endpoint, iteratively refining builds until detection is bypassed. Infrastructure analysis... This pulse includes 46 indicators of compromise (IOCs). Targeted industries: Government, Energy, Healthcare. Associated malware: Streamer, HTSOCKS, CSHARP-STREAMER.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b0d5834a331e5172923ef99",
+      "verification": "verified"
+    },
+    {
+      "title": "Critical WP Rocket RCE (CVE-2026-125812) Under Active Attack",
+      "content": "A critical unauthenticated remote code execution vulnerability affects the WP Rocket caching plugin for WordPress in versions prior to 3.24.2. The flaw allows attackers to write and execute arbitrary PHP code on vulnerable sites that have either LazyLoad for CSS background images or Host Fonts Locally features enabled. Exploitation began on November 25, 2026, with activity escalating rapidly... This pulse includes 1 indicators of compromise (IOCs).",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b0d5302cff8988bffb3e9a9",
+      "verification": "verified"
+    },
+    {
+      "title": "Caught in 4K: The Rhysida Files",
+      "content": "An exposed staging server belonging to a Rhysida ransomware affiliate revealed a complete operational environment including custom command-and-control infrastructure, mass-exploitation tooling, encryptor builds, and stolen data from organizations across the United States, Europe, India, Brazil, and Indonesia. The operator utilized OpenCode, an AI coding agent, to manage parts of the operation... This pulse includes 6 indicators of compromise (IOCs). Targeted industries: Education, Healthcare, Government. Associated malware: Rhysida, Athena.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b0c597ee3839080bf4b86ab",
+      "verification": "verified"
+    },
+    {
+      "title": "PolinRider Moves to Python with an Ethereum Calldata Loader",
+      "content": "The PolinRider campaign has evolved to deploy a 58-line Python loader concealed within GitHub repositories, typically hidden in utils packages or conftest.py files. The loader reads Ethereum wallet transactions to retrieve obfuscated JavaScript payloads stored as blockchain calldata. When executed, it decodes the payload and launches it using Node.js, which then contacts command and control... This pulse includes 21 indicators of compromise (IOCs).",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b09348f30673cbc20a13095",
+      "verification": "verified"
+    }
+  ]
+}
