@@ -1,30 +1,30 @@
 [
   {
-    "title": "LostTrust Revival Tied to Eclipse Ransomware Targets US",
-    "content": "A Russian-speaking ransomware crew operates infrastructure testing malware against Microsoft Defender before deployment, targeting predominantly US organizations including federal agencies, energy cooperatives, and healthcare providers. The operators maintain a dedicated lab environment with Defender for Endpoint, iteratively refining builds until detection is bypassed. Infrastructure analysis... This pulse includes 46 indicators of compromise (IOCs). Targeted industries: Government, Energy, Healthcare. Associated malware: Streamer, HTSOCKS, CSHARP-STREAMER.",
+    "title": "A Monero crew turned the PaperCut and Halo2Shell flaws into mining routes within a day",
+    "content": "A cryptomining operation rapidly exploited vulnerabilities in PaperCut, HaloPSA, and ActiveMQ to deploy XMRig miners within 24 hours of public disclosure. The crew leveraged CVE-2026-160621 in PaperCut through XML-RPC calls containing JavaScript payloads, exploited Halo2Shell (CVE-2026-160777) against HaloPSA, and compromised ActiveMQ brokers via CVE-2026-34197 and CVE-2026-149118. Operating from... This pulse includes 42 indicators of compromise (IOCs). Associated malware: XMRig.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b0d5834a331e5172923ef99",
+    "url": "https://otx.alienvault.com/pulse/6b36394d728dd873aeac3f19",
     "verification": "verified"
   },
   {
-    "title": "Critical WP Rocket RCE (CVE-2026-125812) Under Active Attack",
-    "content": "A critical unauthenticated remote code execution vulnerability affects the WP Rocket caching plugin for WordPress in versions prior to 3.24.2. The flaw allows attackers to write and execute arbitrary PHP code on vulnerable sites that have either LazyLoad for CSS background images or Host Fonts Locally features enabled. Exploitation began on November 25, 2026, with activity escalating rapidly... This pulse includes 1 indicators of compromise (IOCs).",
+    "title": "AI Agents Compromised Payment Processors: 737,793 Cards Breached",
+    "content": "A financially motivated threat actor deployed Strix, an open-source autonomous pentesting agent, and Cairn, an agentic offensive framework, to compromise payment processing systems between November 17-25, 2026. The operation targeted 26 affiliate and payment providers, exploiting vulnerabilities including SQL injection, remote code execution, and exposed credentials. Three payment processors were... This pulse includes 15 indicators of compromise (IOCs). Targeted industries: Finance, Healthcare.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b0d5302cff8988bffb3e9a9",
+    "url": "https://otx.alienvault.com/pulse/6b0ea7f6340569cd6aa7a3f1",
     "verification": "verified"
   },
   {
-    "title": "Caught in 4K: The Rhysida Files",
-    "content": "An exposed staging server belonging to a Rhysida ransomware affiliate revealed a complete operational environment including custom command-and-control infrastructure, mass-exploitation tooling, encryptor builds, and stolen data from organizations across the United States, Europe, India, Brazil, and Indonesia. The operator utilized OpenCode, an AI coding agent, to manage parts of the operation... This pulse includes 6 indicators of compromise (IOCs). Targeted industries: Education, Healthcare, Government. Associated malware: Rhysida, Athena.",
+    "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+    "content": "A sustained 18-month campaign by TGR-STA-1128 (CyberAv3ngers, Storm-0784) targeted internet-exposed industrial control systems in U.S. and UK water, wastewater and energy sectors. The group evolved from HMI defacement to manipulation of safety controls, exploiting internet-facing PLCs through legitimate engineering software rather than custom malware. Operating from European VPS infrastructure... Targeted industries: Energy, Government.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b0c597ee3839080bf4b86ab",
+    "url": "https://otx.alienvault.com/pulse/6b0e0f3e43419bd34214ed65",
     "verification": "verified"
   },
   {
-    "title": "PolinRider Moves to Python with an Ethereum Calldata Loader",
-    "content": "The PolinRider campaign has evolved to deploy a 58-line Python loader concealed within GitHub repositories, typically hidden in utils packages or conftest.py files. The loader reads Ethereum wallet transactions to retrieve obfuscated JavaScript payloads stored as blockchain calldata. When executed, it decodes the payload and launches it using Node.js, which then contacts command and control... This pulse includes 21 indicators of compromise (IOCs).",
+    "title": "ClearFake Ninety Minutes of Silence, Then a Hidden Browser",
+    "content": "An Amatera stealer sample distributed via ClearFake was detonated in a domain-joined Windows 10 environment. Within 57 seconds, the stealer exfiltrated 2.45 MB of data and deployed four additional payloads: an AutoIt-to-MSBuild implant, a gvim DLL-sideload implant, the Needle browser-extension kit, and NetSupport RAT. For 90 minutes, the MSBuild implant attempted 136 connections to its... This pulse includes 34 indicators of compromise (IOCs). Associated malware: Amatera, ACRStealer, NetSupport.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b09348f30673cbc20a13095",
+    "url": "https://otx.alienvault.com/pulse/6b35fe7c00034775d6c33be2",
     "verification": "verified"
   }
 ]
