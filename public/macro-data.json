@@ -20,17 +20,17 @@
     "date": "2026-11-01"
   },
   "yield_curve": {
-    "ten_year": 5.07,
-    "two_year": 4.85,
-    "spread": 0.22000000000000064,
+    "ten_year": 5.06,
+    "two_year": 4.83,
+    "spread": 0.22999999999999954,
     "inverted": false,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   "sentiment": {
     "consumer_sentiment": 51.5,
     "date": "2026-11-01"
   },
-  "last_updated": "2026-12-31T13:52:31.189379Z",
+  "last_updated": "2027-01-01T14:28:51.412643Z",
   "_verification": {
     "status_counts": {
       "verified": 10

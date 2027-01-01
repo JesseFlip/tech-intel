@@ -1,30 +1,30 @@
 [
   {
-    "title": "A Monero crew turned the PaperCut and Halo2Shell flaws into mining routes within a day",
-    "content": "A cryptomining operation rapidly exploited vulnerabilities in PaperCut, HaloPSA, and ActiveMQ to deploy XMRig miners within 24 hours of public disclosure. The crew leveraged CVE-2026-160621 in PaperCut through XML-RPC calls containing JavaScript payloads, exploited Halo2Shell (CVE-2026-160777) against HaloPSA, and compromised ActiveMQ brokers via CVE-2026-34197 and CVE-2026-149118. Operating from... This pulse includes 42 indicators of compromise (IOCs). Associated malware: XMRig.",
+    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+    "content": "Since December 18, 2026, threat actor Storm-3429 exploited compromised credentials from Ivanti IT Service Management cloud environments to access Microsoft Entra ID tenants. The actor used an agentic offensive framework (AOF) to automate sign-ins via Ivanti service principals, mapping users, roles, applications, and devices through Microsoft Graph. Mailboxes were searched for sensitive terms like... This pulse includes 1 indicators of compromise (IOCs).",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b36394d728dd873aeac3f19",
+    "url": "https://otx.alienvault.com/pulse/6b2ce4f5356dad5041c09200",
     "verification": "verified"
   },
   {
-    "title": "AI Agents Compromised Payment Processors: 737,793 Cards Breached",
-    "content": "A financially motivated threat actor deployed Strix, an open-source autonomous pentesting agent, and Cairn, an agentic offensive framework, to compromise payment processing systems between November 17-25, 2026. The operation targeted 26 affiliate and payment providers, exploiting vulnerabilities including SQL injection, remote code execution, and exposed credentials. Three payment processors were... This pulse includes 15 indicators of compromise (IOCs). Targeted industries: Finance, Healthcare.",
+    "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+    "content": "Threat actors are increasingly migrating command-and-control operations from traditional web hosting to public blockchain networks using smart contracts, particularly through techniques like EtherHiding. This approach leverages decentralized, immutable infrastructure across Polygon, BNB Smart Chain, and Ethereum, eliminating conventional disruption methods such as domain seizures and server... This pulse includes 18 indicators of compromise (IOCs). Associated malware: Aeternum, Smargaft, ClearFake.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b0ea7f6340569cd6aa7a3f1",
+    "url": "https://otx.alienvault.com/pulse/6b3678889bc7606e89197056",
     "verification": "verified"
   },
   {
-    "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
-    "content": "A sustained 18-month campaign by TGR-STA-1128 (CyberAv3ngers, Storm-0784) targeted internet-exposed industrial control systems in U.S. and UK water, wastewater and energy sectors. The group evolved from HMI defacement to manipulation of safety controls, exploiting internet-facing PLCs through legitimate engineering software rather than custom malware. Operating from European VPS infrastructure... Targeted industries: Energy, Government.",
+    "title": "Silent takeover: New Android malware secretly streams screens",
+    "content": "In September 2026, researchers discovered TZRat, a sophisticated Android Remote Access Trojan targeting financial information in Romania and UAE. The malware exploits Android Debug Bridge to gain shell-level privileges and uses the legitimate scrcpy tool to secretly stream victims' screens without permission or notification icons. TZRat manipulates Accessibility Services across 12 Android UI... This pulse includes 7 indicators of compromise (IOCs). Targeted industries: Finance. Associated malware: TZRat, ToxicPanda, RatHat.",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b0e0f3e43419bd34214ed65",
+    "url": "https://otx.alienvault.com/pulse/6b0eda0c01390f21407bcbf1",
     "verification": "verified"
   },
   {
-    "title": "ClearFake Ninety Minutes of Silence, Then a Hidden Browser",
-    "content": "An Amatera stealer sample distributed via ClearFake was detonated in a domain-joined Windows 10 environment. Within 57 seconds, the stealer exfiltrated 2.45 MB of data and deployed four additional payloads: an AutoIt-to-MSBuild implant, a gvim DLL-sideload implant, the Needle browser-extension kit, and NetSupport RAT. For 90 minutes, the MSBuild implant attempted 136 connections to its... This pulse includes 34 indicators of compromise (IOCs). Associated malware: Amatera, ACRStealer, NetSupport.",
+    "title": "WP Rocket Vulnerability CVE-2026-125812 Lets Attackers Plant PHP Files",
+    "content": "A critical vulnerability in WP Rocket, a premium WordPress caching plugin used on over 5.5 million websites, allows unauthenticated attackers to write and execute PHP files on vulnerable servers. The flaw affects all versions before 3.24.2 and stems from insufficient validation in an AJAX endpoint used for performance optimization. Exploitation requires either LazyLoad for CSS background images... This pulse includes 1 indicators of compromise (IOCs).",
     "linkText": "View on AlienVault OTX →",
-    "url": "https://otx.alienvault.com/pulse/6b35fe7c00034775d6c33be2",
+    "url": "https://otx.alienvault.com/pulse/6b0ed593c263e801b8aab46a",
     "verification": "verified"
   }
 ]

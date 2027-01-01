@@ -1,30 +1,30 @@
 {
   "cyber": {
     "feed": "cyber",
-    "checked": 23,
+    "checked": 13,
     "items": [
       {
         "index": 0,
-        "title": "A Monero crew turned the PaperCut and Halo2Shell flaws into mining routes within a day",
-        "numbers_checked": 7,
-        "status": "verified"
-      },
-      {
-        "index": 1,
-        "title": "AI Agents Compromised Payment Processors: 737,793 Cards Breached",
-        "numbers_checked": 6,
-        "status": "verified"
-      },
-      {
-        "index": 2,
-        "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+        "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
         "numbers_checked": 4,
         "status": "verified"
       },
       {
+        "index": 1,
+        "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+        "numbers_checked": 1,
+        "status": "verified"
+      },
+      {
+        "index": 2,
+        "title": "Silent takeover: New Android malware secretly streams screens",
+        "numbers_checked": 3,
+        "status": "verified"
+      },
+      {
         "index": 3,
-        "title": "ClearFake Ninety Minutes of Silence, Then a Hidden Browser",
-        "numbers_checked": 6,
+        "title": "WP Rocket Vulnerability CVE-2026-125812 Lets Attackers Plant PHP Files",
+        "numbers_checked": 5,
         "status": "verified"
       }
     ],
@@ -145,108 +145,18 @@
           "ok present in source text"
         ],
         "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
-      },
-      {
-        "metric": "text:cyber",
-        "value": null,
-        "status": "verified",
-        "checks": [
-          "ok present in source text"
-        ],
-        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 23
+      "verified": 13
     },
-    "verified_at": "2026-12-31T13:52:29.241438Z",
+    "verified_at": "2027-01-01T14:28:49.516871Z",
     "llm_adversary": false
   },
-  "last_updated": "2026-12-31T13:52:31.189954Z",
+  "last_updated": "2027-01-01T14:28:51.413300Z",
   "ai": {
     "feed": "ai",
-    "checked": 5,
+    "checked": 6,
     "items": [
       {
         "index": 0,
@@ -262,14 +172,14 @@
       },
       {
         "index": 2,
-        "title": "2026’s biggest power play",
-        "numbers_checked": 2,
+        "title": "Meet the new tech laws of 2027",
+        "numbers_checked": 1,
         "status": "verified"
       },
       {
         "index": 3,
-        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-        "numbers_checked": 0,
+        "title": "2026’s biggest power play",
+        "numbers_checked": 2,
         "status": "verified"
       }
     ],
@@ -318,12 +228,21 @@
           "ok present in source text"
         ],
         "notes": ""
+      },
+      {
+        "metric": "text:ai",
+        "value": null,
+        "status": "verified",
+        "checks": [
+          "ok present in source text"
+        ],
+        "notes": ""
       }
     ],
     "status_counts": {
-      "verified": 5
+      "verified": 6
     },
-    "verified_at": "2026-12-31T13:52:29.549623Z",
+    "verified_at": "2027-01-01T14:28:49.758764Z",
     "llm_adversary": false
   },
   "macro": {
@@ -386,7 +305,7 @@
       },
       {
         "metric": "treasury_10y",
-        "value": 5.07,
+        "value": 5.06,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -395,7 +314,7 @@
       },
       {
         "metric": "treasury_2y",
-        "value": 4.85,
+        "value": 4.83,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -413,7 +332,7 @@
       },
       {
         "metric": "yield_spread",
-        "value": 0.22000000000000064,
+        "value": 0.22999999999999954,
         "status": "verified",
         "checks": [
           "ok within range / recompute"
@@ -425,7 +344,7 @@
     "status_counts": {
       "verified": 10
     },
-    "verified_at": "2026-12-31T13:52:31.189954Z",
+    "verified_at": "2027-01-01T14:28:51.413300Z",
     "llm_adversary": false
   }
 }

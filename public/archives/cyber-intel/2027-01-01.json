@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-01",
+  "timestamp": "2027-01-01T14:28:49.518205",
+  "category": "cyber",
+  "items": [
+    {
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "content": "Since December 18, 2026, threat actor Storm-3429 exploited compromised credentials from Ivanti IT Service Management cloud environments to access Microsoft Entra ID tenants. The actor used an agentic offensive framework (AOF) to automate sign-ins via Ivanti service principals, mapping users, roles, applications, and devices through Microsoft Graph. Mailboxes were searched for sensitive terms like... This pulse includes 1 indicators of compromise (IOCs).",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b2ce4f5356dad5041c09200",
+      "verification": "verified"
+    },
+    {
+      "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+      "content": "Threat actors are increasingly migrating command-and-control operations from traditional web hosting to public blockchain networks using smart contracts, particularly through techniques like EtherHiding. This approach leverages decentralized, immutable infrastructure across Polygon, BNB Smart Chain, and Ethereum, eliminating conventional disruption methods such as domain seizures and server... This pulse includes 18 indicators of compromise (IOCs). Associated malware: Aeternum, Smargaft, ClearFake.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b3678889bc7606e89197056",
+      "verification": "verified"
+    },
+    {
+      "title": "Silent takeover: New Android malware secretly streams screens",
+      "content": "In September 2026, researchers discovered TZRat, a sophisticated Android Remote Access Trojan targeting financial information in Romania and UAE. The malware exploits Android Debug Bridge to gain shell-level privileges and uses the legitimate scrcpy tool to secretly stream victims' screens without permission or notification icons. TZRat manipulates Accessibility Services across 12 Android UI... This pulse includes 7 indicators of compromise (IOCs). Targeted industries: Finance. Associated malware: TZRat, ToxicPanda, RatHat.",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b0eda0c01390f21407bcbf1",
+      "verification": "verified"
+    },
+    {
+      "title": "WP Rocket Vulnerability CVE-2026-125812 Lets Attackers Plant PHP Files",
+      "content": "A critical vulnerability in WP Rocket, a premium WordPress caching plugin used on over 5.5 million websites, allows unauthenticated attackers to write and execute PHP files on vulnerable servers. The flaw affects all versions before 3.24.2 and stems from insufficient validation in an AJAX endpoint used for performance optimization. Exploitation requires either LazyLoad for CSS background images... This pulse includes 1 indicators of compromise (IOCs).",
+      "linkText": "View on AlienVault OTX →",
+      "url": "https://otx.alienvault.com/pulse/6b0ed593c263e801b8aab46a",
+      "verification": "verified"
+    }
+  ]
+}
